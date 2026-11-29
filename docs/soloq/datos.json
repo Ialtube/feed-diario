@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1795969551282,
+ "actualizado": 1795971803815,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -78,18 +78,6 @@
   },
   {
    "puesto": 6,
-   "nombre": "iPredatoRz",
-   "apodo": "el depredador depredado",
-   "riot_id": "Jungledetter#1065",
-   "liga": "Platino III · 75 LP",
-   "lp_hoy": 30,
-   "partidas": 56,
-   "victorias": 28,
-   "derrotas": 28,
-   "racha": 2
-  },
-  {
-   "puesto": 7,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -98,6 +86,18 @@
    "partidas": 53,
    "victorias": 26,
    "derrotas": 27,
+   "racha": -1
+  },
+  {
+   "puesto": 7,
+   "nombre": "iPredatoRz",
+   "apodo": "el depredador depredado",
+   "riot_id": "Jungledetter#1065",
+   "liga": "Platino III · 65 LP",
+   "lp_hoy": 20,
+   "partidas": 57,
+   "victorias": 28,
+   "derrotas": 29,
    "racha": -1
   },
   {
