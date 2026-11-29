@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1795972364990,
+ "actualizado": 1795973493119,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -93,12 +93,12 @@
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
-   "liga": "Platino III · 65 LP",
-   "lp_hoy": 20,
-   "partidas": 57,
+   "liga": "Platino III · 55 LP",
+   "lp_hoy": 10,
+   "partidas": 58,
    "victorias": 28,
-   "derrotas": 29,
-   "racha": -1
+   "derrotas": 30,
+   "racha": -2
   },
   {
    "puesto": 8,
