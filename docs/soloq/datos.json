@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1795963902767,
+ "actualizado": 1795966721030,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda IV · 42 LP",
-   "lp_hoy": 20,
-   "partidas": 60,
-   "victorias": 37,
+   "liga": "Esmeralda IV · 72 LP",
+   "lp_hoy": 50,
+   "partidas": 61,
+   "victorias": 38,
    "derrotas": 23,
-   "racha": -1
+   "racha": 1
   },
   {
    "puesto": 2,
@@ -90,6 +90,18 @@
   },
   {
    "puesto": 7,
+   "nombre": "iPredatoRz",
+   "apodo": "el depredador depredado",
+   "riot_id": "Jungledetter#1065",
+   "liga": "Platino III · 45 LP",
+   "lp_hoy": 0,
+   "partidas": 55,
+   "victorias": 27,
+   "derrotas": 28,
+   "racha": 1
+  },
+  {
+   "puesto": 8,
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
@@ -99,18 +111,6 @@
    "victorias": 24,
    "derrotas": 21,
    "racha": -1
-  },
-  {
-   "puesto": 8,
-   "nombre": "iPredatoRz",
-   "apodo": "el depredador depredado",
-   "riot_id": "Jungledetter#1065",
-   "liga": "Platino III · 15 LP",
-   "lp_hoy": -30,
-   "partidas": 54,
-   "victorias": 26,
-   "derrotas": 28,
-   "racha": -4
   },
   {
    "puesto": 9,
