@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1795992178926,
+ "actualizado": 1795993870320,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda III · 12 LP",
-   "lp_hoy": 90,
-   "partidas": 69,
+   "liga": "Esmeralda III · 2 LP",
+   "lp_hoy": 80,
+   "partidas": 70,
    "victorias": 41,
-   "derrotas": 28,
-   "racha": 3
+   "derrotas": 29,
+   "racha": -1
   },
   {
    "puesto": 2,
