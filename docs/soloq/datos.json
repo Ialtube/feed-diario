@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1795954262136,
+ "actualizado": 1795957091012,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -90,18 +90,6 @@
   },
   {
    "puesto": 7,
-   "nombre": "iPredatoRz",
-   "apodo": "el depredador depredado",
-   "riot_id": "Jungledetter#1065",
-   "liga": "Platino III · 25 LP",
-   "lp_hoy": -20,
-   "partidas": 53,
-   "victorias": 26,
-   "derrotas": 27,
-   "racha": -3
-  },
-  {
-   "puesto": 8,
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
@@ -111,6 +99,18 @@
    "victorias": 24,
    "derrotas": 21,
    "racha": -1
+  },
+  {
+   "puesto": 8,
+   "nombre": "iPredatoRz",
+   "apodo": "el depredador depredado",
+   "riot_id": "Jungledetter#1065",
+   "liga": "Platino III · 15 LP",
+   "lp_hoy": -30,
+   "partidas": 54,
+   "victorias": 26,
+   "derrotas": 28,
+   "racha": -4
   },
   {
    "puesto": 9,
