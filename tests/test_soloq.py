@@ -287,6 +287,34 @@ class SoloQTest(unittest.TestCase):
         self.assertEqual([e["key"] for e in soloq.ranking_trofeo("campeon", rows, r, "en_juego")], [x["key"] for x in rows])
         self.assertTrue((out / "datos.json").exists() and (out / "soloq.js").exists())
 
+    def test_the_board_and_the_sheets_keep_every_game_past_300(self):
+        R = self.riot
+        soloq.sincronizar(self.datos, SIGN_UPS, self.r(), FRIENDS, {"grangalax"}, T0 - 2 * HOUR)
+        soloq.actualizar(R, self.datos, self.r(), T0 - HOUR, log=lambda *_: None)
+        soloq.empezar(self.datos, CFG, T0)
+        t1, t2 = T0 + 14 * HOUR, T0 + 38 * HOUR
+        for n, p in enumerate(["p-pato"] * 5 + ["p-lobo"]):
+            R.games[f"EUW1_{n}"] = (p, t1 - (10 - n) * 40 * 60000, True)
+        R.ladder = {"p-gran": ("GOLD", "II", 50, 4, 1), "p-lobo": ("SILVER", "I", 80, 2, 3), "p-pato": ("GOLD", "IV", 0, 5, 0)}
+        self.assertTrue(soloq.actualizar(R, self.datos, self.r(), t1, log=lambda *_: None))
+        r = self.r()
+        pato = [g for g in self.datos.partidas["pato#euw"] if r["inicio_ms"] <= g["fin"] <= t2 and not g.get("rem")]
+        self.assertTrue(pato)
+        # Lobo plays 320 more games after Pato's last one: Pato's must not fall off the board nor out of his sheet
+        base = self.datos.partidas["lobo#euw"][0]
+        self.datos.partidas["lobo#euw"] += [dict(base, id=f"EUW1_9{i:04d}", fin=t2 - 1000 * (i + 1)) for i in range(320)]
+        games, total = soloq.historial_global(self.datos, soloq.puesta_al_dia(self.datos, r, t2), r, t2)
+        self.assertEqual(len(games), total)
+        self.assertGreater(total, 320)
+        html, _ = soloq_web.render(CFG, self.datos, t2)
+        board = html[html.index('id="h-lista"'):html.index('id="h-vacio"')]
+        self.assertEqual(board.count('data-k="pato#euw"'), len(pato))
+        self.assertNotIn("más recientes)", html)
+        slug = soloq.slug_key("pato#euw")
+        sheet = html[html.index(f'id="ficha-{slug}"'):].split('<div class="ficha"')[0]
+        recent = re.split(r"<section|</main>", sheet[sheet.index("Sus últimas partidas"):])[0]
+        self.assertEqual(recent.count('data-k="pato#euw"'), min(len(pato), 10))
+
     def test_the_pool_gets_the_board_players_and_closes_with_the_race(self):
         r = soloq.reto_de(CFG, self.datos)
         soloq.sincronizar(self.datos, SIGN_UPS, r, FRIENDS, {"grangalax"}, T0 - 2 * HOUR)

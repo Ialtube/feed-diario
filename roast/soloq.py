@@ -942,9 +942,10 @@ def puesta_al_dia(datos, r, at_ms, ref_ms=None):
     return rows
 
 
-def historial_global(datos, rows, r, at_ms, limit=300):
+def historial_global(datos, rows, r, at_ms, limit=None):
     """The games of everybody in the race, newest first, with the LP each one moved when the history says it:
-    ([{...game, key, nombre, jugador, lp}], total)."""
+    ([{...game, key, nombre, jugador, lp}], total). All of them by default: the board filters by player and the
+    sheets list each one's latest, so a cut here hides whoever played least (a cap of 300 did, from the 16th of November)."""
     end = min(at_ms, r["fin_ms"] or at_ms)
     out = []
     for x in rows:
@@ -959,7 +960,7 @@ def historial_global(datos, rows, r, at_ms, limit=300):
                 used.add(g["id"])
         out += [dict(g, key=x["key"], nombre=x["nombre"], jugador=x["jugador"], lp=lp.get(g["id"])) for g in mine]
     out.sort(key=lambda g: -g["fin"])
-    return out[:limit], len(out)
+    return (out if limit is None else out[:limit]), len(out)
 
 
 def datos_completos(datos, r, at_ms, max_games=150):
