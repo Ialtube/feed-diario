@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796056676060,
+ "actualizado": 1796058953494,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -47,10 +47,10 @@
    "riot_id": "Theossichi#9248",
    "liga": "Platino II · 95 LP",
    "lp_hoy": 0,
-   "partidas": 54,
+   "partidas": 55,
    "victorias": 30,
-   "derrotas": 24,
-   "racha": 1
+   "derrotas": 25,
+   "racha": -1
   },
   {
    "puesto": 4,
