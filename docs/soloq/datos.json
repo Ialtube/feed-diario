@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796161825899,
+ "actualizado": 1796163554911,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -102,6 +102,18 @@
   },
   {
    "puesto": 8,
+   "nombre": "Fr4nux",
+   "apodo": "Fr4nux",
+   "riot_id": "ReavendeMan#2719",
+   "liga": "Platino III · 58 LP",
+   "lp_hoy": 67,
+   "partidas": 64,
+   "victorias": 28,
+   "derrotas": 36,
+   "racha": 2
+  },
+  {
+   "puesto": 9,
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
@@ -111,18 +123,6 @@
    "victorias": 25,
    "derrotas": 22,
    "racha": -1
-  },
-  {
-   "puesto": 9,
-   "nombre": "Fr4nux",
-   "apodo": "Fr4nux",
-   "riot_id": "ReavendeMan#2719",
-   "liga": "Platino III · 31 LP",
-   "lp_hoy": 40,
-   "partidas": 63,
-   "victorias": 27,
-   "derrotas": 36,
-   "racha": 1
   },
   {
    "puesto": 10,
