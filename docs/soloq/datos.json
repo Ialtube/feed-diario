@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796160697776,
+ "actualizado": 1796161825899,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,18 +42,6 @@
   },
   {
    "puesto": 3,
-   "nombre": "grangalax",
-   "apodo": "Showmanco",
-   "riot_id": "nandaris#6071",
-   "liga": "Platino I · 10 LP",
-   "lp_hoy": 75,
-   "partidas": 62,
-   "victorias": 31,
-   "derrotas": 31,
-   "racha": 2
-  },
-  {
-   "puesto": 4,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
@@ -63,6 +51,18 @@
    "victorias": 33,
    "derrotas": 33,
    "racha": -3
+  },
+  {
+   "puesto": 4,
+   "nombre": "grangalax",
+   "apodo": "Showmanco",
+   "riot_id": "nandaris#6071",
+   "liga": "Platino I · 0 LP",
+   "lp_hoy": 65,
+   "partidas": 63,
+   "victorias": 31,
+   "derrotas": 32,
+   "racha": -1
   },
   {
    "puesto": 5,
@@ -117,12 +117,12 @@
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
-   "liga": "Platino III · 4 LP",
-   "lp_hoy": 13,
-   "partidas": 62,
-   "victorias": 26,
+   "liga": "Platino III · 31 LP",
+   "lp_hoy": 40,
+   "partidas": 63,
+   "victorias": 27,
    "derrotas": 36,
-   "racha": -3
+   "racha": 1
   },
   {
    "puesto": 10,
