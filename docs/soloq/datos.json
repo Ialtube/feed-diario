@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796157278724,
+ "actualizado": 1796157842384,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -117,12 +117,12 @@
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
-   "liga": "Platino III · 28 LP",
-   "lp_hoy": 37,
-   "partidas": 60,
+   "liga": "Platino III · 16 LP",
+   "lp_hoy": 25,
+   "partidas": 61,
    "victorias": 26,
-   "derrotas": 34,
-   "racha": -1
+   "derrotas": 35,
+   "racha": -2
   },
   {
    "puesto": 10,
