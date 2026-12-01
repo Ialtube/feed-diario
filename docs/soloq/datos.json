@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796152698950,
+ "actualizado": 1796153266526,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,6 +42,18 @@
   },
   {
    "puesto": 3,
+   "nombre": "grangalax",
+   "apodo": "Showmanco",
+   "riot_id": "nandaris#6071",
+   "liga": "Platino I · 15 LP",
+   "lp_hoy": 80,
+   "partidas": 62,
+   "victorias": 31,
+   "derrotas": 31,
+   "racha": 2
+  },
+  {
+   "puesto": 4,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
@@ -53,7 +65,7 @@
    "racha": -1
   },
   {
-   "puesto": 4,
+   "puesto": 5,
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
@@ -63,18 +75,6 @@
    "victorias": 31,
    "derrotas": 24,
    "racha": -1
-  },
-  {
-   "puesto": 5,
-   "nombre": "grangalax",
-   "apodo": "Showmanco",
-   "riot_id": "nandaris#6071",
-   "liga": "Platino II · 85 LP",
-   "lp_hoy": 50,
-   "partidas": 61,
-   "victorias": 30,
-   "derrotas": 31,
-   "racha": 1
   },
   {
    "puesto": 6,
