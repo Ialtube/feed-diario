@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796233945335,
+ "actualizado": 1796234525373,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,6 +42,18 @@
   },
   {
    "puesto": 3,
+   "nombre": "Dierophant",
+   "apodo": "Intilteable",
+   "riot_id": "smilesdeath#6859",
+   "liga": "Platino I · 22 LP",
+   "lp_hoy": 30,
+   "partidas": 57,
+   "victorias": 32,
+   "derrotas": 25,
+   "racha": 1
+  },
+  {
+   "puesto": 4,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
@@ -53,7 +65,7 @@
    "racha": -3
   },
   {
-   "puesto": 4,
+   "puesto": 5,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -63,18 +75,6 @@
    "victorias": 31,
    "derrotas": 32,
    "racha": -1
-  },
-  {
-   "puesto": 5,
-   "nombre": "Dierophant",
-   "apodo": "Intilteable",
-   "riot_id": "smilesdeath#6859",
-   "liga": "Platino II · 92 LP",
-   "lp_hoy": 0,
-   "partidas": 56,
-   "victorias": 31,
-   "derrotas": 25,
-   "racha": -2
   },
   {
    "puesto": 6,
@@ -93,12 +93,12 @@
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
-   "liga": "Platino III · 99 LP",
-   "lp_hoy": 30,
-   "partidas": 59,
+   "liga": "Platino III · 89 LP",
+   "lp_hoy": 20,
+   "partidas": 60,
    "victorias": 29,
-   "derrotas": 30,
-   "racha": 1
+   "derrotas": 31,
+   "racha": -1
   },
   {
    "puesto": 8,
