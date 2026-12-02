@@ -42,7 +42,7 @@ DEFAULTS = {
     "min_partidas": 50,      # to be in the final standings and win a main prize
     "dias_finales": 5,       # ...and at least min_final games in the last days of the race
     "min_final": 5,
-    "ritmo_diario": 2,       # games a day the board expects from everyone, up to min_partidas (suggestions 1 and 4)
+    "ritmo_diario": 2,       # games a day the board expects from everyone, all race long (suggestions 1, 4, 5 and 6)
     "speedrun": "PLATINUM",  # the first one to reach this tier wins the Speedrun
     "max_inscritos": 40,
     "ejemplo": False,        # before the starting gun, show a made-up race so people see what is coming
@@ -528,14 +528,15 @@ def _row(key, c, h, games_all, r, at_ms, ref_ms):
 
 def al_dia(played, r, at_ms):
     """How a player is doing against the daily pace (suggestions 1 and 4 of the board): on day N of the race
-    everyone should have played ritmo_diario × N games, never more than min_partidas. `debe` is what they owe
-    to be up to date (negative: games played ahead). None before the start or once the minimum is done."""
+    everyone should have played ritmo_diario × N games. `debe` is what they owe to be up to date (negative:
+    games played ahead). It keeps counting past min_partidas (suggestions 5 and 6: the pace is the daily cap,
+    not the minimum, so players over 50 games still see it). None before the start."""
     ini, ritmo = r.get("inicio_ms"), r.get("ritmo_diario") or 0
-    if ini is None or not ritmo or at_ms < ini or played >= r["min_partidas"]:
+    if ini is None or not ritmo or at_ms < ini:
         return None
     end = min(at_ms, (r["fin_ms"] or at_ms + 1) - 1)
     dia = (end - ini) // 86400000 + 1
-    esperadas = min(ritmo * dia, r["min_partidas"])
+    esperadas = ritmo * dia
     return {"dia": dia, "esperadas": esperadas, "debe": esperadas - played}
 
 

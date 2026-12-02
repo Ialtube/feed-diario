@@ -1,0 +1,170 @@
+{
+  "piezas": [
+    {
+      "angulo": "a2", "peso": "grande", "portada": true, "formato": "crónica deportiva", "hilo": "la-moneda",
+      "seccion": "DEPORTES", "player": "grangalax",
+      "headline": "Le ganó siete duelos a Diana él solo. La partida se la quedó Diana",
+      "subtitulo": "El Barón de la Moneda estrena Ezreal, gana dos seguidas y pierde la tercera contra su primera maldición, a la que mata más que nadie en el mes.",
+      "body": "A las 18:56, con dos victorias seguidas en el bolsillo y un Ezreal estrenado esa misma tarde, el Barón de la Moneda salió al carril central y se encontró enfrente a una Diana. Para quien no lea la hemeroteca: Diana es su primera maldición, la del estreno con diecisiete muertes de octubre. La que inauguró el expediente.\n\nEsta vez fue al revés. grangalax le ganó siete duelos en solitario, uno detrás de otro, como quien cobra una deuda antigua. La Diana terminó con tres asesinatos y catorce muertes, y el Barón con más de mil seiscientos de oro de ventaja sobre ella. Una calle de las que se enmarcan.\n\nY perdió.\n\nPerdió en veintiocho minutos, con cinco súbditos por minuto y siete muertes propias, porque matar siete veces a la jungla rival no impide que el resto del equipo rival se pasee por las otras dos calles mientras tú celebras en la tuya. Diana no ganó ni un duelo. Ganó la partida. El forense Humoverde ya ha firmado el certificado: «Causa de la derrota: el resto del mapa».\n\nCon esa, el Barón cierra el día en 2–2. Cuatro partidas, mitad y mitad, como siempre. Diana ha retirado la denuncia: dice que ya no le hace falta.",
+      "campeon": "Ezreal",
+      "pie": "Ezreal, en el carril central, buscando a alguien de su equipo que no fuera él."
+    },
+    {
+      "angulo": "a4", "peso": "grande", "formato": "análisis", "hilo": "el-reto-de-las-cuentas-nuevas",
+      "seccion": "SOLOQ CHALLENGE", "player": "gsjoseador",
+      "headline": "El único que puede cumplir lo que prometió",
+      "subtitulo": "GSJoseador está a cuarenta y cinco puntos de Esmeralda en el reto. En sus cuentas, ayer, hizo lo posible por que no se notara.",
+      "body": "De los diez que se apuntaron al SoloQ Challenge prometiendo cosas, solo uno tiene la suya a tiro. Saiko prometió Aspirante y le faltan casi seiscientos puntos. grangalax prometió Maestro y le faltan novecientos. Wôlf dijo Aspirante con un grito de guerra de cuatro letras. GSJoseador dijo Esmeralda, va segundo en Platino I y le faltan cuarenta y cinco. Dos victorias. Una tarde normal.\n\nAyer tuvo la tarde, pero no la normal. Abrió a las 19:38 con un Xerath que pasó veinticinco minutos en el centro sin morirse casi y sin matar casi: un asesinato, una muerte, y presente en menos de una de cada cuatro peleas de su equipo. Un espectador con muy buena colocación. Siguió con un Galio que acabó por detrás en oro ante un Viktor, y con otro Xerath, ya de dúo con RDV Canyon, al que una Lux le pasó por encima con dieciséis asistencias.\n\nTres derrotas seguidas. Y entonces, pasadas las nueve, se fue a la calle de arriba con Ornn y ganó la partida en la que peor jugó su calle: noventa y nueve súbditos menos que el Shen rival y casi dos mil cuatrocientos de oro por detrás. Ornn es herrero. Ayer forjó una victoria sin materia prima.\n\nSu grito de guerra en el reto es «Top damage del equipo». Con Ornn, ayer, por fin jugó de top. Del daño no se sabe nada.\n\nEl Comodín de Noxus va a cumplir su promesa, casi seguro. Lo que está por ver es si lo hace gracias a la cuenta del reto o a pesar de las suyas.",
+      "meme": {"plantilla": "drake", "lineas": ["Xerath, su campeón del reto", "Ornn con 99 súbditos menos que el Shen"]},
+      "pie": "En Noxus se gana igual con espada que sin ella. Con súbditos ya es otra cosa."
+    },
+    {
+      "angulo": "a11", "peso": "mediana", "formato": "comunicado oficial", "seccion": "EL FARO DE LA ESPERANZA",
+      "headline": "Los Centinelas certifican un Ezreal que disparaba hacia delante",
+      "body": "Los Centinelas de la Luz hacen constar que a las 18:12 de ayer el Barón de la Moneda llevó un Ezreal al carril central, se quedó la primera sangre y no la devolvió. Once asesinatos, tres muertes y un tercio del daño de todo su equipo: por primera vez en semanas, grangalax disparó hacia el enemigo y no hacia su propio contador de muertes. Ganó en treinta minutos, con ventaja de oro sobre el Malzahar rival.\n\nLos Centinelas también hacen constar, por rigor, que ese mismo Malzahar le sacó cuarenta súbditos de cosecha. Una victoria limpia, salvo por la parte en la que el rival recogió más que él.\n\nFirmado: T. Candil, becario, en funciones de lámpara.",
+      "stat": "11/3/3", "stat_label": "el Ezreal de las 18:12"
+    },
+    {
+      "angulo": "a5", "peso": "mediana", "formato": "parte policial", "hilo": "el-regreso-del-fantasma",
+      "headline": "Doce muertes, una victoria y ningún sospechoso",
+      "body": "Hechos: a las 22:07, en una partida clasificatoria de veintinueve minutos, la Kai'Sa de iPredatoRz murió doce veces, una cada dos minutos y medio. Agentes: el comisario Cobretuerca y una brigada que llegó tarde a casi todas. Resultado: victoria.\n\nLa Comisaría no sabe dónde archivarlo. La fallecida acabó con casi tres mil de oro más que el Lucian rival, que también murió doce veces, y el atestado describe la escena como «dos tiradores turnándose para morir hasta que uno de los dos equipos se aburrió». Treinta y cinco minutos después, iPredatoRz cogió precisamente un Lucian, hizo trece asesinatos y casi el triple de daño a objetivos que la Kai'Sa en toda su vida.\n\nEl Fantasma cierra el día 2–0. Cobretuerca lo ha archivado como homicidio imprudente con final feliz.",
+      "campeon": "Kai'Sa",
+      "pie": "Kai'Sa, en la camilla, preguntando si al menos ganaron."
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "noticia", "hilo": "el-papel-de-barbanegra",
+      "seccion": "SOCIEDAD", "desk": "La redacción",
+      "headline": "La redacción reabre doce días después. La llave la tenía el contable",
+      "body": "Doce días ha salido El Rincón del Feeder sin redacción, con la imprenta firmando sola portadas de una línea que nadie se atrevió a corregir. El director Plumanegra, que había cambiado la cerradura para que la Gaceta dejara de robarle exclusivas, durmió con la única llave encima y a la mañana siguiente no la encontraba.\n\nLo que ha descubierto el becario Tobías Candil, a la luz de las velas y revolviendo el cajón de la Lonja, es que no era la única. Había una copia, encargada por el propio director y entregada a Barbanegra el Contable «como garantía de lo que se le debe». El hombre al que el director protege tenía, literalmente, la puerta de la casa, y la tuvo cerrada hasta que alguien le levantó la suspensión.\n\nEsta mañana Barbanegra abrió, colgó el abrigo y volvió a cotizar a la gente. La Gaceta de Noxus lo había publicado a las seis. Candil jura que él no ha dicho nada a nadie. Nadie le ha preguntado."
+    },
+    {
+      "angulo": "a27", "peso": "mediana", "formato": "entrevista", "hilo": "el-ezreal-de-acogida",
+      "seccion": "CULTURA", "entrevistado": "Ezreal",
+      "headline": "«Es la primera vez que me sacan y no me muero nada más llegar»",
+      "subtitulo": "Ezreal ha pasado por tres casas del grupo. En dos le maltrataron. Ayer, el Barón le estrenó y le ganó dos de tres.",
+      "body": "Cuatro derrotas de cuatro con iPredatoRz, un 0/5/2 con Fr4nux y, ayer, tres salidas con grangalax. Hablamos con Ezreal en el centro de acogida de Piltover.\n\n— ¿Cómo se encuentra?\n— Desorientado. Es la primera vez que alguien me saca y no me muero nada más llegar.\n— El Barón le jugó de tirador y de centro.\n— De tirador, cuarenta minutos y dieciocho asistencias; ahí no me quejo. En el centro me usó de cuchillo: siete duelos contra una Diana. Luego perdimos, claro. Al final siempre es él.\n— ¿Volvería con iPredatoRz?\n— Ayer se cogió un Lucian y ganó. Conmigo no ganó ni una. Me lo tomo como algo personal.\n— ¿Y con Fr4nux?\n— Fr4nux me tiene entre sus tres campeones más jugados del reto. Eso dice más del reto que de mí."
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "carta al director", "seccion": "OPINIÓN", "player": "rdv-canyon",
+      "headline": "Carta de un gancho que ya no sabe a quién agarrar",
+      "body": "Señor director: le escribe Blitzcrank, gólem de vapor, desde el almacén de Zaun donde me guardan entre denuncia y denuncia. No es la primera vez que me dirijo a esta casa, y los apellidos se repiten. Ayer RDV Canyon volvió a por mí a las 20:45, en dúo con GSJoseador, contra un Bard.\n\nPuso veinticinco guardianes. Sesenta y uno de visión. Vimos todo el mapa con una claridad estupenda: vimos al Bard sacarnos casi dos mil quinientos de oro, vimos sus veinticinco asistencias y vimos las siete veces que me mataron, la última en el minuto treinta, con el nexo ya despidiéndose.\n\nNo pido mucho. Pido que, si me van a sacar a perder, por lo menos no me lo dejen ver todo tan bien. Atentamente, Blitzcrank.",
+      "meme": {"campeon": "Blitzcrank", "aspecto": 76, "lineas": ["Veinticinco guardianes", "Para ver la derrota en alta definición"]},
+      "pie": "Blitzcrank, oxidadísimo, tras su enésima jornada de visión total."
+    },
+    {
+      "angulo": "a21", "peso": "breve", "formato": "breve", "hilo": "el-que-no-sabe-irse-a-casa",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "Veintidós por encima",
+      "body": "El tablón del reto ya enseña a todos cuántas partidas llevan frente al ritmo de dos por día, también a los que pasan de cincuenta. Primer retratado: Saiko, ochenta y seis partidas el día treinta y dos, veintidós por encima del ritmo que marca el reglamento. Sigue líder en Esmeralda II sin haber jugado ayer. El Comité no ha dicho nada."
+    },
+    {
+      "angulo": "a7", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE",
+      "headline": "Sube ochenta y uno y sigue donando",
+      "body": "Fr4nux sube ochenta y un puntos en el último parte del reto con un 5–5: ganar la mitad y subir, una especialidad. Escala al séptimo puesto, en Platino III, y conserva en el muro el título de Donante de LP, con un 44 % de victorias. Riot agradece su generosidad."
+    },
+    {
+      "angulo": "a12", "peso": "breve", "formato": "breve", "hilo": "la-luz-de-grangalax",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "La luz, por fin, le guía",
+      "body": "Dierophant se apuntó al reto con un ruego: «Que la luz de grangalax me guíe». Ya le guía. El Barón le adelanta, sube al cuarto, y Dierophant cae dos puestos y vuelve a Platino II. Le guía desde delante."
+    },
+    {
+      "angulo": "a13", "peso": "breve", "formato": "anuncio por palabras", "seccion": "SOLOQ CHALLENGE",
+      "headline": "Faltan tres",
+      "body": "BUSCO tres partidas para llegar a cincuenta y poder optar a algo. Llevo cuarenta y siete y prometí Diamante: me faltan seiscientos cincuenta y nueve puntos. Pago en guardianes; ayer puse veinticinco en una sola partida y no sirvieron de nada. Preguntar por Minguez."
+    },
+    {
+      "angulo": "a34", "peso": "breve", "formato": "hace una semana", "seccion": "CULTURA",
+      "headline": "Hace una semana: cuarenta y seis",
+      "body": "El 25 de noviembre este periódico abría con Saiko: 1–4 y cuarenta y seis muertes en cinco partidas. Una semana después lidera el reto sin jugar. La hemeroteca no encuentra la relación. El reto, tampoco."
+    }
+  ],
+  "tiempo": [
+    {"jugador": "grangalax", "texto": "Niebla Negra de trece minutos sobre el carril central, con claros a media tarde. Para la noche se espera una Diana."},
+    {"jugador": "gsjoseador", "texto": "Siete minutos de gris repartidos en cuatro partidas. Despejado en Xerath, que casi no murió; tormenta en todo lo demás."},
+    {"jugador": "ipredatorz", "texto": "Chubascos de pantalla gris con la Kai'Sa, doce, y claros con Lucian. Se recomienda no salir sin un tirador de repuesto."},
+    {"jugador": "rdv-canyon", "texto": "Tres minutos de gris y visibilidad total con veinticinco guardianes. La derrota se verá venir desde muy lejos."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "El Barón vuelve a la portada tras doce días de redacción cerrada: estrena Ezreal, gana dos y pierde la tercera ganándole siete duelos a Diana, su primera maldición (3/14/1). Cierra 2–2.", "protagonistas": ["grangalax"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 32: GSJoseador, segundo en Platino I, a 45 puntos de Esmeralda, el único con su promesa a tiro; en sus cuentas pierde tres y gana con un Ornn con 99 súbditos menos. Fr4nux sube 81 y escala al séptimo."},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "resumen": "iPredatoRz gana con una Kai'Sa que muere doce veces ante un Lucian que también muere doce, y después gana con Lucian 13/5/11: 2–0."},
+      {"id": "la-luz-de-grangalax", "accion": "avanzar", "resumen": "El Barón adelanta a Dierophant en el reto: cuarto contra quinto. La luz le guía desde delante."},
+      {"id": "el-que-no-sabe-irse-a-casa", "accion": "avanzar", "resumen": "El tablón enseña ya el ritmo a todos: Saiko, 86 partidas el día 32, veintidós por encima de las dos diarias. Líder sin jugar."},
+      {"id": "el-papel-de-barbanegra", "accion": "avanzar", "estado": "desenlace", "resumen": "La redacción pasa doce días cerrada: el director perdió la única llave. Candil descubre que había una copia, entregada a Barbanegra como garantía de la deuda; el contable abre la redacción en cuanto le levantan la suspensión."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "resumen": "La Gaceta le roba al Rincón la exclusiva de la llave de Barbanegra y la publica a las seis, tres horas antes; además sale en defensa de los siete duelos del Barón."},
+      {"id": "el-ezreal-de-acogida", "accion": "abrir", "titulo": "El Ezreal de acogida", "resumen": "Ezreal, maltratado por iPredatoRz (0–4) y Fr4nux, cae en manos del Barón, que lo estrena y le gana dos de tres.", "protagonistas": ["grangalax", "ipredatorz", "fr4nux"]}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "el verdugo de Diana", "arco": {"tipo": "en pausa", "texto": "Estrena Ezreal, siete duelos ganados a Diana y la partida perdida: 2–2 exacto. En el reto adelanta a Dierophant; su cuenta principal sigue en Plata I."}},
+      "gsjoseador": {"arco": {"tipo": "ascenso", "texto": "A cuarenta y cinco puntos de cumplir la única promesa del reto, pierde tres en sus cuentas y gana la peor con Ornn."}}
+    },
+    "elenco": [
+      {"nombre": "Barbanegra el Contable", "estado": "Readmitido: guardaba la copia de la llave y abrió la redacción tras doce días cerrada"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Perdió la única llave de la cerradura nueva; la redacción estuvo doce días cerrada hasta que Barbanegra abrió con su copia"},
+      {"nombre": "Tobías Candil", "estado": "Descubrió la copia de la llave de Barbanegra; la Gaceta lo publicó tres horas antes que el Rincón, y nadie le ha preguntado cómo"}
+    ],
+    "costumbres": ["Los martes sin Flex, la SoloQ va por relevos: el Barón de cinco a siete de la tarde, GSJoseador de siete y media a diez y iPredatoRz cierra pasadas las diez."],
+    "chistes": ["la moneda de grangalax"],
+    "sindicato": [
+      {"campeon": "Xerath", "jugador": "gsjoseador", "motivo": "Dos salidas en una tarde y dos derrotas; en la primera, veinticinco minutos para un asesinato y una pelea de cada cuatro"},
+      {"campeon": "Blitzcrank", "jugador": "rdv-canyon", "motivo": "Veinticinco guardianes para ver con todo detalle siete muertes y un Bard con veinticinco asistencias"}
+    ]
+  },
+  "gaceta": {
+    "titular": "¡EXCLUSIVA! EL CONTABLE TENÍA LA LLAVE DEL RINCÓN",
+    "cuerpo": "Mientras El Rincón del Feeder pasaba doce días con la persiana bajada, esta casa ya sabía por qué: la única copia de la llave de su redacción estaba en el bolsillo de Barbanegra, el contable SUSPENDIDO al que el director Plumanegra protege como a un hijo. Lo publicamos a las seis. Ellos lo confirman a las nueve, con su puntualidad habitual.\n\nY ya que vuelven, que vuelvan con vergüenza: grangalax gana SIETE duelos contra una Diana y el Rincón lo saca como derrota. En Noxus, al que mata siete veces a la jungla rival se le hace una estatua, no una portada. Fuentes de toda solvencia señalan a los otros cuatro. ¡Que se investigue!",
+    "firma": "Valeria Puñoférreo"
+  },
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "sugerencia": 4,
+     "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 32: 64). Ahora sale también para los que pasan de 50",
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 64", "Mínimo de 50"], "filas": [
+       ["Saiko", "86", "+22", "Cumplido"],
+       ["Fr4nux", "68", "+4", "Cumplido"],
+       ["Wôlf", "67", "+3", "Cumplido"],
+       ["grangalax", "66", "+2", "Cumplido"],
+       ["Dierophant", "62", "−2", "Cumplido"],
+       ["iPredatoRz", "62", "−2", "Cumplido"],
+       ["Giroroo", "62", "−2", "Cumplido"],
+       ["GSJoseador", "58", "−6", "Cumplido"],
+       ["RDV Canyon", "47", "−17", "Faltan 3"],
+       ["TheTrevur", "15", "−49", "Faltan 35"]]},
+     "pie": "Saiko va veintidós por delante de un ritmo que el reglamento llama máximo. TheTrevur, cuarenta y nueve por detrás y con el Teemo esperando."}
+  ],
+  "sugerencias_tablon": [
+    {"id": 5, "decision": "aplicada", "motivo": "El ritmo de dos partidas al día ya sale para todos: lo esperado deja de toparse en 50 y quien pasa de 50 ve igualmente cuántas lleva de más o de menos."},
+    {"id": 6, "decision": "aplicada", "motivo": "Arreglado: a los que habían pasado de 50 partidas no les salía el contador; ahora todos ven cuántas partidas deben o llevan de más según el día del reto."}
+  ],
+  "jurado": {"pregunta": "¿De quién es la derrota ante la Diana de las catorce muertes?", "opciones": ["Del Barón, por no cerrar", "De los otros cuatro", "De la moneda"], "juicio": false},
+  "manana": [
+    {"texto": "¿Llegará GSJoseador a Esmeralda y cumplirá la única promesa viva del reto?"},
+    {"texto": "¿Volverá el Barón a sacar a Ezreal, o lo devolverá al centro de acogida?"},
+    {"texto": "¿Abrirá TheTrevur la cuenta del reto antes de que el Teemo eche raíces?"}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Cosecharás cien súbditos menos que tu rival y ganarás igual. No intentes entenderlo: cobra y vete."},
+    {"signo": "Jungla", "texto": "La Diana de ayer murió catorce veces y ganó. Muere tranquilo: siempre hay alguien perdiendo por ti en otra calle."},
+    {"signo": "Mid", "texto": "Ganarás siete duelos. Nadie te preguntará por los otros veintiún minutos."},
+    {"signo": "Tirador", "texto": "Doce muertes y victoria: día ideal para equivocarte mucho dentro de un equipo mejor que tú."},
+    {"signo": "Soporte", "texto": "Pondrás veinticinco guardianes. Lo verás todo. Ese es el problema."}
+  ],
+  "columna": {
+    "titulo": "Treinta y dos días con las setas puestas",
+    "autor": "Un Teemo de Guardia",
+    "cuerpo": [
+      "Me pusieron en el reglamento como castigo y yo me lo tomé como una cita. El farolillo rojo del reto juega una partida entera de soporte conmigo. Llevo treinta y dos días con las setas plantadas en la quedada, esperando.",
+      "TheTrevur, el farolillo, lleva quince partidas en la cuenta del reto. Desde hoy el tablón le pone al lado un número en rojo: menos cuarenta y nueve. Es lo que debe al ritmo de dos por día. Cuatro derrotas seguidas, Oro III, y su cuenta de siempre en Diamante IV, como quien tiene la casa buena y viene a dormir al trastero solo para quejarse del colchón.",
+      "Le he guardado el sitio. Le he limpiado la cerbatana. Sé que el Gran Maestre del Cangrejo no me quiere a mí: quiere a Urgot, que lleva todas sus partidas del reto. Las quince.",
+      "Quedan veintiún días. Yo no tengo prisa. Las setas no caducan."
+    ]
+  },
+  "especial": null,
+  "frase": "Ganar siete duelos y perder la partida es la forma más cara de tener razón.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}

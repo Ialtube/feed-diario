@@ -8,273 +8,385 @@
   ],
   "items": [
     {
-      "id": 0,
-      "kind": "portada",
-      "section": "PORTADA",
-      "desk": "",
-      "player": "rdv-canyon",
-      "alias": "RDV Canyon",
-      "headline": "Última hora: RDV Canyon confirma que sigue sin saber jugar (0–1)",
-      "body": "Tras 1 partidas, el veredicto es unánime: 7 muertes y un KDA de 2,14. Su campeón más sufrido hoy: Blitzcrank.",
-      "stat": "0–1",
-      "stat_label": "victorias–derrotas",
-      "severity": 100,
-      "facts": {
-        "alias": "RDV Canyon",
-        "games": 1,
-        "wl": "0–1",
-        "d": 7,
-        "kda": "2,14",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Blitzcrank",
-        "champs": "Blitzcrank",
-        "hours": "0,5"
-      }
-    },
-    {
       "id": 1,
-      "kind": "racha",
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "crónica deportiva",
+      "clave": "solokills:grangalax",
       "section": "DEPORTES",
       "desk": "Arena de Noxus",
-      "player": "gsjoseador",
-      "alias": "GSJoseador",
-      "headline": "Racha negra: 3 derrotas consecutivas para GSJoseador",
-      "body": "Ni cambiando de campeón (Xerath, Galio y Ornn) consiguió cortar la sangría. Día cerrado con 1–3.",
-      "stat": "3",
-      "stat_label": "derrotas seguidas",
-      "severity": 6,
-      "facts": {
-        "alias": "GSJoseador",
-        "games": 4,
-        "wl": "1–3",
-        "d": 17,
-        "kda": "2,29",
-        "dmg_txt": "el 21,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,0 % del daño de su equipo de media",
-        "champ": "Xerath",
-        "champs": "Xerath, Galio y Ornn",
-        "hours": "2,0",
-        "n": 3
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Le ganó siete duelos a Diana él solo. La partida se la quedó Diana",
+      "subtitulo": "El Barón de la Moneda estrena Ezreal, gana dos seguidas y pierde la tercera contra su primera maldición, a la que mata más que nadie en el mes.",
+      "body": "A las 18:56, con dos victorias seguidas en el bolsillo y un Ezreal estrenado esa misma tarde, el Barón de la Moneda salió al carril central y se encontró enfrente a una Diana. Para quien no lea la hemeroteca: Diana es su primera maldición, la del estreno con diecisiete muertes de octubre. La que inauguró el expediente.\n\nEsta vez fue al revés. grangalax le ganó siete duelos en solitario, uno detrás de otro, como quien cobra una deuda antigua. La Diana terminó con tres asesinatos y catorce muertes, y el Barón con más de mil seiscientos de oro de ventaja sobre ella. Una calle de las que se enmarcan.\n\nY perdió.\n\nPerdió en veintiocho minutos, con cinco súbditos por minuto y siete muertes propias, porque matar siete veces a la jungla rival no impide que el resto del equipo rival se pasee por las otras dos calles mientras tú celebras en la tuya. Diana no ganó ni un duelo. Ganó la partida. El forense Humoverde ya ha firmado el certificado: «Causa de la derrota: el resto del mapa».\n\nCon esa, el Barón cierra el día en 2–2. Cuatro partidas, mitad y mitad, como siempre. Diana ha retirado la denuncia: dice que ya no le hace falta.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Ezreal",
+      "entrevistado": null,
+      "pie": "Ezreal, en el carril central, buscando a alguien de su equipo que no fuera él.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 1000,
+      "facts": {},
+      "hilo": "la-moneda",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-moneda",
+        "titulo": "La moneda de grangalax",
+        "capitulo": 25,
+        "estado": "escalando"
       }
     },
     {
       "id": 2,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "Récord de iPredatoRz: 12 muertes en 29 minutos",
-      "body": "Con Kai'Sa murió cada 2:26 de media. Aun así ganaron, de milagro. El contador de muertes pidió una pausa.",
-      "stat": "12",
-      "stat_label": "muertes en una partida",
-      "severity": 5.8,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 2,
-        "wl": "2–0",
-        "d": 12,
-        "kda": "2,71",
-        "dmg_txt": "el 21,9 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,9 % del daño de su equipo de media",
-        "champ": "Kai'Sa",
-        "champs": "Kai'Sa y Lucian",
-        "hours": "1,0",
-        "kdas": "8/12/14",
-        "queue": "Ranked Solo/Dúo",
-        "mins": 29,
-        "every": "2:26",
-        "res": "victoria",
-        "res_cap": "Aun así ganaron, de milagro"
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "análisis",
+      "clave": "dia_negro:gsjoseador",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "El único que puede cumplir lo que prometió",
+      "subtitulo": "GSJoseador está a cuarenta y cinco puntos de Esmeralda en el reto. En sus cuentas, ayer, hizo lo posible por que no se notara.",
+      "body": "De los diez que se apuntaron al SoloQ Challenge prometiendo cosas, solo uno tiene la suya a tiro. Saiko prometió Aspirante y le faltan casi seiscientos puntos. grangalax prometió Maestro y le faltan novecientos. Wôlf dijo Aspirante con un grito de guerra de cuatro letras. GSJoseador dijo Esmeralda, va segundo en Platino I y le faltan cuarenta y cinco. Dos victorias. Una tarde normal.\n\nAyer tuvo la tarde, pero no la normal. Abrió a las 19:38 con un Xerath que pasó veinticinco minutos en el centro sin morirse casi y sin matar casi: un asesinato, una muerte, y presente en menos de una de cada cuatro peleas de su equipo. Un espectador con muy buena colocación. Siguió con un Galio que acabó por detrás en oro ante un Viktor, y con otro Xerath, ya de dúo con RDV Canyon, al que una Lux le pasó por encima con dieciséis asistencias.\n\nTres derrotas seguidas. Y entonces, pasadas las nueve, se fue a la calle de arriba con Ornn y ganó la partida en la que peor jugó su calle: noventa y nueve súbditos menos que el Shen rival y casi dos mil cuatrocientos de oro por detrás. Ornn es herrero. Ayer forjó una victoria sin materia prima.\n\nSu grito de guerra en el reto es «Top damage del equipo». Con Ornn, ayer, por fin jugó de top. Del daño no se sabe nada.\n\nEl Comodín de Noxus va a cumplir su promesa, casi seguro. Lo que está por ver es si lo hace gracias a la cuenta del reto o a pesar de las suyas.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "En Noxus se gana igual con espada que sin ella. Con súbditos ya es otra cosa.",
+      "meme_arriba": "Xerath, su campeón del reto",
+      "meme_abajo": "Ornn con 99 súbditos menos que el Shen",
+      "lector": null,
+      "severity": 599,
+      "facts": {},
+      "hilo": "el-reto-de-las-cuentas-nuevas",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-reto-de-las-cuentas-nuevas",
+        "titulo": "El reto de las cuentas nuevas",
+        "capitulo": 18,
+        "estado": "escalando"
       }
     },
     {
       "id": 3,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "Malversación de fondos: iPredatoRz se quedó el 21,8 % del oro y devolvió el 16,9 % del daño",
-      "body": "Con Kai'Sa recibió 4,9 puntos más de oro que de daño. El equipo pagó los objetos; el enemigo no se enteró.",
-      "stat": "−4,9",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 4.95,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 2,
-        "wl": "2–0",
-        "d": 17,
-        "kda": "2,71",
-        "dmg_txt": "el 21,9 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,9 % del daño de su equipo de media",
-        "champ": "Kai'Sa",
-        "champs": "Kai'Sa y Lucian",
-        "hours": "1,0",
-        "gold": "21,8 %",
-        "share": "16,9 %",
-        "gap": "4,9"
-      }
-    },
-    {
-      "id": 4,
-      "kind": "maldito",
-      "section": "CULTURA",
-      "desk": "Biblioteca de Shurima",
-      "player": "gsjoseador",
-      "alias": "GSJoseador",
-      "headline": "GSJoseador insiste con Xerath: 2 partidas, 2 derrotas",
-      "body": "La definición de locura es repetir lo mismo esperando otro resultado. GSJoseador lo repitió 2 veces.",
-      "stat": "0–2",
-      "stat_label": "con Xerath",
-      "severity": 4.5,
-      "facts": {
-        "alias": "GSJoseador",
-        "games": 4,
-        "wl": "1–3",
-        "d": 17,
-        "kda": "2,29",
-        "dmg_txt": "el 21,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,0 % del daño de su equipo de media",
-        "champ": "Xerath",
-        "champs": "Xerath, Galio y Ornn",
-        "hours": "2,0",
-        "n": 2
-      }
-    },
-    {
-      "id": 5,
-      "kind": "duo",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": null,
-      "alias": null,
-      "headline": "Sociedad limitada: GSJoseador + RDV Canyon se van 0–1",
-      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
-      "stat": "0–1",
-      "stat_label": "juntos",
-      "severity": 4,
-      "facts": {
-        "a": "GSJoseador",
-        "b": "RDV Canyon",
-        "w": 0,
-        "l": 1
-      }
-    },
-    {
-      "id": 6,
-      "kind": "rendicion",
-      "section": "POLÍTICA",
-      "desk": "Corte de Demacia",
-      "player": null,
-      "alias": null,
-      "headline": "Bandera blanca: GSJoseador y grangalax se rindieron 2 veces hoy",
-      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
-      "stat": "2",
-      "stat_label": "partidas rendidas",
-      "severity": 4,
-      "facts": {
-        "names": "GSJoseador y grangalax",
-        "verb": "se rindieron",
-        "n_txt": "2 veces"
-      }
-    },
-    {
-      "id": 7,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "grangalax",
-      "alias": "grangalax",
-      "headline": "Previsión para grangalax: gris durante 13 minutos",
-      "body": "Hoy pasó 13 minutos muerto, el 10,4 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
-      "stat": "13 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.8,
-      "facts": {
-        "alias": "grangalax",
-        "games": 4,
-        "wl": "2–2",
-        "d": 23,
-        "kda": "2,65",
-        "dmg_txt": "el 28,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 28,0 % del daño de su equipo de media",
-        "champ": "Ekko",
-        "champs": "Ezreal y Ekko",
-        "hours": "2,1",
-        "dead_mins": 13,
-        "dead_pct": "10,4 %"
-      }
-    },
-    {
-      "id": 8,
-      "kind": "gris",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": "rdv-canyon",
-      "alias": "RDV Canyon",
-      "headline": "Día anodino para RDV Canyon (0–1), lo cual para él ya es un éxito",
-      "body": "Sin escándalos, sin hazañas. La redacción se ha quedado sin material, que es lo más cerca que estará de un elogio.",
-      "stat": "0–1",
-      "stat_label": "victorias–derrotas",
-      "severity": 1,
-      "facts": {
-        "alias": "RDV Canyon",
-        "games": 1,
-        "wl": "0–1",
-        "d": 7,
-        "kda": "2,14",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Blitzcrank",
-        "champs": "Blitzcrank",
-        "hours": "0,5"
-      }
-    },
-    {
-      "id": 9,
-      "kind": "mencion",
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "comunicado oficial",
+      "clave": "faro:grangalax",
       "section": "EL FARO DE LA ESPERANZA",
       "desk": "Centinelas de la Luz",
       "player": "grangalax",
       "alias": "grangalax",
-      "headline": "Una luz en la Ruina: grangalax (2–2) no ha sido el peor",
-      "body": "Los Centinelas de la Luz confirman un rayo de esperanza en el grupo: KDA 2,65. Que nadie se emocione; mañana vuelve la Niebla.",
-      "stat": "2–2",
-      "stat_label": "victorias–derrotas",
-      "severity": 0.5,
-      "facts": {
-        "alias": "grangalax",
-        "games": 4,
-        "wl": "2–2",
-        "d": 23,
-        "kda": "2,65",
-        "dmg_txt": "el 28,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 28,0 % del daño de su equipo de media",
-        "champ": "Ekko",
-        "champs": "Ezreal y Ekko",
-        "hours": "2,1"
+      "headline": "Los Centinelas certifican un Ezreal que disparaba hacia delante",
+      "subtitulo": "",
+      "body": "Los Centinelas de la Luz hacen constar que a las 18:12 de ayer el Barón de la Moneda llevó un Ezreal al carril central, se quedó la primera sangre y no la devolvió. Once asesinatos, tres muertes y un tercio del daño de todo su equipo: por primera vez en semanas, grangalax disparó hacia el enemigo y no hacia su propio contador de muertes. Ganó en treinta minutos, con ventaja de oro sobre el Malzahar rival.\n\nLos Centinelas también hacen constar, por rigor, que ese mismo Malzahar le sacó cuarenta súbditos de cosecha. Una victoria limpia, salvo por la parte en la que el rival recogió más que él.\n\nFirmado: T. Candil, becario, en funciones de lámpara.",
+      "stat": "11/3/3",
+      "stat_label": "el Ezreal de las 18:12",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 398,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 4,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "parte policial",
+      "clave": "muertes:ipredatorz",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Doce muertes, una victoria y ningún sospechoso",
+      "subtitulo": "",
+      "body": "Hechos: a las 22:07, en una partida clasificatoria de veintinueve minutos, la Kai'Sa de iPredatoRz murió doce veces, una cada dos minutos y medio. Agentes: el comisario Cobretuerca y una brigada que llegó tarde a casi todas. Resultado: victoria.\n\nLa Comisaría no sabe dónde archivarlo. La fallecida acabó con casi tres mil de oro más que el Lucian rival, que también murió doce veces, y el atestado describe la escena como «dos tiradores turnándose para morir hasta que uno de los dos equipos se aburrió». Treinta y cinco minutos después, iPredatoRz cogió precisamente un Lucian, hizo trece asesinatos y casi el triple de daño a objetivos que la Kai'Sa en toda su vida.\n\nEl Fantasma cierra el día 2–0. Cobretuerca lo ha archivado como homicidio imprudente con final feliz.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Kai'Sa",
+      "entrevistado": null,
+      "pie": "Kai'Sa, en la camilla, preguntando si al menos ganaron.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 397,
+      "facts": {},
+      "hilo": "el-regreso-del-fantasma",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-regreso-del-fantasma",
+        "titulo": "El regreso del Fantasma",
+        "capitulo": 9,
+        "estado": "escalando"
       }
     },
     {
-      "id": 10,
-      "kind": "ausentes",
-      "section": "AUSENTES",
-      "desk": "Perdidos en el Vacío",
+      "id": 5,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "noticia",
+      "clave": null,
+      "section": "SOCIEDAD",
+      "desk": "La redacción",
       "player": null,
       "alias": null,
-      "headline": "Ausentes hoy: Fr4nux, Dierophant, TheTrevur, Giroroo, Wôlf y Saiko",
-      "body": "Sus equipos habituales lo celebran. Mañana volverán, como siempre.",
-      "stat": "6",
-      "stat_label": "no jugaron",
-      "severity": 0.2,
-      "facts": {
-        "names": "Fr4nux, Dierophant, TheTrevur, Giroroo, Wôlf y Saiko"
+      "headline": "La redacción reabre doce días después. La llave la tenía el contable",
+      "subtitulo": "",
+      "body": "Doce días ha salido El Rincón del Feeder sin redacción, con la imprenta firmando sola portadas de una línea que nadie se atrevió a corregir. El director Plumanegra, que había cambiado la cerradura para que la Gaceta dejara de robarle exclusivas, durmió con la única llave encima y a la mañana siguiente no la encontraba.\n\nLo que ha descubierto el becario Tobías Candil, a la luz de las velas y revolviendo el cajón de la Lonja, es que no era la única. Había una copia, encargada por el propio director y entregada a Barbanegra el Contable «como garantía de lo que se le debe». El hombre al que el director protege tenía, literalmente, la puerta de la casa, y la tuvo cerrada hasta que alguien le levantó la suspensión.\n\nEsta mañana Barbanegra abrió, colgó el abrigo y volvió a cotizar a la gente. La Gaceta de Noxus lo había publicado a las seis. Candil jura que él no ha dicho nada a nadie. Nadie le ha preguntado.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 396,
+      "facts": {},
+      "hilo": "el-papel-de-barbanegra",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-papel-de-barbanegra",
+        "titulo": "El papel que ya no vale nada",
+        "capitulo": 6,
+        "estado": "desenlace"
       }
+    },
+    {
+      "id": 6,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "entrevista",
+      "clave": "estreno:grangalax:Ezreal",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "«Es la primera vez que me sacan y no me muero nada más llegar»",
+      "subtitulo": "Ezreal ha pasado por tres casas del grupo. En dos le maltrataron. Ayer, el Barón le estrenó y le ganó dos de tres.",
+      "body": "Cuatro derrotas de cuatro con iPredatoRz, un 0/5/2 con Fr4nux y, ayer, tres salidas con grangalax. Hablamos con Ezreal en el centro de acogida de Piltover.\n\n— ¿Cómo se encuentra? — Desorientado. Es la primera vez que alguien me saca y no me muero nada más llegar. — El Barón le jugó de tirador y de centro. — De tirador, cuarenta minutos y dieciocho asistencias; ahí no me quejo. En el centro me usó de cuchillo: siete duelos contra una Diana. Luego perdimos, claro. Al final siempre es él. — ¿Volvería con iPredatoRz? — Ayer se cogió un Lucian y ganó. Conmigo no ganó ni una. Me lo tomo como algo personal. — ¿Y con Fr4nux? — Fr4nux me tiene entre sus tres campeones más jugados del reto. Eso dice más del reto que de mí.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Ezreal",
+      "entrevistado": "Ezreal",
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 395,
+      "facts": {},
+      "hilo": "el-ezreal-de-acogida",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-ezreal-de-acogida",
+        "titulo": "El Ezreal de acogida",
+        "capitulo": 1,
+        "estado": "abierto"
+      }
+    },
+    {
+      "id": 7,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "carta al director",
+      "clave": null,
+      "section": "OPINIÓN",
+      "desk": "",
+      "player": "rdv-canyon",
+      "alias": "RDV Canyon",
+      "headline": "Carta de un gancho que ya no sabe a quién agarrar",
+      "subtitulo": "",
+      "body": "Señor director: le escribe Blitzcrank, gólem de vapor, desde el almacén de Zaun donde me guardan entre denuncia y denuncia. No es la primera vez que me dirijo a esta casa, y los apellidos se repiten. Ayer RDV Canyon volvió a por mí a las 20:45, en dúo con GSJoseador, contra un Bard.\n\nPuso veinticinco guardianes. Sesenta y uno de visión. Vimos todo el mapa con una claridad estupenda: vimos al Bard sacarnos casi dos mil quinientos de oro, vimos sus veinticinco asistencias y vimos las siete veces que me mataron, la última en el minuto treinta, con el nexo ya despidiéndose.\n\nNo pido mucho. Pido que, si me van a sacar a perder, por lo menos no me lo dejen ver todo tan bien. Atentamente, Blitzcrank.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Blitzcrank",
+      "entrevistado": null,
+      "pie": "Blitzcrank, oxidadísimo, tras su enésima jornada de visión total.",
+      "meme_arriba": "Veinticinco guardianes",
+      "meme_abajo": "Para ver la derrota en alta definición",
+      "lector": null,
+      "severity": 394,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 8,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "soloq_promesa:saiko:Mastersuftine#6535",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "saiko",
+      "alias": null,
+      "headline": "Veintidós por encima",
+      "subtitulo": "",
+      "body": "El tablón del reto ya enseña a todos cuántas partidas llevan frente al ritmo de dos por día, también a los que pasan de cincuenta. Primer retratado: Saiko, ochenta y seis partidas el día treinta y dos, veintidós por encima del ritmo que marca el reglamento. Sigue líder en Esmeralda II sin haber jugado ayer. El Comité no ha dicho nada.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 193,
+      "facts": {},
+      "hilo": "el-que-no-sabe-irse-a-casa",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-que-no-sabe-irse-a-casa",
+        "titulo": "El que no sabe irse a casa",
+        "capitulo": 16,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 9,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "soloq_escalada:fr4nux:ReavendeMan#2719",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "fr4nux",
+      "alias": null,
+      "headline": "Sube ochenta y uno y sigue donando",
+      "subtitulo": "",
+      "body": "Fr4nux sube ochenta y un puntos en el último parte del reto con un 5–5: ganar la mitad y subir, una especialidad. Escala al séptimo puesto, en Platino III, y conserva en el muro el título de Donante de LP, con un 44 % de victorias. Riot agradece su generosidad.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 192,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 10,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "soloq_adelantado:dierophant:smilesdeath#6859",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "dierophant",
+      "alias": null,
+      "headline": "La luz, por fin, le guía",
+      "subtitulo": "",
+      "body": "Dierophant se apuntó al reto con un ruego: «Que la luz de grangalax me guíe». Ya le guía. El Barón le adelanta, sube al cuarto, y Dierophant cae dos puestos y vuelve a Platino II. Le guía desde delante.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 191,
+      "facts": {},
+      "hilo": "la-luz-de-grangalax",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-luz-de-grangalax",
+        "titulo": "La luz de grangalax",
+        "capitulo": 10,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 11,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "anuncio por palabras",
+      "clave": "soloq_promesa:rdv-canyon:FisityBard#3700",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "rdv-canyon",
+      "alias": "RDV Canyon",
+      "headline": "Faltan tres",
+      "subtitulo": "",
+      "body": "BUSCO tres partidas para llegar a cincuenta y poder optar a algo. Llevo cuarenta y siete y prometí Diamante: me faltan seiscientos cincuenta y nueve puntos. Pago en guardianes; ayer puse veinticinco en una sola partida y no sirvieron de nada. Preguntar por Minguez.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 190,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 12,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "hace una semana",
+      "clave": "hemeroteca:2026-11-25",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": null,
+      "alias": null,
+      "headline": "Hace una semana: cuarenta y seis",
+      "subtitulo": "",
+      "body": "El 25 de noviembre este periódico abría con Saiko: 1–4 y cuarenta y seis muertes en cinco partidas. Una semana después lidera el reto sin jugar. La hemeroteca no encuentra la relación. El reto, tampoco.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 189,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     }
   ],
-  "frase": "El LP no se pierde, se transforma en el del rival.",
+  "frase": "Ganar siete duelos y perder la partida es la forma más cara de tener razón.",
   "ranking": [
     {
       "slug": "rdv-canyon",
@@ -2045,5 +2157,605 @@
     "acertantes": [],
     "votos": {},
     "estado": "ok"
-  }
+  },
+  "items_plantilla": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "rdv-canyon",
+      "alias": "RDV Canyon",
+      "headline": "Última hora: RDV Canyon confirma que sigue sin saber jugar (0–1)",
+      "body": "Tras 1 partidas, el veredicto es unánime: 7 muertes y un KDA de 2,14. Su campeón más sufrido hoy: Blitzcrank.",
+      "stat": "0–1",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "RDV Canyon",
+        "games": 1,
+        "wl": "0–1",
+        "d": 7,
+        "kda": "2,14",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Blitzcrank",
+        "champs": "Blitzcrank",
+        "hours": "0,5"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "racha",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "Racha negra: 3 derrotas consecutivas para GSJoseador",
+      "body": "Ni cambiando de campeón (Xerath, Galio y Ornn) consiguió cortar la sangría. Día cerrado con 1–3.",
+      "stat": "3",
+      "stat_label": "derrotas seguidas",
+      "severity": 6,
+      "facts": {
+        "alias": "GSJoseador",
+        "games": 4,
+        "wl": "1–3",
+        "d": 17,
+        "kda": "2,29",
+        "dmg_txt": "el 21,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,0 % del daño de su equipo de media",
+        "champ": "Xerath",
+        "champs": "Xerath, Galio y Ornn",
+        "hours": "2,0",
+        "n": 3
+      }
+    },
+    {
+      "id": 2,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Récord de iPredatoRz: 12 muertes en 29 minutos",
+      "body": "Con Kai'Sa murió cada 2:26 de media. Aun así ganaron, de milagro. El contador de muertes pidió una pausa.",
+      "stat": "12",
+      "stat_label": "muertes en una partida",
+      "severity": 5.8,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 2,
+        "wl": "2–0",
+        "d": 12,
+        "kda": "2,71",
+        "dmg_txt": "el 21,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,9 % del daño de su equipo de media",
+        "champ": "Kai'Sa",
+        "champs": "Kai'Sa y Lucian",
+        "hours": "1,0",
+        "kdas": "8/12/14",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 29,
+        "every": "2:26",
+        "res": "victoria",
+        "res_cap": "Aun así ganaron, de milagro"
+      }
+    },
+    {
+      "id": 3,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Malversación de fondos: iPredatoRz se quedó el 21,8 % del oro y devolvió el 16,9 % del daño",
+      "body": "Con Kai'Sa recibió 4,9 puntos más de oro que de daño. El equipo pagó los objetos; el enemigo no se enteró.",
+      "stat": "−4,9",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 4.95,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 2,
+        "wl": "2–0",
+        "d": 17,
+        "kda": "2,71",
+        "dmg_txt": "el 21,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,9 % del daño de su equipo de media",
+        "champ": "Kai'Sa",
+        "champs": "Kai'Sa y Lucian",
+        "hours": "1,0",
+        "gold": "21,8 %",
+        "share": "16,9 %",
+        "gap": "4,9"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "maldito",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "GSJoseador insiste con Xerath: 2 partidas, 2 derrotas",
+      "body": "La definición de locura es repetir lo mismo esperando otro resultado. GSJoseador lo repitió 2 veces.",
+      "stat": "0–2",
+      "stat_label": "con Xerath",
+      "severity": 4.5,
+      "facts": {
+        "alias": "GSJoseador",
+        "games": 4,
+        "wl": "1–3",
+        "d": 17,
+        "kda": "2,29",
+        "dmg_txt": "el 21,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,0 % del daño de su equipo de media",
+        "champ": "Xerath",
+        "champs": "Xerath, Galio y Ornn",
+        "hours": "2,0",
+        "n": 2
+      }
+    },
+    {
+      "id": 5,
+      "kind": "duo",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "Sociedad limitada: GSJoseador + RDV Canyon se van 0–1",
+      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
+      "stat": "0–1",
+      "stat_label": "juntos",
+      "severity": 4,
+      "facts": {
+        "a": "GSJoseador",
+        "b": "RDV Canyon",
+        "w": 0,
+        "l": 1
+      }
+    },
+    {
+      "id": 6,
+      "kind": "rendicion",
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": null,
+      "alias": null,
+      "headline": "Bandera blanca: GSJoseador y grangalax se rindieron 2 veces hoy",
+      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
+      "stat": "2",
+      "stat_label": "partidas rendidas",
+      "severity": 4,
+      "facts": {
+        "names": "GSJoseador y grangalax",
+        "verb": "se rindieron",
+        "n_txt": "2 veces"
+      }
+    },
+    {
+      "id": 7,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Previsión para grangalax: gris durante 13 minutos",
+      "body": "Hoy pasó 13 minutos muerto, el 10,4 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
+      "stat": "13 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.8,
+      "facts": {
+        "alias": "grangalax",
+        "games": 4,
+        "wl": "2–2",
+        "d": 23,
+        "kda": "2,65",
+        "dmg_txt": "el 28,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 28,0 % del daño de su equipo de media",
+        "champ": "Ekko",
+        "champs": "Ezreal y Ekko",
+        "hours": "2,1",
+        "dead_mins": 13,
+        "dead_pct": "10,4 %"
+      }
+    },
+    {
+      "id": 8,
+      "kind": "gris",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "rdv-canyon",
+      "alias": "RDV Canyon",
+      "headline": "Día anodino para RDV Canyon (0–1), lo cual para él ya es un éxito",
+      "body": "Sin escándalos, sin hazañas. La redacción se ha quedado sin material, que es lo más cerca que estará de un elogio.",
+      "stat": "0–1",
+      "stat_label": "victorias–derrotas",
+      "severity": 1,
+      "facts": {
+        "alias": "RDV Canyon",
+        "games": 1,
+        "wl": "0–1",
+        "d": 7,
+        "kda": "2,14",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Blitzcrank",
+        "champs": "Blitzcrank",
+        "hours": "0,5"
+      }
+    },
+    {
+      "id": 9,
+      "kind": "mencion",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Una luz en la Ruina: grangalax (2–2) no ha sido el peor",
+      "body": "Los Centinelas de la Luz confirman un rayo de esperanza en el grupo: KDA 2,65. Que nadie se emocione; mañana vuelve la Niebla.",
+      "stat": "2–2",
+      "stat_label": "victorias–derrotas",
+      "severity": 0.5,
+      "facts": {
+        "alias": "grangalax",
+        "games": 4,
+        "wl": "2–2",
+        "d": 23,
+        "kda": "2,65",
+        "dmg_txt": "el 28,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 28,0 % del daño de su equipo de media",
+        "champ": "Ekko",
+        "champs": "Ezreal y Ekko",
+        "hours": "2,1"
+      }
+    },
+    {
+      "id": 10,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Ausentes hoy: Fr4nux, Dierophant, TheTrevur, Giroroo, Wôlf y Saiko",
+      "body": "Sus equipos habituales lo celebran. Mañana volverán, como siempre.",
+      "stat": "6",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "Fr4nux, Dierophant, TheTrevur, Giroroo, Wôlf y Saiko"
+      }
+    }
+  ],
+  "canon_cambios": {
+    "hilos": [
+      {
+        "id": "la-moneda",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "El Barón vuelve a la portada tras doce días de redacción cerrada: estrena Ezreal, gana dos y pierde la tercera ganándole siete duelos a Diana, su primera maldición (3/14/1). Cierra 2–2.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "el-reto-de-las-cuentas-nuevas",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "Día 32: GSJoseador, segundo en Platino I, a 45 puntos de Esmeralda, el único con su promesa a tiro; en sus cuentas pierde tres y gana con un Ornn con 99 súbditos menos. Fr4nux sube 81 y escala al séptimo.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-regreso-del-fantasma",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "iPredatoRz gana con una Kai'Sa que muere doce veces ante un Lucian que también muere doce, y después gana con Lucian 13/5/11: 2–0.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "la-luz-de-grangalax",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "El Barón adelanta a Dierophant en el reto: cuarto contra quinto. La luz le guía desde delante.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-que-no-sabe-irse-a-casa",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "El tablón enseña ya el ritmo a todos: Saiko, 86 partidas el día 32, veintidós por encima de las dos diarias. Líder sin jugar.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-papel-de-barbanegra",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "desenlace",
+        "resumen": "La redacción pasa doce días cerrada: el director perdió la única llave. Candil descubre que había una copia, entregada a Barbanegra como garantía de la deuda; el contable abre la redacción en cuanto le levantan la suspensión.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "la-guerra-de-los-periodicos",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "La Gaceta le roba al Rincón la exclusiva de la llave de Barbanegra y la publica a las seis, tres horas antes; además sale en defensa de los siete duelos del Barón.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-ezreal-de-acogida",
+        "accion": "abrir",
+        "titulo": "El Ezreal de acogida",
+        "estado": "abierto",
+        "resumen": "Ezreal, maltratado por iPredatoRz (0–4) y Fr4nux, cae en manos del Barón, que lo estrena y le gana dos de tres.",
+        "protagonistas": [
+          "grangalax",
+          "ipredatorz",
+          "fr4nux"
+        ],
+        "reparto": []
+      }
+    ],
+    "personajes": {
+      "grangalax": {
+        "apodo": "el verdugo de Diana",
+        "arco": {
+          "tipo": "en pausa",
+          "texto": "Estrena Ezreal, siete duelos ganados a Diana y la partida perdida: 2–2 exacto. En el reto adelanta a Dierophant; su cuenta principal sigue en Plata I."
+        }
+      },
+      "gsjoseador": {
+        "arco": {
+          "tipo": "ascenso",
+          "texto": "A cuarenta y cinco puntos de cumplir la única promesa del reto, pierde tres en sus cuentas y gana la peor con Ornn."
+        }
+      }
+    },
+    "elenco": [
+      {
+        "nombre": "Barbanegra el Contable",
+        "actualizar": true,
+        "estado": "Readmitido: guardaba la copia de la llave y abrió la redacción tras doce días cerrada"
+      },
+      {
+        "nombre": "Don Evaristo Plumanegra",
+        "actualizar": true,
+        "estado": "Perdió la única llave de la cerradura nueva; la redacción estuvo doce días cerrada hasta que Barbanegra abrió con su copia"
+      },
+      {
+        "nombre": "Tobías Candil",
+        "actualizar": true,
+        "estado": "Descubrió la copia de la llave de Barbanegra; la Gaceta lo publicó tres horas antes que el Rincón, y nadie le ha preguntado cómo"
+      }
+    ],
+    "costumbres": [
+      "Los martes sin Flex, la SoloQ va por relevos: el Barón de cinco a siete de la tarde, GSJoseador de siete y media a diez y iPredatoRz cierra pasadas las diez."
+    ],
+    "chistes": [
+      "la moneda de grangalax"
+    ],
+    "sindicato": [
+      {
+        "campeon": "Xerath",
+        "jugador": "gsjoseador",
+        "motivo": "Dos salidas en una tarde y dos derrotas; en la primera, veinticinco minutos para un asesinato y una pelea de cada cuatro"
+      },
+      {
+        "campeon": "Blitzcrank",
+        "jugador": "rdv-canyon",
+        "motivo": "Veinticinco guardianes para ver con todo detalle siete muertes y un Bard con veinticinco asistencias"
+      }
+    ]
+  },
+  "tiempo": [
+    {
+      "jugador": "rdv-canyon",
+      "texto": "Tres minutos de gris y visibilidad total con veinticinco guardianes. La derrota se verá venir desde muy lejos."
+    },
+    {
+      "jugador": "gsjoseador",
+      "texto": "Siete minutos de gris repartidos en cuatro partidas. Despejado en Xerath, que casi no murió; tormenta en todo lo demás."
+    },
+    {
+      "jugador": "ipredatorz",
+      "texto": "Chubascos de pantalla gris con la Kai'Sa, doce, y claros con Lucian. Se recomienda no salir sin un tirador de repuesto."
+    },
+    {
+      "jugador": "grangalax",
+      "texto": "Niebla Negra de trece minutos sobre el carril central, con claros a media tarde. Para la noche se espera una Diana."
+    }
+  ],
+  "angulos_usados": [
+    "solokills:grangalax",
+    "dia_negro:gsjoseador",
+    "faro:grangalax",
+    "muertes:ipredatorz",
+    "estreno:grangalax:Ezreal",
+    "soloq_promesa:saiko:Mastersuftine#6535",
+    "soloq_escalada:fr4nux:ReavendeMan#2719",
+    "soloq_adelantado:dierophant:smilesdeath#6859",
+    "soloq_promesa:rdv-canyon:FisityBard#3700",
+    "hemeroteca:2026-11-25"
+  ],
+  "horoscopo": [
+    {
+      "signo": "Top",
+      "texto": "Cosecharás cien súbditos menos que tu rival y ganarás igual. No intentes entenderlo: cobra y vete."
+    },
+    {
+      "signo": "Jungla",
+      "texto": "La Diana de ayer murió catorce veces y ganó. Muere tranquilo: siempre hay alguien perdiendo por ti en otra calle."
+    },
+    {
+      "signo": "Mid",
+      "texto": "Ganarás siete duelos. Nadie te preguntará por los otros veintiún minutos."
+    },
+    {
+      "signo": "Tirador",
+      "texto": "Doce muertes y victoria: día ideal para equivocarte mucho dentro de un equipo mejor que tú."
+    },
+    {
+      "signo": "Soporte",
+      "texto": "Pondrás veinticinco guardianes. Lo verás todo. Ese es el problema."
+    }
+  ],
+  "template_frase": "El LP no se pierde, se transforma en el del rival.",
+  "columna": {
+    "titulo": "Treinta y dos días con las setas puestas",
+    "autor": "Un Teemo de Guardia",
+    "cuerpo": [
+      "Me pusieron en el reglamento como castigo y yo me lo tomé como una cita. El farolillo rojo del reto juega una partida entera de soporte conmigo. Llevo treinta y dos días con las setas plantadas en la quedada, esperando.",
+      "TheTrevur, el farolillo, lleva quince partidas en la cuenta del reto. Desde hoy el tablón le pone al lado un número en rojo: menos cuarenta y nueve. Es lo que debe al ritmo de dos por día. Cuatro derrotas seguidas, Oro III, y su cuenta de siempre en Diamante IV, como quien tiene la casa buena y viene a dormir al trastero solo para quejarse del colchón.",
+      "Le he guardado el sitio. Le he limpiado la cerbatana. Sé que el Gran Maestre del Cangrejo no me quiere a mí: quiere a Urgot, que lleva todas sus partidas del reto. Las quince.",
+      "Quedan veintiún días. Yo no tengo prisa. Las setas no caducan."
+    ]
+  },
+  "especial": null,
+  "gaceta": {
+    "titular": "¡EXCLUSIVA! EL CONTABLE TENÍA LA LLAVE DEL RINCÓN",
+    "cuerpo": "Mientras El Rincón del Feeder pasaba doce días con la persiana bajada, esta casa ya sabía por qué: la única copia de la llave de su redacción estaba en el bolsillo de Barbanegra, el contable SUSPENDIDO al que el director Plumanegra protege como a un hijo. Lo publicamos a las seis. Ellos lo confirman a las nueve, con su puntualidad habitual.\n\nY ya que vuelven, que vuelvan con vergüenza: grangalax gana SIETE duelos contra una Diana y el Rincón lo saca como derrota. En Noxus, al que mata siete veces a la jungla rival se le hace una estatua, no una portada. Fuentes de toda solvencia señalan a los otros cuatro. ¡Que se investigue!",
+    "firma": "Valeria Puñoférreo"
+  },
+  "jurado": {
+    "pregunta": "¿De quién es la derrota ante la Diana de las catorce muertes?",
+    "opciones": [
+      "Del Barón, por no cerrar",
+      "De los otros cuatro",
+      "De la moneda"
+    ],
+    "juicio": false
+  },
+  "jurado_veredicto": null,
+  "manana": [
+    {
+      "texto": "¿Llegará GSJoseador a Esmeralda y cumplirá la única promesa viva del reto?"
+    },
+    {
+      "texto": "¿Volverá el Barón a sacar a Ezreal, o lo devolverá al centro de acogida?"
+    },
+    {
+      "texto": "¿Abrirá TheTrevur la cuenta del reto antes de que el Teemo eche raíces?"
+    }
+  ],
+  "promesas": [],
+  "tablon": [],
+  "sugerencias_tablon": [
+    {
+      "id": 5,
+      "decision": "aplicada",
+      "motivo": "El ritmo de dos partidas al día ya sale para todos: lo esperado deja de toparse en 50 y quien pasa de 50 ve igualmente cuántas lleva de más o de menos."
+    },
+    {
+      "id": 6,
+      "decision": "aplicada",
+      "motivo": "Arreglado: a los que habían pasado de 50 partidas no les salía el contador; ahora todos ven cuántas partidas deben o llevan de más según el día del reto."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia",
+      "tipo": "tabla",
+      "titulo": "¿Quién va al día?",
+      "datos": {
+        "columnas": [
+          "Jugador",
+          "Jugadas",
+          "Frente a 64",
+          "Mínimo de 50"
+        ],
+        "filas": [
+          [
+            "Saiko",
+            "86",
+            "+22",
+            "Cumplido"
+          ],
+          [
+            "Fr4nux",
+            "68",
+            "+4",
+            "Cumplido"
+          ],
+          [
+            "Wôlf",
+            "67",
+            "+3",
+            "Cumplido"
+          ],
+          [
+            "grangalax",
+            "66",
+            "+2",
+            "Cumplido"
+          ],
+          [
+            "Dierophant",
+            "62",
+            "−2",
+            "Cumplido"
+          ],
+          [
+            "iPredatoRz",
+            "62",
+            "−2",
+            "Cumplido"
+          ],
+          [
+            "Giroroo",
+            "62",
+            "−2",
+            "Cumplido"
+          ],
+          [
+            "GSJoseador",
+            "58",
+            "−6",
+            "Cumplido"
+          ],
+          [
+            "RDV Canyon",
+            "47",
+            "−17",
+            "Faltan 3"
+          ],
+          [
+            "TheTrevur",
+            "15",
+            "−49",
+            "Faltan 35"
+          ]
+        ]
+      },
+      "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 32: 64). Ahora sale también para los que pasan de 50",
+      "pie": "Saiko va veintidós por delante de un ritmo que el reglamento llama máximo. TheTrevur, cuarenta y nueve por detrás y con el Teemo esperando.",
+      "sugerencia": 4
+    }
+  ],
+  "ai": {
+    "version": 1,
+    "updated_at": 1796247822072,
+    "firma": "Claude",
+    "stale": false,
+    "formato": 2
+  },
+  "written_by": "Claude",
+  "lectores_ayer": {
+    "edicion": "2026-12-01",
+    "mas_reaccionadas": [],
+    "comentarios": []
+  },
+  "jurado_ayer": null,
+  "quien_fue_ayer": null,
+  "cotillas": []
 }
