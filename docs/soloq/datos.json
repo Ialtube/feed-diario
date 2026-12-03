@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796318766053,
+ "actualizado": 1796319334109,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -57,12 +57,12 @@
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
-   "liga": "Platino II · 85 LP",
-   "lp_hoy": 0,
-   "partidas": 68,
-   "victorias": 33,
+   "liga": "Platino I · 45 LP",
+   "lp_hoy": 60,
+   "partidas": 69,
+   "victorias": 34,
    "derrotas": 35,
-   "racha": -5
+   "racha": 1
   },
   {
    "puesto": 5,
@@ -117,12 +117,12 @@
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
-   "liga": "Platino III · 41 LP",
-   "lp_hoy": 0,
-   "partidas": 47,
+   "liga": "Platino III · 31 LP",
+   "lp_hoy": -10,
+   "partidas": 48,
    "victorias": 25,
-   "derrotas": 22,
-   "racha": -1
+   "derrotas": 23,
+   "racha": -2
   },
   {
    "puesto": 10,
