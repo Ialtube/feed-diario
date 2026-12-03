@@ -1,0 +1,182 @@
+{
+  "piezas": [
+    {
+      "angulo": "a2", "peso": "grande", "portada": true, "formato": "crónica", "hilo": "la-luz-de-grangalax",
+      "seccion": "SOLOQ CHALLENGE", "player": "grangalax",
+      "headline": "El discípulo llegó a Esmeralda. Al guía se le fundió la bombilla",
+      "subtitulo": "Dierophant cumple su promesa con un cinco a dos; el Barón, al que rezaba, encadena su quinta derrota y baja a Platino II",
+      "body": "Dierophant se apuntó al SoloQ Challenge con una plegaria por grito de guerra: «Que la luz de grangalax me guíe». Durante un mes la frase sonó a chiste. Ayer sonó a método: el discípulo ganó cinco de siete, subió ciento treinta puntos, entró en Esmeralda IV y cumplió lo que había prometido. Tercero del reto, dos puestos más arriba que por la mañana.\n\nLa luz, mientras tanto, estaba en otra partida. El Barón de la Moneda jugó cuatro en la cuenta del reto y perdió las cuatro, diez puntos cada vez, con la regularidad de un cobrador del frac. A la primera se le cayó el Platino I, que tenía con cero puntos de margen; a la cuarta ya iba por Platino II con sesenta y la racha en cinco. Quinto del reto. Prometió Maestro.\n\nPor la noche, en su cuenta de siempre, sacó el Ezreal que había adoptado la víspera y lo perdió también. Cinco derrotas en un día y la General de la vergüenza, que llevaba semanas cortejándole, le entregó el primer puesto sin ceremonia.\n\nEn los Centinelas de la Luz el caso se estudia ya como fenómeno óptico: un farol que ilumina perfectamente a los demás y deja a oscuras exactamente el metro cuadrado donde está él. El Hermano Venda, desde su nuevo despacho en la Gaceta, ha pedido la patente.\n\nAl Barón le faltan novecientos cuarenta puntos para la promesa y veinte días para conseguirlos. A Dierophant no le falta nada. Ni guía.",
+      "meme": {"plantilla": "astronaut", "lineas": ["¿Entonces la luz de grangalax nunca alumbró?", "Siempre alumbró", "Dierophant, en Esmeralda", "El Barón, en Platino II"]},
+      "pie": "Los Centinelas de la Luz confirman que la lámpara funciona. En otras manos."
+    },
+    {
+      "angulo": "a12", "peso": "grande", "formato": "perfil", "hilo": "el-reto-de-las-cuentas-nuevas",
+      "seccion": "EL FARO DE LA ESPERANZA", "campeon": "Xerath",
+      "headline": "El Comodín ya no hace falta que lo saquen de la manga",
+      "subtitulo": "GSJoseador cumple Esmeralda, segundo del reto, y lo celebra ganando una partida en la que perdió su calle por casi seis mil de oro",
+      "body": "GSJoseador se apuntó al reto con dos promesas: Esmeralda y «top damage del equipo». La primera la firmó ayer. Tres victorias y una derrota en la cuenta comprada, ochenta puntos y Esmeralda IV. Segundo del reto, por detrás de un Saiko que manda sin tocar el ratón. De diez inscritos que juraron cosas, es el primero que puede enseñar el papel firmado. Dierophant llegó el mismo día, pero tarde para la foto.\n\nEl perfil completo tiene más sombras que luces, como todos los perfiles que publica este Faro. Es el tipo que hace poco más de un mes encadenaba diez derrotas seguidas y al que el periódico apodó «el equipaje». El que heredó las maldiciones del Barón y de Wôlf y les sacó victorias, porque a un comodín no se le pregunta de quién era la carta. El que el martes perdió dos Xerath en una tarde y vio a su propio campeón presentar denuncia en el Sindicato.\n\nAnoche Xerath retiró la denuncia a medias. GSJoseador lo sacó a las once menos diez en su cuenta principal y ganó, pero la calle se la quedó un Yone con quince asesinatos: casi seis mil de oro de diferencia y ciento sesenta y tres súbditos menos. Una partida ganada desde la última fila del instituto, copiando del de al lado.\n\nLa Gaceta de Noxus publicó su Esmeralda a las seis de la mañana con el titular «¡CUMPLIÓ!», tres horas antes que este periódico. Que conste que aquí también lo sabíamos. Lo estábamos comprobando, que es una costumbre que en Noxus no tienen.\n\nLe queda lo del daño. Eso no lo ha prometido nadie más, así que tampoco lo va a cumplir nadie más.",
+      "pie": "Xerath, máquina de ganar partidas a distancia. Muy a distancia de su calle."
+    },
+    {
+      "angulo": "a6", "peso": "mediana", "formato": "boletín médico", "seccion": "SALUD", "player": "rdv-canyon",
+      "headline": "Pronóstico reservado para la gema de Targon",
+      "subtitulo": "Los Laboratorios de Zaun ingresan al Taric de RDV Canyon tras encajar casi una cuarta parte del daño de su equipo",
+      "body": "Parte de los Laboratorios de Zaun, firmado por el doctor Humoverde a las tres y media de la tarde. Paciente: Taric, guardián de las estrellas, en manos de RDV Canyon. Ingresa con doce muertes en treinta y cinco minutos, tres de ellas en el mismo punto exacto del mapa, y con el veinticuatro por ciento del daño de su equipo recibido en el cuerpo.\n\nEl forense describe el cuadro como «escudo humano sin el escudo». El paciente participó en siete de cada diez asesinatos de su equipo y no evitó ninguno de los suyos. Una hora antes, el mismo soporte había caído doce veces con Blitzcrank; por la mañana había ganado dos. Cierra el día dos a dos, con treinta y siete muertes repartidas entre cuatro partidas.\n\nHumoverde, que cobra por autopsia, ha pedido que no le den el alta.",
+      "stat": "37", "stat_label": "muertes en un día de soporte, cuatro partidas"
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "nota de prensa", "seccion": "SOLOQ CHALLENGE", "player": "rdv-canyon",
+      "hilo": "el-reto-de-las-cuentas-nuevas",
+      "headline": "El Comité recuerda que el reto se juega en la cuenta del reto",
+      "body": "El Comité del SoloQ Challenge comunica que RDV Canyon dedicó la jornada del miércoles a jugar cuatro partidas de Solo/Dúo, de las once y media de la mañana a las tres y media de la tarde, todas ellas en una cuenta que no participa en el reto.\n\nLa cuenta inscrita, FisityBard, sigue en cuarenta y siete partidas. El mínimo para clasificarse es de cincuenta. Le faltaban tres. Jugó cuatro. En la otra.\n\nEl Comité recuerda además que RDV Canyon va en cabeza del premio «Rey del carry» con el mejor KDA del reto, premio que no puede cobrar alguien que no se clasifica. El Comité no sabe si esto es despiste, estrategia o miedo, y ha decidido no preguntar para no estropearlo.",
+      "meme": {"plantilla": "gru", "lineas": ["Me faltan tres partidas para el mínimo", "Abro el cliente y juego cuatro", "En la cuenta que no compite", "En la cuenta que no compite"]},
+      "pie": "Radio Zaun emite cuatro horas de gancho. En la emisora equivocada."
+    },
+    {
+      "angulo": "a20", "peso": "mediana", "formato": "reportaje", "seccion": "POLÍTICA", "hilo": "el-papel-de-barbanegra",
+      "player": "grangalax",
+      "headline": "La cuenta «E. P.» había apostado por el Barón",
+      "subtitulo": "El becario Candil encuentra en el cajón de Barbanegra el libro de apuestas que explica por qué el director no le despide",
+      "body": "La General de la vergüenza cambió de dueño ayer: el Barón de la Moneda desbanca a Saiko con ochenta y cinco puntos. En la redacción nadie lo celebró. En el cajón de Barbanegra, sí.\n\nTobías Candil, que desde que encontró la copia de la llave revisa los cajones por costumbre, dio anoche con un libro de cuentas del corredor. Una apuesta a nombre de la cuenta «E. P.», hecha hace semanas: el Barón lideraría la General antes de Navidad. Pagada ayer.\n\nLa redacción creía que el director protegía a Barbanegra porque le debía dinero. El libro dice otra cosa: Barbanegra es el único corredor de Aguasturbias que acepta apuestas de un director contra los jugadores de su propio periódico, y el único que sabe a quién pertenecen esas iniciales.\n\nCandil, esta vez, no ha ido con el libro a la Gaceta. Lo ha traído aquí. Don Evaristo Plumanegra no ha querido comentarlo. Ha pedido el libro «para custodiarlo».",
+      "stat": "85", "stat_label": "puntos del Barón en la General, nuevo líder"
+    },
+    {
+      "angulo": "a1", "peso": "mediana", "formato": "juicio", "seccion": "SUCESOS", "hilo": "el-ezreal-de-acogida",
+      "headline": "Vista de custodia: Ezreal pide volver al centro de acogida",
+      "body": "El Tribunal de Piltover celebró ayer la vista urgente sobre la custodia de Ezreal, adoptado el martes por el Barón de la Moneda con dos victorias de tres. Anoche, a las nueve menos diez, el Barón lo sacó por cuarta vez y lo devolvió cuarenta y cinco minutos después en el carril central: diez muertes y una Mel enfrente con catorce asesinatos y cinco mil de oro más.\n\nLa fiscal Hexwick pidió la retirada inmediata de la custodia. Aportó como prueba que el adoptante colocó catorce guardianes en cuarenta y cinco minutos y no vio llegar a Mel ni una sola vez. Gaspar Leguleyo alegó que el martes el niño estaba contento y que «una mala noche la tiene cualquiera».\n\nEzreal, que ya pasó por las manos de iPredatoRz y de Fr4nux, pidió la palabra. El tribunal se la denegó por falta de daño. Sentencia, la semana que viene.",
+      "meme": {"campeon": "Ezreal", "aspecto": 4, "lineas": ["Por fin una familia que me gana partidas", "Duró un día"]},
+      "pie": "Ezreal explorador, buscando la salida del carril central."
+    },
+    {
+      "angulo": "a7", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "wolf",
+      "headline": "Cinco y sigue diciendo Hola",
+      "body": "Wôlf se inscribió en el reto con un «Hola» y un objetivo de Aspirante. Ayer perdió dos más, encadena cinco, baja a Platino II y cae al cuarto puesto. Le faltan novecientos quince puntos. Al ritmo de ayer, el «Hola» va a acabar siendo un «Adiós»."
+    },
+    {
+      "angulo": null, "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "fr4nux", "hilo": "carry-not-found",
+      "headline": "Fr4nux dona otros veintisiete",
+      "body": "Fr4nux jugó dos en la cuenta del reto, perdió las dos y se dejó veintisiete puntos. Octavo, Platino III, y titular del «Donante de LP» del muro de la vergüenza: gana el cuarenta y tres por ciento. El Instituto Hextech no ha encontrado el daño, pero ya sabe dónde va el LP."
+    },
+    {
+      "angulo": "a17", "peso": "breve", "formato": "breve", "seccion": "EL FARO DE LA ESPERANZA", "player": "giroroo",
+      "headline": "Giroroo asciende sin que nadie mire",
+      "body": "Mientras todos miraban al Barón caer, Giroroo cerró el día dos a dos, sumó cuarenta y subió a Platino II. Con nueve puntos, pero en la misma división que el que prometió Maestro. El Faro lo celebra con moderación: le faltan ciento noventa y uno para su Esmeralda."
+    },
+    {
+      "angulo": "a23", "peso": "breve", "formato": "breve", "seccion": "COMUNICACIÓN", "player": "rdv-canyon",
+      "headline": "Cincuenta y cuatro avisos para ganar",
+      "body": "Radio Zaun registra cincuenta y cuatro pings de RDV Canyon en su primera Blitzcrank del día, que además ganó. Murió nueve veces avisando. La emisora estudia si los pings eran instrucciones al equipo o el parte de su propia defunción en directo."
+    },
+    {
+      "angulo": "a21", "peso": "breve", "formato": "breve", "seccion": "CIENCIA", "player": "grangalax",
+      "headline": "Catorce ojos y ninguno miraba a Mel",
+      "body": "La Academia de Piltover analiza los catorce guardianes que el Barón colocó en cuarenta y cinco minutos de Ezreal. Ninguno detectó a la Mel que le mató. La hipótesis principal es que los ponía para ver mejor cómo iban sus compañeros."
+    },
+    {
+      "angulo": "a29", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "thetrevur", "hilo": "la-ronda-del-cangrejo",
+      "headline": "El Teemo ha dejado de regar las setas",
+      "body": "TheTrevur sigue en quince partidas, farolillo rojo y en Oro III, a cincuenta y una del ritmo del reto. Su cuenta principal está en Diamante. La comprada, en el mismo sitio donde la dejó. El Teemo de Guardia ya no riega: dice que con lo que tarda, las setas se las come él."
+    }
+  ],
+  "tiempo": [
+    {"jugador": "grangalax", "texto": "Niebla Negra sobre el carril central a última hora: casi ocho minutos en gris con Ezreal y una Mel soleada en el otro lado. Por la tarde, cuatro chubascos de diez puntos."},
+    {"jugador": "rdv-canyon", "texto": "Dieciséis minutos en gris repartidos en cuatro tormentas de soporte. Las de la tarde, con Taric y Blitzcrank, trajeron granizo de doce muertes cada una."},
+    {"jugador": "gsjoseador", "texto": "Cinco minutos de pantalla gris y despejado en la clasificación. Sobre su calle, sin embargo, un Yone que no dejó ver el sol."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-luz-de-grangalax", "accion": "avanzar", "estado": "desenlace", "resumen": "Dierophant gana cinco de siete, entra en Esmeralda IV y cumple su promesa; el Barón pierde las cuatro del reto, baja a Platino II, quinto, y lidera la General.", "protagonistas": ["dierophant", "grangalax"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 33: GSJoseador (Esmeralda IV, segundo) y Dierophant (Esmeralda IV, tercero) cumplen su promesa; RDV Canyon juega cuatro en la cuenta que no compite y sigue a tres del mínimo; Wôlf y el Barón encadenan cinco derrotas."},
+      {"id": "el-papel-de-barbanegra", "accion": "avanzar", "estado": "desenlace", "resumen": "Candil encuentra el libro de Barbanegra: la cuenta «E. P.» había apostado a que el Barón lideraría la General antes de Navidad, y cobró ayer. El director protege al corredor porque es el único que le acepta apuestas contra sus propios jugadores. El director pide el libro «para custodiarlo»."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "resumen": "La Gaceta le roba al Rincón la exclusiva de la Esmeralda de GSJoseador y la publica a las seis con el titular «¡CUMPLIÓ!»; Candil, en cambio, trae el libro de apuestas al Rincón y no a la Gaceta."},
+      {"id": "el-ezreal-de-acogida", "accion": "avanzar", "estado": "escalando", "resumen": "El Barón vuelve a sacar a Ezreal y lo pierde: diez muertes ante una Mel 14/3/12 y cinco mil de oro abajo. El Tribunal abre vista de custodia.", "protagonistas": ["grangalax"]},
+      {"id": "carry-not-found", "accion": "avanzar", "resumen": "Fr4nux pierde las dos del reto, veintisiete puntos, octavo; el muro le nombra Donante de LP."},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "resumen": "TheTrevur sigue en quince partidas, farolillo rojo, a cincuenta y una del ritmo; el Teemo de Guardia deja de regar las setas."}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "el farol que no se alumbra", "titulo": "Líder de la General de la vergüenza", "arco": {"tipo": "caída", "texto": "Cinco derrotas en un día, descenso a Platino II en el reto y la General, el mismo día que su discípulo llega a Esmeralda guiado por su luz."}},
+      "dierophant": {"titulo": "Esmeraldino por la Luz", "arco": {"tipo": "ascenso", "texto": "Cumple su promesa con un cinco a dos y entra en Esmeralda IV; ya no necesita la luz de nadie."}},
+      "gsjoseador": {"titulo": "Promesa Cumplida", "arco": {"tipo": "ascenso", "texto": "Primero en cumplir lo prometido en el reto (Esmeralda IV, segundo) y gana con Xerath perdiendo la calle por casi seis mil de oro. Le queda lo del daño."}},
+      "rdv-canyon": {"apodo": "el de la emisora equivocada", "arco": {"tipo": "caída", "texto": "Cuatro partidas y treinta y siete muertes en la cuenta que no compite mientras a la del reto le faltan tres para el mínimo."}}
+    },
+    "elenco": [
+      {"nombre": "Tobías Candil", "estado": "Encontró el libro de apuestas de Barbanegra con la cuenta «E. P.» y, por primera vez, se lo trajo al Rincón y no a la Gaceta"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Ha pedido el libro de apuestas de Barbanegra «para custodiarlo»"},
+      {"nombre": "Barbanegra el Contable", "estado": "Le han encontrado el libro; pagó ayer la apuesta de «E. P.» sobre la General"}
+    ],
+    "costumbres": ["Los miércoles sin Flex, RDV Canyon abre la SoloQ a las once y media de la mañana con Blitzcrank y Taric alternos, el Barón entra a las nueve menos diez de la noche y GSJoseador cierra a las once menos diez."],
+    "chistes": ["la luz de grangalax", "el Ezreal de acogida", "la cuenta que no compite"],
+    "sindicato": [
+      {"campeon": "Ezreal", "jugador": "grangalax", "motivo": "Adoptado el martes y devuelto el miércoles: diez muertes en el carril central ante una Mel 14/3/12 y cinco mil de oro de diferencia"},
+      {"campeon": "Taric", "jugador": "rdv-canyon", "motivo": "Doce muertes, tres en el mismo punto, y casi una cuarta parte del daño del equipo encajado en una cuenta que ni siquiera compite"}
+    ]
+  },
+  "gaceta": {
+    "titular": "¡CUMPLIÓ! Y EL RINCÓN SE ENTERÓ POR NOSOTROS",
+    "cuerpo": "A las SEIS de la mañana esta Gaceta ya contaba a Noxus entera que GSJoseador está en Esmeralda. El Rincón lo «estaba comprobando». Tres horas comprobando una liga que sale en la pantalla. Así trabajan.\n\nY ya que se ponen a señalar: ¿cuatro partidas de RDV Canyon y ochenta y nueve asistencias, y el periódico de Plumanegra le acusa de no jugar? Fuentes de toda solvencia nos confirman que el hombre JUGÓ, y mucho. Que la cuenta fuera otra es un tecnicismo que solo importa a quien no tiene nada mejor que contar.\n\nP. D.: Nos dicen que en el Rincón ha aparecido un libro de apuestas. Lo esperamos con interés. A las seis.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?",
+      "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 33: 66)",
+      "datos": {
+        "columnas": ["Jugador", "Jugadas", "Frente a 66", "Mínimo de 50"],
+        "filas": [
+          ["Saiko", "86", "+20", "Cumplido"],
+          ["Fr4nux", "68", "+2", "Cumplido"],
+          ["Wôlf", "68", "+2", "Cumplido"],
+          ["grangalax", "67", "+1", "Cumplido"],
+          ["Dierophant", "63", "−3", "Cumplido"],
+          ["iPredatoRz", "62", "−4", "Cumplido"],
+          ["Giroroo", "62", "−4", "Cumplido"],
+          ["GSJoseador", "58", "−8", "Cumplido"],
+          ["RDV Canyon", "47", "−19", "Faltan 3"],
+          ["TheTrevur", "15", "−51", "Faltan 35"]
+        ]
+      },
+      "pie": "A RDV Canyon le faltan tres para el mínimo y ayer jugó cuatro. En otra cuenta. TheTrevur, a cincuenta y una.",
+      "sugerencia": 4
+    }
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {
+    "pregunta": "¿Qué debe hacer el director con el libro de apuestas de Barbanegra?",
+    "opciones": ["Publicarlo entero", "Quemarlo", "Apostar otra vez", "Dárselo a la Gaceta"],
+    "juicio": false
+  },
+  "manana": [
+    {"texto": "¿Jugará RDV Canyon las tres que le faltan en la cuenta del reto, o cuatro más en la otra?"},
+    {"texto": "¿Cortará el Barón la racha de cinco o llegará a seis en Platino II?"},
+    {"texto": "¿Qué hará el director con el libro de «E. P.» ahora que lo tiene él?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "Llegó. GSJoseador está en Esmeralda IV y segundo del reto, promesa cumplida. No llegó solo: Dierophant entró el mismo día. La Gaceta lo contó antes; nosotros, mejor."},
+    {"n": 2, "texto": "Volvió a sacarlo. A las nueve menos diez, en el carril central, y lo devolvió cuarenta y cinco minutos después con diez muertes y una Mel 14/3/12 encima. El tribunal estudia la custodia."},
+    {"n": 3, "texto": "No. La cuenta del reto de TheTrevur sigue en quince partidas y cuatro derrotas seguidas, intactas como un museo. El Teemo ya no espera: se ha sentado."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Tu cuenta buena está en Diamante y la que compite, cogiendo polvo. Hoy los astros te recomiendan abrir la que toca. No lo harás."},
+    {"signo": "Jungla", "texto": "Alguien a quien guiaste ha llegado más lejos que tú. Acéptalo como un éxito pedagógico y no mires su liga."},
+    {"signo": "Mid", "texto": "Tu rival de calle tendrá catorce asesinatos y tú catorce guardianes. Uno de los dos números sirve para algo."},
+    {"signo": "Tirador", "texto": "Un campeón te pedirá volver al centro de acogida. Déjalo ir: no es que no te quiera, es que quiere vivir."},
+    {"signo": "Soporte", "texto": "Jugarás cuatro partidas con todo tu corazón. Comprueba antes en qué cuenta tienes el corazón."}
+  ],
+  "columna": {
+    "titulo": "En Piltover se negocia; él se presentó",
+    "autor": "Mel, consejera de Piltover",
+    "cuerpo": [
+      "En el Consejo me enseñaron que cada conversación es una negociación. Una ofrece, el otro ofrece algo mejor, y al final las dos partes se van con algo. Anoche, en el carril central, me tocó un Ezreal que no había leído el reglamento.",
+      "No ofreció nada. Se presentó, disparó a los súbditos con mucha elegancia y se dejó matar diez veces, siempre en buen tono, como quien viene a firmar un acuerdo y se olvida de traer el bolígrafo. Me fui con catorce asesinatos y cinco mil monedas de diferencia. En Piltover eso no se llama negociación: se llama donación.",
+      "Me cuentan que el caballero tiene un título nobiliario, el Barón de algo. Me parece bien. En mi experiencia, los títulos se heredan, se compran o se ganan. Él ha encontrado una cuarta vía: perderlo todo con mucha constancia.",
+      "Pido al Consejo que le invite otra vez. Es el único rival de la ciudad que me deja cerrar el trimestre en beneficios."
+    ]
+  },
+  "especial": null,
+  "frase": "Hay guías que llevan a los demás a Esmeralda y se quedan en Platino II para indicar el camino a los siguientes.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}

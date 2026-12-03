@@ -69,6 +69,10 @@
         {
           "fecha": "2026-12-02",
           "texto": "el verdugo de Diana"
+        },
+        {
+          "fecha": "2026-12-03",
+          "texto": "el farol que no se alumbra"
         }
       ],
       "rasgos": [
@@ -131,6 +135,10 @@
         {
           "fecha": "2026-11-12",
           "texto": "Plusmarquista de asesinatos"
+        },
+        {
+          "fecha": "2026-12-03",
+          "texto": "Líder de la General de la vergüenza"
         }
       ],
       "arcos": [
@@ -208,6 +216,11 @@
           "tipo": "en pausa",
           "texto": "Estrena Ezreal, siete duelos ganados a Diana y la partida perdida: 2–2 exacto. En el reto adelanta a Dierophant; su cuenta principal sigue en Plata I.",
           "fecha": "2026-12-02"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Cinco derrotas en un día, descenso a Platino II en el reto y la General, el mismo día que su discípulo llega a Esmeralda guiado por su luz.",
+          "fecha": "2026-12-03"
         }
       ]
     },
@@ -535,6 +548,10 @@
         {
           "fecha": "2026-11-11",
           "texto": "Líder del SoloQ Challenge"
+        },
+        {
+          "fecha": "2026-12-03",
+          "texto": "Promesa Cumplida"
         }
       ],
       "arcos": [
@@ -587,6 +604,11 @@
           "tipo": "ascenso",
           "texto": "A cuarenta y cinco puntos de cumplir la única promesa del reto, pierde tres en sus cuentas y gana la peor con Ornn.",
           "fecha": "2026-12-02"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Primero en cumplir lo prometido en el reto (Esmeralda IV, segundo) y gana con Xerath perdiendo la calle por casi seis mil de oro. Le queda lo del daño.",
+          "fecha": "2026-12-03"
         }
       ]
     },
@@ -631,6 +653,10 @@
         {
           "fecha": "2026-11-16",
           "texto": "Líder del SoloQ Challenge"
+        },
+        {
+          "fecha": "2026-12-03",
+          "texto": "Esmeraldino por la Luz"
         }
       ],
       "arcos": [
@@ -653,6 +679,11 @@
           "tipo": "ascenso",
           "texto": "Toma el liderato del reto con cuatro victorias seguidas mientras su cuenta de siempre baja a Esmeralda III con un Talon de estreno; su guía, séptimo.",
           "fecha": "2026-11-16"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Cumple su promesa con un cinco a dos y entra en Esmeralda IV; ya no necesita la luz de nadie.",
+          "fecha": "2026-12-03"
         }
       ]
     },
@@ -802,6 +833,10 @@
         {
           "fecha": "2026-11-19",
           "texto": "el Saiko de repuesto"
+        },
+        {
+          "fecha": "2026-12-03",
+          "texto": "el de la emisora equivocada"
         }
       ],
       "rasgos": [
@@ -840,6 +875,11 @@
           "tipo": "caída",
           "texto": "El repuesto de Saiko se avería como el original: del 8–0 al 2–4 y dieciséis muertes con Blitzcrank.",
           "fecha": "2026-11-20"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Cuatro partidas y treinta y siete muertes en la cuenta que no compite mientras a la del reto le faltan tres para el mínimo.",
+          "fecha": "2026-12-03"
         }
       ]
     },
@@ -1330,6 +1370,11 @@
           "fecha": "2026-12-02",
           "campo": "estado",
           "texto": "Readmitido: guardaba la copia de la llave y abrió la redacción tras doce días cerrada"
+        },
+        {
+          "fecha": "2026-12-03",
+          "campo": "estado",
+          "texto": "Le han encontrado el libro; pagó ayer la apuesta de «E. P.» sobre la General"
         }
       ]
     },
@@ -1549,6 +1594,11 @@
           "fecha": "2026-12-02",
           "campo": "estado",
           "texto": "Perdió la única llave de la cerradura nueva; la redacción estuvo doce días cerrada hasta que Barbanegra abrió con su copia"
+        },
+        {
+          "fecha": "2026-12-03",
+          "campo": "estado",
+          "texto": "Ha pedido el libro de apuestas de Barbanegra «para custodiarlo»"
         }
       ]
     },
@@ -1668,6 +1718,11 @@
           "fecha": "2026-12-02",
           "campo": "estado",
           "texto": "Descubrió la copia de la llave de Barbanegra; la Gaceta lo publicó tres horas antes que el Rincón, y nadie le ha preguntado cómo"
+        },
+        {
+          "fecha": "2026-12-03",
+          "campo": "estado",
+          "texto": "Encontró el libro de apuestas de Barbanegra con la cuenta «E. P.» y, por primera vez, se lo trajo al Rincón y no a la Gaceta"
         }
       ]
     },
@@ -2231,6 +2286,13 @@
           "resumen": "Fr4nux hace casi un tercio del daño de su equipo y pierde cinco seguidas, con un cuádruple de Jarvan IV en la quinta y Corki ya en 0–6. La principal pierde setenta y un puntos; la Kai'Sa 13/2/9 llega a las doce y media.",
           "titulares": [
             "Apareció el daño; faltaban las victorias"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "Fr4nux pierde las dos del reto, veintisiete puntos, octavo; el muro le nombra Donante de LP.",
+          "titulares": [
+            "Fr4nux dona otros veintisiete"
           ]
         }
       ]
@@ -2799,6 +2861,11 @@
         {
           "fecha": "2026-12-02",
           "resumen": "La Gaceta le roba al Rincón la exclusiva de la llave de Barbanegra y la publica a las seis, tres horas antes; además sale en defensa de los siete duelos del Barón.",
+          "titulares": []
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "La Gaceta le roba al Rincón la exclusiva de la Esmeralda de GSJoseador y la publica a las seis con el titular «¡CUMPLIÓ!»; Candil, en cambio, trae el libro de apuestas al Rincón y no a la Gaceta.",
           "titulares": []
         }
       ],
@@ -3690,6 +3757,14 @@
           "titulares": [
             "El único que puede cumplir lo que prometió"
           ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "Día 33: GSJoseador (Esmeralda IV, segundo) y Dierophant (Esmeralda IV, tercero) cumplen su promesa; RDV Canyon juega cuatro en la cuenta que no compite y sigue a tres del mínimo; Wôlf y el Barón encadenan cinco derrotas.",
+          "titulares": [
+            "El Comodín ya no hace falta que lo saquen de la manga",
+            "El Comité recuerda que el reto se juega en la cuenta del reto"
+          ]
         }
       ]
     },
@@ -3902,6 +3977,10 @@
         {
           "fecha": "2026-11-16",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-03",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -3965,6 +4044,13 @@
           "resumen": "El Barón adelanta a Dierophant en el reto: cuarto contra quinto. La luz le guía desde delante.",
           "titulares": [
             "La luz, por fin, le guía"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "Dierophant gana cinco de siete, entra en Esmeralda IV y cumple su promesa; el Barón pierde las cuatro del reto, baja a Platino II, quinto, y lidera la General.",
+          "titulares": [
+            "El discípulo llegó a Esmeralda. Al guía se le fundió la bombilla"
           ]
         }
       ]
@@ -4193,6 +4279,13 @@
           "titulares": [
             "Urgot gana tres en la cuenta que no compite"
           ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "TheTrevur sigue en quince partidas, farolillo rojo, a cincuenta y una del ritmo; el Teemo de Guardia deja de regar las setas.",
+          "titulares": [
+            "El Teemo ha dejado de regar las setas"
+          ]
         }
       ]
     },
@@ -4222,6 +4315,10 @@
         },
         {
           "fecha": "2026-12-02",
+          "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-03",
           "estado": "desenlace"
         }
       ],
@@ -4262,6 +4359,13 @@
           "resumen": "La redacción pasa doce días cerrada: el director perdió la única llave. Candil descubre que había una copia, entregada a Barbanegra como garantía de la deuda; el contable abre la redacción en cuanto le levantan la suspensión.",
           "titulares": [
             "La redacción reabre doce días después. La llave la tenía el contable"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "Candil encuentra el libro de Barbanegra: la cuenta «E. P.» había apostado a que el Barón lideraría la General antes de Navidad, y cobró ayer. El director protege al corredor porque es el único que le acepta apuestas contra sus propios jugadores. El director pide el libro «para custodiarlo».",
+          "titulares": [
+            "La cuenta «E. P.» había apostado por el Barón"
           ]
         }
       ]
@@ -4354,6 +4458,10 @@
         {
           "fecha": "2026-12-02",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-03",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4362,6 +4470,13 @@
           "resumen": "Ezreal, maltratado por iPredatoRz (0–4) y Fr4nux, cae en manos del Barón, que lo estrena y le gana dos de tres.",
           "titulares": [
             "«Es la primera vez que me sacan y no me muero nada más llegar»"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "resumen": "El Barón vuelve a sacar a Ezreal y lo pierde: diez muertes ante una Mel 14/3/12 y cinco mil de oro abajo. El Tribunal abre vista de custodia.",
+          "titulares": [
+            "Vista de custodia: Ezreal pide volver al centro de acogida"
           ]
         }
       ]
@@ -4495,6 +4610,10 @@
     {
       "fecha": "2026-12-02",
       "texto": "Los martes sin Flex, la SoloQ va por relevos: el Barón de cinco a siete de la tarde, GSJoseador de siete y media a diez y iPredatoRz cierra pasadas las diez."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "Los miércoles sin Flex, RDV Canyon abre la SoloQ a las once y media de la mañana con Blitzcrank y Taric alternos, el Barón entra a las nueve menos diez de la noche y GSJoseador cierra a las once menos"
     }
   ],
   "chistes": [
@@ -4668,6 +4787,27 @@
       "texto": "el Saiko de repuesto",
       "fechas": [
         "2026-11-20"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "la luz de grangalax",
+      "fechas": [
+        "2026-12-03"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "el Ezreal de acogida",
+      "fechas": [
+        "2026-12-03"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "la cuenta que no compite",
+      "fechas": [
+        "2026-12-03"
       ],
       "usos": 1
     }
@@ -5032,6 +5172,18 @@
       "jugador": "rdv-canyon",
       "motivo": "Veinticinco guardianes para ver con todo detalle siete muertes y un Bard con veinticinco asistencias",
       "fecha": "2026-12-02"
+    },
+    {
+      "campeon": "Ezreal",
+      "jugador": "grangalax",
+      "motivo": "Adoptado el martes y devuelto el miércoles: diez muertes en el carril central ante una Mel 14/3/12 y cinco mil de oro de diferencia",
+      "fecha": "2026-12-03"
+    },
+    {
+      "campeon": "Taric",
+      "jugador": "rdv-canyon",
+      "motivo": "Doce muertes, tres en el mismo punto, y casi una cuarta parte del daño del equipo encajado en una cuenta que ni siquiera compite",
+      "fecha": "2026-12-03"
     }
   ]
 }
