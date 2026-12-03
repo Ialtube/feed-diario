@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796328497439,
+ "actualizado": 1796329642616,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -71,10 +71,10 @@
    "riot_id": "nandaris#6071",
    "liga": "Platino I · 18 LP",
    "lp_hoy": 58,
-   "partidas": 69,
+   "partidas": 70,
    "victorias": 33,
-   "derrotas": 36,
-   "racha": 2
+   "derrotas": 37,
+   "racha": -1
   },
   {
    "puesto": 6,
