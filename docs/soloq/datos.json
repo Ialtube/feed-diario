@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796404130586,
+ "actualizado": 1796422976220,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -93,12 +93,12 @@
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
-   "liga": "Platino III · 89 LP",
-   "lp_hoy": -10,
-   "partidas": 68,
-   "victorias": 31,
+   "liga": "Platino II · 19 LP",
+   "lp_hoy": 20,
+   "partidas": 69,
+   "victorias": 32,
    "derrotas": 37,
-   "racha": -1
+   "racha": 1
   },
   {
    "puesto": 8,
