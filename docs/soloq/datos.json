@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796486293752,
+ "actualizado": 1796486858604,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -45,12 +45,12 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda III · 12 LP",
-   "lp_hoy": 90,
-   "partidas": 70,
-   "victorias": 40,
+   "liga": "Esmeralda III · 42 LP",
+   "lp_hoy": 120,
+   "partidas": 71,
+   "victorias": 41,
    "derrotas": 30,
-   "racha": 1
+   "racha": 2
   },
   {
    "puesto": 4,
