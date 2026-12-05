@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796489691281,
+ "actualizado": 1796510070415,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -78,6 +78,18 @@
   },
   {
    "puesto": 6,
+   "nombre": "Giroroo",
+   "apodo": "La Guadaña de la Mon",
+   "riot_id": "Xillie#8107",
+   "liga": "Platino II · 39 LP",
+   "lp_hoy": 30,
+   "partidas": 71,
+   "victorias": 33,
+   "derrotas": 38,
+   "racha": 1
+  },
+  {
+   "puesto": 7,
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
@@ -86,18 +98,6 @@
    "partidas": 62,
    "victorias": 30,
    "derrotas": 32,
-   "racha": -1
-  },
-  {
-   "puesto": 7,
-   "nombre": "Giroroo",
-   "apodo": "La Guadaña de la Mon",
-   "riot_id": "Xillie#8107",
-   "liga": "Platino II · 9 LP",
-   "lp_hoy": 0,
-   "partidas": 70,
-   "victorias": 32,
-   "derrotas": 38,
    "racha": -1
   },
   {
