@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796477808857,
+ "actualizado": 1796479509268,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda II · 2 LP",
-   "lp_hoy": 0,
-   "partidas": 86,
+   "liga": "Esmeralda III · 92 LP",
+   "lp_hoy": -10,
+   "partidas": 87,
    "victorias": 48,
-   "derrotas": 38,
-   "racha": -3
+   "derrotas": 39,
+   "racha": -4
   },
   {
    "puesto": 2,
@@ -57,24 +57,24 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda IV · 92 LP",
-   "lp_hoy": 70,
-   "partidas": 68,
+   "liga": "Esmeralda IV · 82 LP",
+   "lp_hoy": 60,
+   "partidas": 69,
    "victorias": 39,
-   "derrotas": 29,
-   "racha": 1
+   "derrotas": 30,
+   "racha": -1
   },
   {
    "puesto": 5,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
-   "liga": "Platino I · 46 LP",
-   "lp_hoy": 0,
-   "partidas": 71,
-   "victorias": 34,
+   "liga": "Platino I · 74 LP",
+   "lp_hoy": 28,
+   "partidas": 72,
+   "victorias": 35,
    "derrotas": 37,
-   "racha": 1
+   "racha": 2
   },
   {
    "puesto": 6,
