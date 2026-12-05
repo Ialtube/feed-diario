@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796474423075,
+ "actualizado": 1796474985371,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,18 +42,6 @@
   },
   {
    "puesto": 3,
-   "nombre": "Dierophant",
-   "apodo": "Intilteable",
-   "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda IV · 72 LP",
-   "lp_hoy": 50,
-   "partidas": 66,
-   "victorias": 38,
-   "derrotas": 28,
-   "racha": 1
-  },
-  {
-   "puesto": 4,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
@@ -63,6 +51,18 @@
    "victorias": 35,
    "derrotas": 28,
    "racha": 1
+  },
+  {
+   "puesto": 4,
+   "nombre": "Dierophant",
+   "apodo": "Intilteable",
+   "riot_id": "smilesdeath#6859",
+   "liga": "Esmeralda IV · 62 LP",
+   "lp_hoy": 40,
+   "partidas": 67,
+   "victorias": 38,
+   "derrotas": 29,
+   "racha": -1
   },
   {
    "puesto": 5,
