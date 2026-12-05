@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796472728258,
+ "actualizado": 1796474423075,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -33,12 +33,12 @@
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda III · 75 LP",
-   "lp_hoy": 80,
-   "partidas": 78,
+   "liga": "Esmeralda III · 65 LP",
+   "lp_hoy": 70,
+   "partidas": 79,
    "victorias": 42,
-   "derrotas": 36,
-   "racha": 3
+   "derrotas": 37,
+   "racha": -1
   },
   {
    "puesto": 3,
