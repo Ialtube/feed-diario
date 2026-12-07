@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796669388409,
+ "actualizado": 1796670525998,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -57,12 +57,12 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda III · 62 LP",
-   "lp_hoy": 20,
-   "partidas": 81,
-   "victorias": 44,
+   "liga": "Esmeralda III · 92 LP",
+   "lp_hoy": 50,
+   "partidas": 82,
+   "victorias": 45,
    "derrotas": 37,
-   "racha": -3
+   "racha": 1
   },
   {
    "puesto": 5,
@@ -93,12 +93,12 @@
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
-   "liga": "Platino II · 29 LP",
-   "lp_hoy": -20,
-   "partidas": 76,
-   "victorias": 34,
+   "liga": "Platino II · 58 LP",
+   "lp_hoy": 9,
+   "partidas": 77,
+   "victorias": 35,
    "derrotas": 42,
-   "racha": -2
+   "racha": 1
   },
   {
    "puesto": 8,
