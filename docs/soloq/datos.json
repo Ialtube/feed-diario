@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796664828475,
+ "actualizado": 1796666541140,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda II · 82 LP",
-   "lp_hoy": 90,
-   "partidas": 102,
-   "victorias": 54,
+   "liga": "Esmeralda I · 12 LP",
+   "lp_hoy": 120,
+   "partidas": 103,
+   "victorias": 55,
    "derrotas": 48,
-   "racha": 1
+   "racha": 2
   },
   {
    "puesto": 2,
@@ -42,18 +42,6 @@
   },
   {
    "puesto": 3,
-   "nombre": "Dierophant",
-   "apodo": "Intilteable",
-   "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda III · 82 LP",
-   "lp_hoy": 40,
-   "partidas": 79,
-   "victorias": 44,
-   "derrotas": 35,
-   "racha": -1
-  },
-  {
-   "puesto": 4,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
@@ -65,19 +53,19 @@
    "racha": 1
   },
   {
-   "puesto": 5,
-   "nombre": "grangalax",
-   "apodo": "Showmanco",
-   "riot_id": "nandaris#6071",
-   "liga": "Esmeralda IV · 17 LP",
-   "lp_hoy": 68,
-   "partidas": 77,
-   "victorias": 37,
-   "derrotas": 40,
-   "racha": 1
+   "puesto": 4,
+   "nombre": "Dierophant",
+   "apodo": "Intilteable",
+   "riot_id": "smilesdeath#6859",
+   "liga": "Esmeralda III · 72 LP",
+   "lp_hoy": 30,
+   "partidas": 80,
+   "victorias": 44,
+   "derrotas": 36,
+   "racha": -2
   },
   {
-   "puesto": 6,
+   "puesto": 5,
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
@@ -89,16 +77,28 @@
    "racha": -1
   },
   {
+   "puesto": 6,
+   "nombre": "grangalax",
+   "apodo": "Showmanco",
+   "riot_id": "nandaris#6071",
+   "liga": "Esmeralda IV · 2 LP",
+   "lp_hoy": 53,
+   "partidas": 78,
+   "victorias": 37,
+   "derrotas": 41,
+   "racha": -1
+  },
+  {
    "puesto": 7,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
-   "liga": "Platino II · 49 LP",
-   "lp_hoy": 0,
-   "partidas": 74,
+   "liga": "Platino II · 39 LP",
+   "lp_hoy": -10,
+   "partidas": 75,
    "victorias": 34,
-   "derrotas": 40,
-   "racha": 1
+   "derrotas": 41,
+   "racha": -1
   },
   {
    "puesto": 8,
