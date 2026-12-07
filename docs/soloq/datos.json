@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796635265001,
+ "actualizado": 1796637531675,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -30,6 +30,18 @@
   },
   {
    "puesto": 2,
+   "nombre": "Wôlf",
+   "apodo": "Barro",
+   "riot_id": "Theossichi#9248",
+   "liga": "Esmeralda III · 52 LP",
+   "lp_hoy": 29,
+   "partidas": 84,
+   "victorias": 43,
+   "derrotas": 41,
+   "racha": 1
+  },
+  {
+   "puesto": 3,
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
@@ -41,7 +53,7 @@
    "racha": -2
   },
   {
-   "puesto": 3,
+   "puesto": 4,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
@@ -51,18 +63,6 @@
    "victorias": 37,
    "derrotas": 28,
    "racha": 3
-  },
-  {
-   "puesto": 4,
-   "nombre": "Wôlf",
-   "apodo": "Barro",
-   "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda III · 23 LP",
-   "lp_hoy": 0,
-   "partidas": 83,
-   "victorias": 42,
-   "derrotas": 41,
-   "racha": -5
   },
   {
    "puesto": 5,
