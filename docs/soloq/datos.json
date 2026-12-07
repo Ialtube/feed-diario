@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796654552986,
+ "actualizado": 1796656276390,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda II · 62 LP",
-   "lp_hoy": 70,
-   "partidas": 100,
+   "liga": "Esmeralda II · 52 LP",
+   "lp_hoy": 60,
+   "partidas": 101,
    "victorias": 53,
-   "derrotas": 47,
-   "racha": 2
+   "derrotas": 48,
+   "racha": -1
   },
   {
    "puesto": 2,
@@ -69,12 +69,12 @@
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
-   "liga": "Esmeralda IV · 28 LP",
-   "lp_hoy": 28,
-   "partidas": 76,
+   "liga": "Esmeralda IV · 15 LP",
+   "lp_hoy": 15,
+   "partidas": 77,
    "victorias": 37,
-   "derrotas": 39,
-   "racha": 1
+   "derrotas": 40,
+   "racha": -1
   },
   {
    "puesto": 6,
