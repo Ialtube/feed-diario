@@ -1,0 +1,168 @@
+{
+  "piezas": [
+    {"angulo": "a12", "peso": "grande", "portada": true, "formato": "crónica deportiva", "hilo": "la-moneda",
+     "seccion": "DEPORTES", "player": "grangalax",
+     "headline": "El Barón encuentra por fin un compañero a su altura: él mismo",
+     "subtitulo": "Dos cuentas del Barón de la Moneda caen en el mismo equipo dos veces seguidas. Ganan una y pierden la otra.",
+     "body": "A las siete y media de la tarde, la Comisaría de Piltover recibió un aviso que no sabía dónde archivar: dos de las cuentas que este periódico tiene a nombre de grangalax acababan de caer en la misma partida, en el mismo equipo. Un Zaahen en la calle de arriba y una Ahri en el centro. El Barón había hecho dúo con el Barón.\n\nLa primera salió bien, que es lo que más asusta. La Ahri terminó con quince asesinatos y dos muertes, un tercio del daño del equipo y más de tres mil de oro por encima de un Locke rival que, por una vez, era el que iba en negativo. El Zaahen hizo lo justo para no estorbar. Victoria, y el comisario Cobretuerca tuvo que reconocer que no había delito que perseguir.\n\nPoco después volvieron a coincidir y la moneda hizo lo de siempre. El Zaahen ganó siete duelos en solitario, uno más de las veces que murió, mientras la Akali se dejaba matar diez veces en el centro ante una Katarina. El Barón enterró al Barón. Derrota.\n\nUna victoria y una derrota con el único compañero al que no puede reportar. El día acabó tres y tres en las cuentas que vigila el periódico: el cincuenta por ciento exacto que lleva semanas persiguiéndole, ahora fabricado en casa y a dos manos.\n\nNadie en la redacción sabe quién estaba en el otro teclado. El forense Humoverde ha pedido expresamente no saberlo.",
+     "meme": {"plantilla": "spiderman", "lineas": ["Esto es culpa tuya", "No, tuya"]},
+     "pie": "Reconstrucción de la Comisaría de Piltover del vestuario tras la segunda partida."},
+
+    {"angulo": "a3", "peso": "grande", "formato": "crónica", "hilo": "el-regreso-del-fantasma",
+     "seccion": "SOLOQ CHALLENGE",
+     "headline": "El Fantasma echa doble turno y solo cobra en una de las dos empresas",
+     "subtitulo": "Trece partidas seguidas en la cuenta comprada le suben a Esmeralda. Cinco en la de siempre le recuerdan quién es.",
+     "body": "iPredatoRz empezó el domingo con dos Lucian en su cuenta de toda la vida, los perdió y se mudó. A la una menos diez abrió la cuenta comprada del SoloQ Challenge y no la soltó hasta pasadas las ocho: trece partidas seguidas, seis victorias, siete derrotas y, por esas matemáticas que solo entiende Riot, ciento setenta y cinco puntos de subida. Salió de Platino II, durmió en Esmeralda IV y adelantó a dos rivales en la tabla.\n\nLa joya fue una Xayah a las seis de la tarde que acabó con veintinueve asesinatos y nueve muertes. Veintinueve. El Comité del reto ha pedido la grabación para comprobar que era él, una sospecha que en este periódico ya es procedimiento estándar.\n\nLuego cometió el error de volver a casa. En la principal, de dúo con Giroroo, la misma Xayah dejó de funcionar: cinco asesinatos ante una Kai'Sa que hizo catorce, y después una victoria de once minutos, tan corta que no le dio tiempo a estropearla. Uno y cuatro en la cuenta de siempre.\n\nEl que se inscribió como «el depredador depredado» y dejó como grito de guerra «me gustas cuando callas porque estás callado» está a cuatrocientos puntos de su Diamante y a dieciséis días del final. Ha demostrado que puede llegar.\n\nSolo tiene que no volver nunca a su cuenta.",
+     "campeon": "Xayah",
+     "pie": "La Xayah de la cuenta comprada, fotografiada antes de que la devolvieran a la principal."},
+
+    {"angulo": "a7", "peso": "mediana", "formato": "entrevista", "seccion": "SUCESOS", "entrevistado": "Amumu",
+     "headline": "«Yo ya lloraba antes de conocerle»",
+     "subtitulo": "La momia triste de Shurima buscaba un amigo. El domingo a las dos le tocó RDV Canyon.",
+     "body": "Amumu lleva toda su existencia buscando un amigo. El domingo lo encontró en RDV Canyon, que lo sacó de soporte en Solo/Dúo. Veinticinco minutos después había muerto once veces, cuatro antes del minuto diez, y el Alistar de enfrente terminó la partida sin morir ni una. Le recibimos en la Comisaría de Piltover, todavía con las vendas sueltas.\n\n— ¿Cómo empezó todo?\n— Bien. Me sacó a mediodía y ganamos. Pensé que por fin tenía a alguien.\n— ¿Y por la tarde?\n— Al minuto cuatro ya estaba muerto. Al seis, otra vez. Al siete, otra. Lloro por oficio, pero nunca me habían dado tantos motivos tan seguidos.\n— ¿Hizo algún asesinato?\n— Ninguno. Asistí a seis. Asistir, en mi caso, es mirar de cerca.\n— ¿Volvería con él?\n— Antes me había cambiado por Braum y después me cambió por Blitzcrank. Perdió con los dos. No estoy celoso.\n— ¿Entonces?\n— Aliviado.",
+     "meme": {"campeon": "Amumu", "aspecto": 44, "lineas": ["Siglos buscando un amigo", "Y me toca el que muere cada dos minutos"]},
+     "pie": "Amumu, a la salida de la Comisaría, rechaza un abrazo."},
+
+    {"angulo": "a9", "peso": "mediana", "formato": "parte policial", "seccion": "SUCESOS", "hilo": "el-intercambio-de-maldiciones",
+     "headline": "Se presenta voluntario a la misma baldosa, dos noches seguidas en una",
+     "subtitulo": "GSJoseador estrena a Zaahen pasada la medianoche y lo entierra dos veces antes de la una y media.",
+     "body": "Hechos. Pasadas las doce de la noche, GSJoseador estrena a Zaahen en la calle de arriba. Antes del minuto dos ya ha entregado la primera sangre; antes del sexto ha muerto tres veces, siempre en la misma baldosa. La Fiora rival acaba la partida con quince muertes, lo que en cualquier otro expediente sería una victoria. En este, treinta y ocho minutos y derrota.\n\nReincidencia. Media hora después, mismo campeón, misma calle. Enfrente, un Darius. El agente de guardia recuerda que este cuerpo le concedió en su día el título de verdugo de Darius. El Darius ganó con más de dos mil de oro de ventaja y GSJoseador volvió a morir tres veces en el mismo sitio. Diecisiete minutos.\n\nAtenuante: esa tarde el Barón había ganado una de dos con el mismo Zaahen. El campeón funciona; el problema va en el teclado.\n\nAgravante: a las dos de la madrugada se pasó a la cuenta comprada, sacó a Vex y ganó con diez muertes.\n\nEl comisario Cobretuerca ha ordenado acordonar la baldosa.",
+     "stat": "0–2", "stat_label": "en el estreno de Zaahen"},
+
+    {"angulo": "a42", "peso": "mediana", "formato": "comunicado oficial", "seccion": "EL FARO DE LA ESPERANZA", "player": "giroroo",
+     "headline": "Los dragones exigen saber para qué murieron",
+     "subtitulo": "Comunicado del Consejo de Dragones de la Grieta tras la jungla del domingo.",
+     "body": "El Consejo de Dragones de la Grieta lamenta comunicar que tres de sus miembros entregaron la vida en la noche del domingo para que el Kayn de Giroroo ganara una partida de cuarenta y un minutos. La partida se perdió. El Consejo hace constar que, durante la misma, el señor Giroroo emitió cuarenta y un avisos al mapa, uno por minuto, que esta institución ha decidido interpretar como el pésame.\n\nEn la siguiente, las larvas del Vacío corrieron idéntica suerte: tres caídas, otra derrota y un Rengar rival que terminó sin morir ni una vez y con cuatro mil de oro más que nuestro verdugo.\n\nEl Consejo agradece al Faro que alumbre a quien mata dragones, pero solicita que en adelante alumbre a quien, además, gana. La victoria de once minutos con Ornn no ha matado a ningún dragón y, por tanto, no es asunto de este Consejo.",
+     "stat": "3", "stat_label": "dragones muertos para una derrota"},
+
+    {"angulo": "a19", "peso": "mediana", "formato": "análisis", "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "Mejor del día por incomparecencia del resto",
+     "subtitulo": "El Barón cierra con tres victorias y tres derrotas. Los otros cuatro ganaron tres entre todos.",
+     "body": "Los Centinelas de la Luz encienden hoy el Faro para grangalax, y conviene explicar por qué antes de que alguien lo enmarque. El Barón terminó el domingo con tres victorias y tres derrotas. Los otros cuatro que jugaron sumaron tres victorias en quince partidas. Ser el mejor de esta lista es como ser el más alto de una zanja.\n\nDicho esto, la Ahri de las siete y media fue de verdad: quince asesinatos, dos muertes y un tercio del daño del equipo. Tobías Candil, que sigue sujetando la lámpara que le dejó el Hermano Venda, ha pedido que conste en acta que es la primera vez en semanas que la luz apunta al Barón sin que el Barón esté ardiendo.\n\nLa otra mitad del mérito está en discusión. Iba en la cuenta de al lado.",
+     "campeon": "Ahri",
+     "meme_arriba": "Mejor del día", "meme_abajo": "Con un 3–3"},
+
+    {"angulo": null, "peso": "mediana", "formato": "reportaje", "seccion": "POLÍTICA", "hilo": "el-papel-de-barbanegra",
+     "headline": "El libro que custodia el director es la copia",
+     "subtitulo": "La fiscal Hexwick descubre por qué Don Evaristo no puede tocar a Barbanegra: el original sigue en la Lonja.",
+     "body": "Hace cuatro días, el director Don Evaristo Plumanegra pidió el libro de apuestas de Barbanegra «para custodiarlo». Lo tiene en un cajón con llave. La fiscal Lucrecia Hexwick, que no ha ganado un juicio en su vida pero sabe leer, ha comparado la letra: el libro del cajón es una copia. El original sigue en la Lonja de Aguasturbias, bajo el mostrador del contable.\n\nAhí está, por fin, el motivo de tanta protección. No es solo la deuda. Si Barbanegra cae, el original sale a la calle, y en el original hay una apuesta nueva de la cuenta «E. P.», registrada el sábado: que el Barón cerraría el domingo exactamente al cincuenta por ciento. El Barón cerró tres y tres.\n\nHexwick ha pedido saber cómo podía nadie prever un empate que el Barón fabricó jugando dos cuentas en el mismo equipo. El director ha respondido que la moneda es de dominio público. Barbanegra no ha respondido. Ha subido la cuota del martes."},
+
+    {"angulo": null, "peso": "mediana", "formato": "ranking", "seccion": "DEPORTES",
+     "headline": "La semana, por orden de daños",
+     "subtitulo": "Lo que dejaron los siete días del 30 de noviembre al 6 de diciembre.",
+     "body": "1. grangalax. Treinta y dos partidas, veintiuna victorias, doscientas catorce muertes. El que más juega es el que más se ve, y esta semana se le ha visto mucho y ganando, que es lo que nadie esperaba.\n\n2. RDV Canyon. Veintitrés partidas, doce victorias y doscientas quince muertes: una más que el Barón con nueve partidas menos. Dos portadas en siete días, y las dos para decir lo mismo.\n\n3. GSJoseador. Once partidas, siete victorias. Esmeralda en el reto y una portada de la vergüenza el jueves para que no se acostumbre.\n\n4. iPredatoRz. Siete partidas, cinco ganadas, que hoy ya no se cree nadie.\n\n5. Giroroo. Seis partidas, tres y tres, y la portada del domingo por veinticinco muertes en cuatro.\n\n6. TheTrevur. Cinco partidas, una victoria y cuatro derrotas. Desde entonces, silencio.\n\nAusentes de la semana: Saiko, Wôlf, Dierophant y Fr4nux, que solo se han dejado ver en las cuentas compradas.",
+     "stat": "215", "stat_label": "muertes en siete días, cortesía de RDV Canyon"},
+
+    {"angulo": "a11", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "hilo": "el-reto-de-las-cuentas-nuevas",
+     "headline": "Cuatro campeones, ningún culpable",
+     "body": "Wôlf perdió el domingo con Tahm Kench, con Kayn, con Ekko y con Viktor. Cuatro derrotas, cuatro campeones distintos: no busca el que funciona, busca al que tiene la culpa. Lleva cinco seguidas, cae del segundo al cuarto puesto y su grito de guerra sigue siendo «Hola»."},
+
+    {"angulo": "a13", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE",
+     "headline": "El líder se pasa la noche en el gancho",
+     "body": "Saiko sacó tres Blitzcrank y un Taric y perdió los cuatro. Cuarenta puntos menos, de vuelta a Esmeralda III y una racha de cuatro. Sigue primero en el reto porque el que va detrás tampoco tiene prisa."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "hilo": "la-luz-de-grangalax", "player": "dierophant",
+     "headline": "La luz ya alumbra desde delante",
+     "body": "Dierophant, que se apuntó al reto pidiendo que le guiara la luz de grangalax, sube al segundo puesto ganando una de tres. Su guía va sexto, en Platino I. El discípulo ya no necesita la lámpara: le basta con no mirar atrás."},
+
+    {"angulo": "a45", "peso": "breve", "formato": "esquela", "seccion": "SOCIEDAD", "hilo": "la-ronda-del-cangrejo",
+     "headline": "La cuenta comprada de TheTrevur",
+     "body": "Falleció en el olvido el 8 de noviembre, tras un Urgot perdido en la calle de arriba. Deja dieciséis partidas, nueve victorias y treinta y cuatro partidas pendientes para el mínimo. Sus amigos la recuerdan en el último puesto. Un Teemo de Guardia sigue esperando en la quedada, con las setas puestas."},
+
+    {"angulo": "a24", "peso": "breve", "formato": "breve", "seccion": "AGRICULTURA", "player": "grangalax",
+     "headline": "Cosecha perdida en el centro",
+     "body": "Antes de hacer dúo consigo mismo, el Barón sacó una Akali contra un Yone y le dejó cincuenta súbditos de diferencia y casi cinco mil de oro en veintidós minutos. Dos asesinatos, siete muertes y ninguna asistencia. Cosechas de Demacia ha declarado el carril zona catastrófica."},
+
+    {"angulo": "a48", "peso": "breve", "formato": "hace una semana", "seccion": "CULTURA",
+     "headline": "Siete días de progreso",
+     "body": "Hace una semana este periódico abría con RDV Canyon perdiendo la única que jugó. Este domingo jugó cinco y perdió cuatro. La hemeroteca lo registra como mejora: ahora gana una."},
+
+    {"angulo": "a39", "peso": "breve", "formato": "breve", "seccion": "CIENCIA", "player": "ipredatorz",
+     "headline": "A tientas",
+     "body": "La Academia de Piltover ha estudiado la primera Xayah de la noche en la cuenta principal de iPredatoRz: veintiún minutos, cuatro guardianes y ocho de visión. Se quedó un cuarto del oro del equipo. No veía nada, pero cobrar, cobró."},
+
+    {"angulo": null, "peso": "breve", "formato": "fe de erratas", "seccion": "OPINIÓN", "hilo": "la-guerra-de-los-periodicos",
+     "headline": "Fe de erratas",
+     "body": "En la portada de hoy decimos que la Comisaría recibió el aviso de las dos cuentas del Barón. No lo recibió la Comisaría: lo publicó la Gaceta de Noxus a las seis de la mañana, y aquí nos enteramos por ella. El director ha pedido que conste que él ya lo sabía. Nadie le ha preguntado cómo."}
+  ],
+  "tiempo": [
+    {"jugador": "grangalax", "texto": "Dieciséis minutos de gris repartidos entre dos cuentas que se tapaban la una a la otra. Para mañana, chubascos alternos: uno sí, uno no."},
+    {"jugador": "rdv-canyon", "texto": "Doce minutos y medio de gris en cinco tormentas de soporte. La de las dos de la tarde, con Amumu, trajo granizo cada dos minutos."},
+    {"jugador": "ipredatorz", "texto": "Trece minutos de gris en la cuenta de siempre. En la comprada, cielo despejado y subida a Esmeralda. Se desaconseja volver a casa."},
+    {"jugador": "gsjoseador", "texto": "Cinco minutos de gris con borrasca fija sobre una baldosa de la calle de arriba. De madrugada, claros con Vex."},
+    {"jugador": "giroroo", "texto": "Ocho minutos de gris, tres dragones caídos para nada y aviso naranja por cuarenta y un pings en la jungla."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "Dos cuentas del Barón caen en el mismo equipo dos veces seguidas: Ahri 15/2/9 y victoria, luego Akali 8/10/6 y derrota. Cierra el domingo 3–3, el cincuenta por ciento exacto fabricado a dos manos.", "protagonistas": ["grangalax"]},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "estado": "escalando", "resumen": "iPredatoRz juega trece seguidas en la cuenta comprada (6–7, +175, Xayah 29/9/5) y sube a Esmeralda IV, quinto; en la principal, 1–4.", "protagonistas": ["ipredatorz"]},
+      {"id": "el-intercambio-de-maldiciones", "accion": "avanzar", "resumen": "GSJoseador estrena a Zaahen y lo pierde dos veces, tres muertes en la misma baldosa en cada partida, la segunda ante un Darius; el Barón gana una de dos con el mismo campeón esa tarde.", "protagonistas": ["gsjoseador", "grangalax"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 37: Saiko líder con 0–4; Wôlf pierde cuatro con cuatro campeones y cae al cuarto; Dierophant sube al segundo; GSJoseador tercero en Esmeralda III.", "protagonistas": ["saiko", "wolf", "dierophant", "gsjoseador"]},
+      {"id": "la-luz-de-grangalax", "accion": "cerrar", "resumen": "Dierophant, segundo en Esmeralda III; el Barón, sexto en Platino I. El discípulo ya no necesita la lámpara."},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "resumen": "La cuenta comprada de TheTrevur no juega desde el 8 de noviembre: dieciséis partidas, farolillo rojo, a treinta y cuatro del mínimo. El periódico le publica la esquela."},
+      {"id": "el-papel-de-barbanegra", "accion": "avanzar", "estado": "desenlace", "resumen": "Hexwick descubre que el libro que custodia el director es una copia: el original sigue en la Lonja, y por eso el director no puede tocar a Barbanegra. En el original, una apuesta de «E. P.» a que el Barón cerraría el domingo al cincuenta por ciento. Cerró 3–3."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "estado": "escalando", "resumen": "La Gaceta publica a las seis la exclusiva de las dos cuentas del Barón en el mismo equipo y el Rincón se entera por ella; publica fe de erratas."}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "el dúo de uno", "arco": {"tipo": "caída", "texto": "Sexto en el reto y líder de la General, ahora juega dos cuentas a la vez: el cincuenta por ciento ya no le pasa, lo fabrica."}},
+      "ipredatorz": {"apodo": "el pluriempleado", "arco": {"tipo": "ascenso", "texto": "En la cuenta comprada sube a Esmeralda a base de maratones; en la principal sigue siendo el de siempre."}},
+      "gsjoseador": {"maldicion": "Zaahen: 0–2 en su estreno, tres muertes en la misma baldosa en cada partida", "arco": {"tipo": "ascenso", "texto": "Tercero del reto en Esmeralda III, pero el título de verdugo de Darius queda en entredicho."}},
+      "dierophant": {"titulo": "Segundo del reto", "arco": {"tipo": "ascenso", "texto": "Ya no sigue la luz de nadie: va segundo y el que le guiaba, sexto."}}
+    },
+    "elenco": [
+      {"nombre": "Fiscal Lucrecia Hexwick", "estado": "Ha descubierto que el libro que custodia el director es una copia y que el original sigue en la Lonja"},
+      {"nombre": "Barbanegra el Contable", "estado": "Guarda bajo el mostrador el original del libro de apuestas: es su seguro de vida frente al director"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Custodia una copia sin saberlo; su cuenta «E. P.» acertó que el Barón cerraría el domingo al cincuenta por ciento"}
+    ],
+    "costumbres": ["Los domingos no hay Flex: SoloQ desde las once de la mañana y cada uno se hunde en su cuenta."],
+    "chistes": ["la moneda de grangalax", "Locke en negativo", "el verdugo de Darius", "el que no sabe irse a casa"],
+    "sindicato": [
+      {"campeon": "Amumu", "jugador": "rdv-canyon", "motivo": "Once muertes en veinticinco minutos, cuatro antes del minuto diez, sin un solo asesinato y ante un Alistar que no murió ni una vez"},
+      {"campeon": "Zaahen", "jugador": "gsjoseador", "motivo": "Estrenado y perdido dos veces en una noche, con la primera sangre entregada antes del minuto dos y tres muertes en la misma baldosa en cada partida"}
+    ]
+  },
+  "gaceta": {"titular": "¡EL RINCÓN SE ENTERA DE SU PORTADA LEYENDO LA GACETA!", "cuerpo": "A las SEIS de la mañana, mientras en el Rincón dormían la mona, esta casa ya contaba en exclusiva que el Barón había jugado DOS cuentas en el MISMO equipo. ¡Nuestros lectores lo supieron primero, como siempre!\n\nY ahora el Rincón llama moneda a un hombre que acabó con QUINCE asesinatos y DOS muertes con Ahri y un tercio del daño de su equipo. ¿Moneda? ¡Eso es un banco! Fuentes de toda solvencia añaden que la cuenta «E. P.» había apostado a un domingo al cincuenta por ciento exacto. ¿Quién le avisó, señor director? ¿O el que iba en la otra cuenta era usted?", "firma": "Valeria Puñoférreo"},
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 37: 74)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 74", "Mínimo de 50"], "filas": [
+       ["Saiko", "95", "+21", "Cumplido"],
+       ["Wôlf", "84", "+10", "Cumplido"],
+       ["iPredatoRz", "78", "+4", "Cumplido"],
+       ["Giroroo", "76", "+2", "Cumplido"],
+       ["Dierophant", "75", "+1", "Cumplido"],
+       ["grangalax", "75", "+1", "Cumplido"],
+       ["Fr4nux", "68", "−6", "Cumplido"],
+       ["GSJoseador", "66", "−8", "Cumplido"],
+       ["RDV Canyon", "51", "−23", "Cumplido"],
+       ["TheTrevur", "16", "−58", "Faltan 34"]]},
+     "pie": "RDV Canyon pasó el mínimo por una y no ha vuelto desde el día 4. TheTrevur no juega desde el 8 de noviembre."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Quién iba en la otra cuenta del Barón?", "opciones": ["El Barón, a dos manos", "Alguien con su contraseña", "El director, que tenía apuesta"], "juicio": false},
+  "manana": [
+    {"texto": "¿Volverán a coincidir las dos cuentas del Barón en el mismo equipo, y a quién culpará esta vez?"},
+    {"texto": "¿Saldrá Saiko de las cuatro derrotas sin soltar el liderato del reto?"},
+    {"texto": "¿Volverá iPredatoRz a su cuenta de siempre o se queda a vivir en la comprada?"}
+  ],
+  "promesas": [],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Morirás tres veces en la misma baldosa. A la cuarta, la baldosa te cobrará alquiler."},
+    {"signo": "Jungla", "texto": "Matarás tres dragones y perderás igual. Tres dragones sin victoria no son un logro: son tres funerales con tu firma."},
+    {"signo": "Mid", "texto": "Hoy te tocará un compañero que piensa exactamente como tú. Es lo peor que te puede pasar."},
+    {"signo": "Tirador", "texto": "En la cuenta nueva subirás. En la de siempre recordarás por qué la compraste."},
+    {"signo": "Soporte", "texto": "Pondrás treinta y dos guardianes para verlo todo, incluidas tus once muertes en alta definición."}
+  ],
+  "columna": {"titulo": "Cuatro manos y ninguna sabía dónde estaba el muro", "autor": "Zaahen, columnista invitado", "cuerpo": [
+    "Llevo poco en la hemeroteca de este periódico y ya me han jugado dos hombres del mismo grupo en la misma noche. Uno me puso en la calle de arriba al lado de sí mismo. El otro me estrenó pasada la medianoche y regaló la primera sangre antes del minuto dos.",
+    "Con el Barón gané una. Fue la noche en que la Ahri de al lado hizo quince asesinatos, y no me engaño: yo era el que sujetaba la puerta. La segunda vez gané siete duelos yo solo y perdí igual. En mi gremio eso se llama ser buen soldado de un mal general.",
+    "Con GSJoseador no hubo ni eso. Dos partidas, dos derrotas, tres muertes en la misma baldosa en cada una. La segunda, contra un Darius. Me habían dicho que GSJoseador era el verdugo de Darius. Me lo dijeron antes.",
+    "He presentado denuncia ante el Sindicato. No pido dinero. Pido que el próximo que me saque haya visto al menos un vídeo."
+  ]},
+  "especial": {"antetitulo": "Resumen semanal", "titulo": "La semana en que el Barón se quedó sin rivales y jugó contra sí mismo", "subtitulo": "Treinta y dos partidas del Barón, doscientas quince muertes firmadas por RDV Canyon y un domingo de dúo en solitario", "tema": "morado"},
+  "frase": "Hacer dúo contigo mismo tiene una ventaja: por fin sabes de quién es la culpa.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}

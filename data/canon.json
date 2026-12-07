@@ -73,6 +73,10 @@
         {
           "fecha": "2026-12-03",
           "texto": "el farol que no se alumbra"
+        },
+        {
+          "fecha": "2026-12-07",
+          "texto": "el dúo de uno"
         }
       ],
       "rasgos": [
@@ -221,6 +225,11 @@
           "tipo": "caída",
           "texto": "Cinco derrotas en un día, descenso a Platino II en el reto y la General, el mismo día que su discípulo llega a Esmeralda guiado por su luz.",
           "fecha": "2026-12-03"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Sexto en el reto y líder de la General, ahora juega dos cuentas a la vez: el cincuenta por ciento ya no le pasa, lo fabrica.",
+          "fecha": "2026-12-07"
         }
       ]
     },
@@ -541,6 +550,10 @@
         {
           "fecha": "2026-11-10",
           "texto": "Mordekaiser: siete muertes, seis en los últimos catorce minutos, contra una Kayle"
+        },
+        {
+          "fecha": "2026-12-07",
+          "texto": "Zaahen: 0–2 en su estreno, tres muertes en la misma baldosa en cada partida"
         }
       ],
       "rivales": [],
@@ -609,6 +622,11 @@
           "tipo": "ascenso",
           "texto": "Primero en cumplir lo prometido en el reto (Esmeralda IV, segundo) y gana con Xerath perdiendo la calle por casi seis mil de oro. Le queda lo del daño.",
           "fecha": "2026-12-03"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Tercero del reto en Esmeralda III, pero el título de verdugo de Darius queda en entredicho.",
+          "fecha": "2026-12-07"
         }
       ]
     },
@@ -657,6 +675,10 @@
         {
           "fecha": "2026-12-03",
           "texto": "Esmeraldino por la Luz"
+        },
+        {
+          "fecha": "2026-12-07",
+          "texto": "Segundo del reto"
         }
       ],
       "arcos": [
@@ -684,6 +706,11 @@
           "tipo": "ascenso",
           "texto": "Cumple su promesa con un cinco a dos y entra en Esmeralda IV; ya no necesita la luz de nadie.",
           "fecha": "2026-12-03"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Ya no sigue la luz de nadie: va segundo y el que le guiaba, sexto.",
+          "fecha": "2026-12-07"
         }
       ]
     },
@@ -703,6 +730,10 @@
         {
           "fecha": "2026-11-16",
           "texto": "el domingo en bucle"
+        },
+        {
+          "fecha": "2026-12-07",
+          "texto": "el pluriempleado"
         }
       ],
       "rasgos": [
@@ -785,6 +816,11 @@
           "tipo": "villano",
           "texto": "Repite al calco el domingo anterior: catorce partidas, 6–8 y ciento veinte muertes, esta vez con las secundarias para no tocar la principal.",
           "fecha": "2026-11-16"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "En la cuenta comprada sube a Esmeralda a base de maratones; en la principal sigue siendo el de siempre.",
+          "fecha": "2026-12-07"
         }
       ]
     },
@@ -1220,6 +1256,11 @@
           "fecha": "2026-11-09",
           "campo": "estado",
           "texto": "Ha ganado otro juicio sin juicio: Barbanegra confesó antes del alegato"
+        },
+        {
+          "fecha": "2026-12-07",
+          "campo": "estado",
+          "texto": "Ha descubierto que el libro que custodia el director es una copia y que el original sigue en la Lonja"
         }
       ]
     },
@@ -1375,6 +1416,11 @@
           "fecha": "2026-12-03",
           "campo": "estado",
           "texto": "Le han encontrado el libro; pagó ayer la apuesta de «E. P.» sobre la General"
+        },
+        {
+          "fecha": "2026-12-07",
+          "campo": "estado",
+          "texto": "Guarda bajo el mostrador el original del libro de apuestas: es su seguro de vida frente al director"
         }
       ]
     },
@@ -1599,6 +1645,11 @@
           "fecha": "2026-12-03",
           "campo": "estado",
           "texto": "Ha pedido el libro de apuestas de Barbanegra «para custodiarlo»"
+        },
+        {
+          "fecha": "2026-12-07",
+          "campo": "estado",
+          "texto": "Custodia una copia sin saberlo; su cuenta «E. P.» acertó que el Barón cerraría el domingo al cincuenta por ciento"
         }
       ]
     },
@@ -1844,6 +1895,10 @@
         {
           "fecha": "2026-12-02",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-07",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -2022,6 +2077,13 @@
           "resumen": "El Barón vuelve a la portada tras doce días de redacción cerrada: estrena Ezreal, gana dos y pierde la tercera ganándole siete duelos a Diana, su primera maldición (3/14/1). Cierra 2–2.",
           "titulares": [
             "Le ganó siete duelos a Diana él solo. La partida se la quedó Diana"
+          ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "Dos cuentas del Barón caen en el mismo equipo dos veces seguidas: Ahri 15/2/9 y victoria, luego Akali 8/10/6 y derrota. Cierra el domingo 3–3, el cincuenta por ciento exacto fabricado a dos manos.",
+          "titulares": [
+            "El Barón encuentra por fin un compañero a su altura: él mismo"
           ]
         }
       ]
@@ -2867,6 +2929,13 @@
           "fecha": "2026-12-03",
           "resumen": "La Gaceta le roba al Rincón la exclusiva de la Esmeralda de GSJoseador y la publica a las seis con el titular «¡CUMPLIÓ!»; Candil, en cambio, trae el libro de apuestas al Rincón y no a la Gaceta.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "La Gaceta publica a las seis la exclusiva de las dos cuentas del Barón en el mismo equipo y el Rincón se entera por ella; publica fe de erratas.",
+          "titulares": [
+            "Fe de erratas"
+          ]
         }
       ],
       "estados": [
@@ -2924,6 +2993,10 @@
         },
         {
           "fecha": "2026-11-16",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-07",
           "estado": "escalando"
         }
       ]
@@ -3035,6 +3108,10 @@
         {
           "fecha": "2026-11-16",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-07",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3097,6 +3174,13 @@
           "resumen": "iPredatoRz gana con una Kai'Sa que muere doce veces ante un Lucian que también muere doce, y después gana con Lucian 13/5/11: 2–0.",
           "titulares": [
             "Doce muertes, una victoria y ningún sospechoso"
+          ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "iPredatoRz juega trece seguidas en la cuenta comprada (6–7, +175, Xayah 29/9/5) y sube a Esmeralda IV, quinto; en la principal, 1–4.",
+          "titulares": [
+            "El Fantasma echa doble turno y solo cobra en una de las dos empresas"
           ]
         }
       ]
@@ -3442,6 +3526,13 @@
           "titulares": [
             "El mejor del día perdió cuatro"
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "GSJoseador estrena a Zaahen y lo pierde dos veces, tres muertes en la misma baldosa en cada partida, la segunda ante un Darius; el Barón gana una de dos con el mismo campeón esa tarde.",
+          "titulares": [
+            "Se presenta voluntario a la misma baldosa, dos noches seguidas en una"
+          ]
         }
       ]
     },
@@ -3765,6 +3856,13 @@
             "El Comodín ya no hace falta que lo saquen de la manga",
             "El Comité recuerda que el reto se juega en la cuenta del reto"
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "Día 37: Saiko líder con 0–4; Wôlf pierde cuatro con cuatro campeones y cae al cuarto; Dierophant sube al segundo; GSJoseador tercero en Esmeralda III.",
+          "titulares": [
+            "Cuatro campeones, ningún culpable"
+          ]
         }
       ]
     },
@@ -3981,6 +4079,10 @@
         {
           "fecha": "2026-12-03",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-07",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -4051,6 +4153,13 @@
           "resumen": "Dierophant gana cinco de siete, entra en Esmeralda IV y cumple su promesa; el Barón pierde las cuatro del reto, baja a Platino II, quinto, y lidera la General.",
           "titulares": [
             "El discípulo llegó a Esmeralda. Al guía se le fundió la bombilla"
+          ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "Dierophant, segundo en Esmeralda III; el Barón, sexto en Platino I. El discípulo ya no necesita la lámpara.",
+          "titulares": [
+            "La luz ya alumbra desde delante"
           ]
         }
       ]
@@ -4286,6 +4395,13 @@
           "titulares": [
             "El Teemo ha dejado de regar las setas"
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "La cuenta comprada de TheTrevur no juega desde el 8 de noviembre: dieciséis partidas, farolillo rojo, a treinta y cuatro del mínimo. El periódico le publica la esquela.",
+          "titulares": [
+            "La cuenta comprada de TheTrevur"
+          ]
         }
       ]
     },
@@ -4319,6 +4435,10 @@
         },
         {
           "fecha": "2026-12-03",
+          "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-07",
           "estado": "desenlace"
         }
       ],
@@ -4366,6 +4486,13 @@
           "resumen": "Candil encuentra el libro de Barbanegra: la cuenta «E. P.» había apostado a que el Barón lideraría la General antes de Navidad, y cobró ayer. El director protege al corredor porque es el único que le acepta apuestas contra sus propios jugadores. El director pide el libro «para custodiarlo».",
           "titulares": [
             "La cuenta «E. P.» había apostado por el Barón"
+          ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "resumen": "Hexwick descubre que el libro que custodia el director es una copia: el original sigue en la Lonja, y por eso el director no puede tocar a Barbanegra. En el original, una apuesta de «E. P.» a que el Barón cerraría el domingo al cincuenta por ciento. Cerró 3–3.",
+          "titulares": [
+            "El libro que custodia el director es la copia"
           ]
         }
       ]
@@ -4614,6 +4741,10 @@
     {
       "fecha": "2026-12-03",
       "texto": "Los miércoles sin Flex, RDV Canyon abre la SoloQ a las once y media de la mañana con Blitzcrank y Taric alternos, el Barón entra a las nueve menos diez de la noche y GSJoseador cierra a las once menos"
+    },
+    {
+      "fecha": "2026-12-07",
+      "texto": "Los domingos no hay Flex: SoloQ desde las once de la mañana y cada uno se hunde en su cuenta."
     }
   ],
   "chistes": [
@@ -4632,9 +4763,10 @@
         "2026-11-12",
         "2026-11-17",
         "2026-11-20",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-07"
       ],
-      "usos": 13,
+      "usos": 14,
       "semilla": true
     },
     {
@@ -4686,9 +4818,10 @@
         "2026-11-01",
         "2026-11-08",
         "2026-11-14",
-        "2026-11-17"
+        "2026-11-17",
+        "2026-12-07"
       ],
-      "usos": 5
+      "usos": 6
     },
     {
       "texto": "el otro Saiko",
@@ -4758,9 +4891,10 @@
       "fechas": [
         "2026-11-14",
         "2026-11-17",
-        "2026-11-18"
+        "2026-11-18",
+        "2026-12-07"
       ],
-      "usos": 3
+      "usos": 4
     },
     {
       "texto": "el turno de catorce",
@@ -4808,6 +4942,13 @@
       "texto": "la cuenta que no compite",
       "fechas": [
         "2026-12-03"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "el verdugo de Darius",
+      "fechas": [
+        "2026-12-07"
       ],
       "usos": 1
     }
@@ -5184,6 +5325,18 @@
       "jugador": "rdv-canyon",
       "motivo": "Doce muertes, tres en el mismo punto, y casi una cuarta parte del daño del equipo encajado en una cuenta que ni siquiera compite",
       "fecha": "2026-12-03"
+    },
+    {
+      "campeon": "Amumu",
+      "jugador": "rdv-canyon",
+      "motivo": "Once muertes en veinticinco minutos, cuatro antes del minuto diez, sin un solo asesinato y ante un Alistar que no murió ni una vez",
+      "fecha": "2026-12-07"
+    },
+    {
+      "campeon": "Zaahen",
+      "jugador": "gsjoseador",
+      "motivo": "Estrenado y perdido dos veces en una noche, con la primera sangre entregada antes del minuto dos y tres muertes en la misma baldosa en cada partida",
+      "fecha": "2026-12-07"
     }
   ]
 }
