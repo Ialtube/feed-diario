@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796732212136,
+ "actualizado": 1796733353705,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -81,24 +81,24 @@
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
-   "liga": "Esmeralda IV · 2 LP",
-   "lp_hoy": 0,
-   "partidas": 78,
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": -2,
+   "partidas": 79,
    "victorias": 37,
-   "derrotas": 41,
-   "racha": -1
+   "derrotas": 42,
+   "racha": -2
   },
   {
    "puesto": 7,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
-   "liga": "Platino II · 80 LP",
-   "lp_hoy": 56,
-   "partidas": 82,
-   "victorias": 37,
+   "liga": "Platino I · 8 LP",
+   "lp_hoy": 84,
+   "partidas": 83,
+   "victorias": 38,
    "derrotas": 45,
-   "racha": 2
+   "racha": 3
   },
   {
    "puesto": 8,
