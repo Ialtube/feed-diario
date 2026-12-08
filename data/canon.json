@@ -77,6 +77,10 @@
         {
           "fecha": "2026-12-07",
           "texto": "el dúo de uno"
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "el Barón con alas"
         }
       ],
       "rasgos": [
@@ -120,6 +124,10 @@
         {
           "fecha": "2026-11-06",
           "texto": "Kayn: dos salidas, dos derrotas y veintidós muertes, doce de ellas a media mañana"
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "Xayah: 5/21/5 en su estreno, récord de muertes del periódico"
         }
       ],
       "rivales": [],
@@ -143,6 +151,10 @@
         {
           "fecha": "2026-12-03",
           "texto": "Líder de la General de la vergüenza"
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "Plusmarquista de la Necrópolis"
         }
       ],
       "arcos": [
@@ -230,6 +242,11 @@
           "tipo": "caída",
           "texto": "Sexto en el reto y líder de la General, ahora juega dos cuentas a la vez: el cincuenta por ciento ya no le pasa, lo fabrica.",
           "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Del récord de muertes con Xayah al cuádruple de Kayle en tres horas: 4–3 en partidas reales y llegada a Esmeralda en el reto, con dos puntos de colchón.",
+          "fecha": "2026-12-08"
         }
       ]
     },
@@ -774,6 +791,10 @@
         {
           "fecha": "2026-11-12",
           "texto": "Plusmarquista de la Necrópolis, ya solo de morir"
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "Ex plusmarquista de la Necrópolis"
         }
       ],
       "arcos": [
@@ -821,6 +842,11 @@
           "tipo": "ascenso",
           "texto": "En la cuenta comprada sube a Esmeralda a base de maratones; en la principal sigue siendo el de siempre.",
           "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Vuelve a su cuenta de siempre y gana cuatro de seis; la Xayah que a él le da victorias al Barón le da el récord de muertes.",
+          "fecha": "2026-12-08"
         }
       ]
     },
@@ -943,6 +969,10 @@
         {
           "fecha": "2026-11-20",
           "texto": "el que se lo lleva todo menos la partida"
+        },
+        {
+          "fecha": "2026-12-08",
+          "texto": "el que juega bien donde no cuenta"
         }
       ],
       "rasgos": [
@@ -1261,6 +1291,11 @@
           "fecha": "2026-12-07",
           "campo": "estado",
           "texto": "Ha descubierto que el libro que custodia el director es una copia y que el original sigue en la Lonja"
+        },
+        {
+          "fecha": "2026-12-08",
+          "campo": "estado",
+          "texto": "Leyó en sala el original: E. P. apuesta cada víspera por la portada que él mismo elige"
         }
       ]
     },
@@ -1421,6 +1456,11 @@
           "fecha": "2026-12-07",
           "campo": "estado",
           "texto": "Guarda bajo el mostrador el original del libro de apuestas: es su seguro de vida frente al director"
+        },
+        {
+          "fecha": "2026-12-08",
+          "campo": "estado",
+          "texto": "Descubierto como corredor del director; sigue contando las partidas a dos manos"
         }
       ]
     },
@@ -1650,6 +1690,11 @@
           "fecha": "2026-12-07",
           "campo": "estado",
           "texto": "Custodia una copia sin saberlo; su cuenta «E. P.» acertó que el Barón cerraría el domingo al cincuenta por ciento"
+        },
+        {
+          "fecha": "2026-12-08",
+          "campo": "estado",
+          "texto": "Señalado en sala como cliente de Barbanegra; abandonó la vista antes de la página tres"
         }
       ]
     },
@@ -1666,6 +1711,11 @@
           "fecha": "2026-11-09",
           "campo": "estado",
           "texto": "Exige que conste en acta que iba ganando"
+        },
+        {
+          "fecha": "2026-12-08",
+          "campo": "estado",
+          "texto": "Defiende a Barbanegra porque nadie más quería; insiste en que iba ganando"
         }
       ]
     },
@@ -1899,6 +1949,10 @@
         {
           "fecha": "2026-12-07",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-08",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -2084,6 +2138,15 @@
           "resumen": "Dos cuentas del Barón caen en el mismo equipo dos veces seguidas: Ahri 15/2/9 y victoria, luego Akali 8/10/6 y derrota. Cierra el domingo 3–3, el cincuenta por ciento exacto fabricado a dos manos.",
           "titulares": [
             "El Barón encuentra por fin un compañero a su altura: él mismo"
+          ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "Récord de muertes del periódico con una Xayah de estreno (21) a las diez; desde medianoche las dos cuentas del Barón ganan tres seguidas en el mismo equipo y la Kayle firma un cuádruple 18/2/7. Partidas reales: 4–3. La Lonja, que cuenta a dos manos, dice 7–5.",
+          "titulares": [
+            "Murió veintiuna veces antes de las once y a la una le salieron alas",
+            "El forense de Zaun cubre el mes con una sola paciente",
+            "La Lonja certifica cinco derrotas seguidas del Barón. Fueron tres partidas"
           ]
         }
       ]
@@ -2936,6 +2999,11 @@
           "titulares": [
             "Fe de erratas"
           ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "La Gaceta celebra «seis victorias seguidas» del Barón contando también a dos manos y pregunta en portada cuánto llevaba apostado el director.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -3181,6 +3249,13 @@
           "resumen": "iPredatoRz juega trece seguidas en la cuenta comprada (6–7, +175, Xayah 29/9/5) y sube a Esmeralda IV, quinto; en la principal, 1–4.",
           "titulares": [
             "El Fantasma echa doble turno y solo cobra en una de las dos empresas"
+          ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "iPredatoRz vuelve a su cuenta: 4–2, con un Yasuo ganado pese a trece muertes y dos Xayah ganadas el mismo día del récord del Barón con ella. En el reto, 1–1 y quinto.",
+          "titulares": [
+            "El Fantasma vuelve a su casa y descubre que allí sí se gana"
           ]
         }
       ]
@@ -3533,6 +3608,13 @@
           "titulares": [
             "Se presenta voluntario a la misma baldosa, dos noches seguidas en una"
           ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "El Zaahen pasa de GSJoseador al Barón: una derrota ante Illaoi, una victoria a medianoche, y a la una el Barón mata a un Zaahen rival con Kayle.",
+          "titulares": [
+            "Zaahen, seminuevo"
+          ]
         }
       ]
     },
@@ -3862,6 +3944,14 @@
           "resumen": "Día 37: Saiko líder con 0–4; Wôlf pierde cuatro con cuatro campeones y cae al cuarto; Dierophant sube al segundo; GSJoseador tercero en Esmeralda III.",
           "titulares": [
             "Cuatro campeones, ningún culpable"
+          ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "Día 38: Saiko, GSJoseador y Dierophant, los tres en Esmeralda II; GSJoseador sube al segundo y, con los premios secundarios, cobraría más que el campeón. El Barón llega a Esmeralda y se queda con dos puntos.",
+          "titulares": [
+            "El podio cabe en una división y el dinero ya tiene dueño",
+            "Esmeralda, con dos puntos de colchón"
           ]
         }
       ]
@@ -4402,6 +4492,13 @@
           "titulares": [
             "La cuenta comprada de TheTrevur"
           ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "Un día después de su esquela, la cuenta de TheTrevur juega una, la gana y sube a Oro II. Le faltan 34 para el mínimo.",
+          "titulares": [
+            "Resucita un día después del funeral"
+          ]
         }
       ]
     },
@@ -4440,6 +4537,10 @@
         {
           "fecha": "2026-12-07",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-08",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -4493,6 +4594,13 @@
           "resumen": "Hexwick descubre que el libro que custodia el director es una copia: el original sigue en la Lonja, y por eso el director no puede tocar a Barbanegra. En el original, una apuesta de «E. P.» a que el Barón cerraría el domingo al cincuenta por ciento. Cerró 3–3.",
           "titulares": [
             "El libro que custodia el director es la copia"
+          ]
+        },
+        {
+          "fecha": "2026-12-08",
+          "resumen": "Hexwick lee en sala el original: todas las apuestas de «E. P.» son sobre el Barón, firmadas la víspera de cada portada. El director protege a Barbanegra porque Barbanegra es su corredor. Plumanegra abandona la sala antes de la página tres.",
+          "titulares": [
+            "Hexwick lee el libro original en voz alta y el director sale antes de la página tres"
           ]
         }
       ]
@@ -4605,6 +4713,32 @@
           "titulares": [
             "Vista de custodia: Ezreal pide volver al centro de acogida"
           ]
+        }
+      ]
+    },
+    {
+      "id": "la-portada-en-apuestas",
+      "titulo": "La portada en apuestas",
+      "abierto": "2026-12-08",
+      "protagonistas": [],
+      "reparto": [
+        "Don Evaristo Plumanegra",
+        "Fiscal Lucrecia Hexwick",
+        "Barbanegra el Contable",
+        "Gaspar Leguleyo"
+      ],
+      "resumen": "Descubierto que el director apuesta cada noche por la portada que él mismo elige, la redacción empieza a elegir portadas a sus espaldas para romperle las apuestas.",
+      "estados": [
+        {
+          "fecha": "2026-12-08",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-08",
+          "resumen": "Descubierto que el director apuesta cada noche por la portada que él mismo elige, la redacción empieza a elegir portadas a sus espaldas para romperle las apuestas.",
+          "titulares": []
         }
       ]
     }
@@ -4745,6 +4879,10 @@
     {
       "fecha": "2026-12-07",
       "texto": "Los domingos no hay Flex: SoloQ desde las once de la mañana y cada uno se hunde en su cuenta."
+    },
+    {
+      "fecha": "2026-12-08",
+      "texto": "Los lunes sin Flex, el Barón abre a las cinco de la tarde, para, y desde las nueve y media juega con dos cuentas en el mismo equipo hasta pasada la una y media."
     }
   ],
   "chistes": [
@@ -4882,9 +5020,10 @@
     {
       "texto": "la moneda",
       "fechas": [
-        "2026-11-10"
+        "2026-11-10",
+        "2026-12-08"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "Locke en negativo",
@@ -4949,6 +5088,13 @@
       "texto": "el verdugo de Darius",
       "fechas": [
         "2026-12-07"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "el dúo de uno",
+      "fechas": [
+        "2026-12-08"
       ],
       "usos": 1
     }
@@ -5337,6 +5483,12 @@
       "jugador": "gsjoseador",
       "motivo": "Estrenado y perdido dos veces en una noche, con la primera sangre entregada antes del minuto dos y tres muertes en la misma baldosa en cada partida",
       "fecha": "2026-12-07"
+    },
+    {
+      "campeon": "Xayah",
+      "jugador": "grangalax",
+      "motivo": "Estrenada tras doscientas once partidas para morir veintiuna veces, récord del periódico, la misma tarde en que otro la ganaba dos veces",
+      "fecha": "2026-12-08"
     }
   ]
 }

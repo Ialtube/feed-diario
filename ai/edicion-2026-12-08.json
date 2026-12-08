@@ -1,0 +1,135 @@
+{
+  "piezas": [
+    {"angulo": "a3", "peso": "grande", "portada": true, "formato": "noticia", "hilo": "la-moneda", "seccion": "DEPORTES",
+     "headline": "Murió veintiuna veces antes de las once y a la una le salieron alas",
+     "subtitulo": "El Barón bate el récord de muertes del periódico con una Xayah de estreno y lo tapa de madrugada con una Kayle de cuádruple.",
+     "body": "A las diez y veintiuno de la noche, grangalax estrenó a Xayah. Treinta y siete minutos después la devolvió con veintiuna muertes, cinco asesinatos y diez minutos largos mirando la pantalla gris. Es el nuevo récord del periódico. El anterior estaba en diecinueve y lo compartían iPredatoRz y RDV Canyon, que esta mañana se han levantado con algo parecido a la dignidad.\n\nLa Caitlyn de enfrente no pasó apuros: diez asesinatos, cuatro muertes y la sensación de estar disparando a un muñeco de feria que se levantaba solo. El Barón se quedó el diecisiete por ciento del oro de su equipo y devolvió el diez por ciento del daño. El comisario Cobretuerca abrió expediente y lo archivó a la media hora: a partir de la vigésima muerte aquello ya no era feed, era una donación.\n\nLo sensato habría sido apagar. El Barón encendió la segunda cuenta, metió las dos en el mismo equipo y siguió. Perdió otra con Olaf regalando la primera sangre en el minuto uno, y a partir de medianoche empezó a ganar. A la una y diez sacó una Kayle que acabó con dieciocho asesinatos, dos muertes, un cuádruple y ocho duelos ganados en solitario. Su rival de calle era un Zaahen, el mismo campeón con el que él había perdido tres horas antes.\n\nCerró la noche con cuatro partidas ganadas y tres perdidas. Para un hombre cuyo único talento conocido es empatar, es casi una deserción.\n\nLa Xayah no la vuelve a tocar. Ella a él, tampoco.",
+     "meme": {"campeon": "Xayah", "aspecto": 17, "lineas": ["Xayah fénix valiente", "Lo de renacer lo hizo la Kayle"]},
+     "pie": "La Xayah del Barón, en una de sus veintiuna salidas de la fuente de Piltover."},
+
+    {"angulo": "a17", "peso": "grande", "formato": "previa", "hilo": "el-reto-de-las-cuentas-nuevas", "seccion": "SOLOQ CHALLENGE",
+     "headline": "El podio cabe en una división y el dinero ya tiene dueño",
+     "subtitulo": "A quince días del final, Saiko, GSJoseador y Dierophant están en Esmeralda II. Solo uno de ellos juega por los premios.",
+     "body": "Quedan quince días de SoloQ Challenge y el podio entero vive en la misma división. Saiko manda en Esmeralda II con noventa y siete puntos; GSJoseador es segundo con veinticinco; Dierophant, tercero con veintidós. Del primero al tercero hay setenta y cinco puntos, que en esta liga son tres partidas buenas o una noche normal de Saiko.\n\nSaiko respondió a las cuatro derrotas del día anterior como responde a todo: jugando nueve más. Ganó cinco, subió a Esmeralda I, se quedó allí lo que dura un suspiro y volvió a bajar a Esmeralda II, a tres puntos del ascenso que ya había tenido. Lleva ciento cuatro partidas. El muro de la vergüenza le ha dado el Adicto, las Horas que no volverán, el Kamikaze y la Racha maldita. Es líder con cuatro premios de la vergüenza encima, y no hay contradicción: hay volumen.\n\nGSJoseador juega como quien cuenta monedas en la barra. Siete partidas, cuatro ganadas, cien puntos y ascenso a Esmeralda II. Prometió Esmeralda y la cumplió hace días, así que ahora juega por algo más bajo que un objetivo: por dinero. Tiene el segundo puesto, el mejor porcentaje de victorias, el campeón más versátil, el premio a su Xerath y el Speedrun. Si el reto acabara hoy, el segundo cobraría más que el campeón.\n\nDierophant, el Intilteable, también subió a Esmeralda II, cuatro y cuatro, y perdió el segundo puesto por tres puntos. Su grito de guerra sigue siendo «Que la luz de grangalax me guíe». La luz, esa misma noche, murió veintiuna veces con Xayah.\n\nEl reto se decide en quince días. El reparto, por lo visto, ya está hecho."},
+
+    {"angulo": "a1", "peso": "mediana", "formato": "boletín médico", "hilo": "la-moneda", "seccion": "SALUD",
+     "headline": "El forense de Zaun cubre el mes con una sola paciente",
+     "body": "Paciente: Xayah, tiradora vastaya, estrenada anoche por grangalax tras doscientas once partidas sin necesitarla. Ingreso: a las diez y veintiuno. Alta: no consta.\n\nCuadro clínico: veintiuna defunciones en treinta y siete minutos, una cada minuto cuarenta y seis. Ciento treinta y siete súbditos menos que la Caitlyn rival, que la atendía a distancia y sin guantes.\n\nObservaciones del doctor Ezequiel Humoverde, que cobra por autopsia: «Paciente muy colaboradora. Volvía sola a la camilla». El doctor ha pedido que conste que no tiene nada más que añadir. Lo ha pedido sonriendo.\n\nNota de planta: esa misma tarde, iPredatoRz sacó dos veces a la misma Xayah y las dos la devolvió viva y con victoria. La paciente ya sabe que el problema no era ella.",
+     "stat": "21", "stat_label": "muertes con Xayah, récord del periódico"},
+
+    {"angulo": "a2", "peso": "mediana", "formato": "nota de prensa", "hilo": "la-moneda", "seccion": "ECONOMÍA",
+     "headline": "La Lonja certifica cinco derrotas seguidas del Barón. Fueron tres partidas",
+     "body": "NOTA DE PRENSA DE LA LONJA DE AGUASTURBIAS. La Lonja comunica a sus inversores que el valor grangalax encadenó anoche cinco derrotas consecutivas, seguidas de seis victorias consecutivas, y cierra la sesión con siete victorias y cinco derrotas. Barbanegra el Contable, corredor de la casa, la califica de «histórica en volumen».\n\nEsta redacción ha abierto el libro. De las doce partidas que cuenta la Lonja, diez son la misma partida dos veces: el Barón jugó cinco con sus dos cuentas en el mismo equipo, una arriba y otra en el centro. La racha negra son tres partidas. La buena, otras tres. Cada derrota la perdió por duplicado y cada victoria la cobró dos veces, que es exactamente lo que la Lonja tuvo que anular en octubre cuando sumaba los smurfs a sus dueños.\n\nBarbanegra no rectifica. Dice que el mercado no distingue entre manos.",
+     "meme": {"plantilla": "stonks", "lineas": ["Tres partidas perdidas y tres ganadas", "Siete y cinco"]},
+     "pie": "Cotización del valor grangalax en la Lonja de Aguasturbias, contada a dos manos."},
+
+    {"angulo": "a14", "peso": "mediana", "formato": "noticia", "hilo": "el-regreso-del-fantasma", "seccion": "DEPORTES",
+     "headline": "El Fantasma vuelve a su casa y descubre que allí sí se gana",
+     "body": "Después de trece partidas seguidas en la cuenta comprada, iPredatoRz volvió a la suya: seis partidas, cuatro victorias. La primera, a la una y media de la tarde con Yasuo, la ganó con trece muertes ante una Akali que hizo veintidós asesinatos y le sacó casi ocho mil de oro en la calle. Es lo que pasa cuando el equipo rival tiene un jugador y cuatro acompañantes.\n\nLuego vinieron dos Xayah ganadas, la misma campeona que esa noche mataría veintiuna veces a su colega, y un Jhin que ganó haciendo el doce por ciento del daño de su equipo, el que menos. Las dos derrotas del día llegaron con él haciendo más de un tercio del daño, la última con un Kennen de estreno. El Fantasma tiene una teoría sobre disparar y el periódico prefiere no oírla.\n\nEn la cuenta del reto, una y una. Sigue quinto."},
+
+    {"angulo": "a21", "peso": "mediana", "formato": "perfil", "hilo": null, "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "El mejor del día jugaba en la cuenta que no puntúa",
+     "body": "Tobías Candil, becario de los Centinelas de la Luz, firma este Faro con prisa, porque por una vez hay luz. Giroroo sacó tres veces a Kayn, el campeón que en noviembre le costó dos derrotas en una tarde, y ganó dos. La del mediodía fue una exhibición: dieciséis asesinatos, dos muertes, casi el cuarenta por ciento del daño de su equipo y una lista de objetivos que parece la compra de la semana: cuatro dragones, tres larvas del Vacío y el Barón Nashor.\n\nEl Faro, que no sabe alumbrar sin quemar, añade el contexto. La primera del día la perdió con el mismo Kayn y ocho muertes. Y mientras su cuenta de siempre iba a dos y uno, la del reto iba a uno y cinco y perdía veinticinco puntos. Giroroo ha encontrado por fin la manera de jugar bien: hacerlo donde no cuenta.\n\nEn la tercera mandó sesenta y cinco pings. Ganó igual. Sus compañeros los oyeron todos.",
+     "campeon": "Kayn"},
+
+    {"angulo": null, "peso": "mediana", "formato": "juicio", "hilo": "el-papel-de-barbanegra", "seccion": "POLÍTICA",
+     "headline": "Hexwick lee el libro original en voz alta y el director sale antes de la página tres",
+     "body": "Vista en el Tribunal de Piltover. La fiscal Lucrecia Hexwick abrió en sala el original del libro de apuestas que Barbanegra guardaba bajo el mostrador. Todas las apuestas de la cuenta «E. P.» son sobre el Barón. Todas están firmadas la noche antes de cada portada. Y en todas, E. P. acierta la portada.\n\nFISCAL: «El director no protege a Barbanegra porque le deba dinero. Le protege porque Barbanegra es su corredor. Don Evaristo Plumanegra elige la portada y apuesta por ella la víspera».\n\nDEFENSA, a cargo de Gaspar Leguleyo: «Mi cliente solo anota. Y que conste en acta que iba ganando».\n\nEl director abandonó la sala antes de la página tres, donde está la apuesta de anoche: «El Barón, portada por muertes». La sentencia queda para otro día.\n\nLa redacción, por si acaso, le ha puesto alas.",
+     "stat": "E. P.", "stat_label": "la firma que acierta todas las portadas"},
+
+    {"angulo": "a23", "peso": "breve", "formato": "breve", "seccion": "DAÑO",
+     "headline": "La otra mano tampoco pegaba",
+     "body": "Mientras el Olaf del Barón regalaba la primera sangre en el minuto uno, la Akali de su otra cuenta hacía el quince por ciento del daño del equipo, el que menos, y cero a objetivos. Dos cuentas, un solo dueño y ningún culpable disponible."},
+
+    {"angulo": "a4", "peso": "breve", "formato": "anuncio por palabras", "hilo": "el-intercambio-de-maldiciones", "seccion": "CULTURA",
+     "headline": "Zaahen, seminuevo",
+     "body": "SE TRASPASA ZAAHEN. Dos dueños en dos días. Perdió su calle ante una Illaoi por casi seis mil de oro y ciento setenta y un súbditos; ganó a medianoche ante un Dr. Mundo. A la una, su último propietario mató a otro Zaahen con Kayle. Abstenerse GSJoseador."},
+
+    {"angulo": "a29", "peso": "breve", "formato": "breve", "hilo": "la-ronda-del-cangrejo", "seccion": "SOLOQ CHALLENGE",
+     "headline": "Resucita un día después del funeral",
+     "body": "Veinticuatro horas después de que este periódico publicara su esquela, la cuenta comprada de TheTrevur jugó una partida, la ganó y subió a Oro II. Sigue último. Le faltan treinta y cuatro para el mínimo y quedan quince días. El Teemo de Guardia ha regado las setas."},
+
+    {"angulo": "a31", "peso": "breve", "formato": "breve", "hilo": "el-reto-de-las-cuentas-nuevas", "seccion": "SOLOQ CHALLENGE",
+     "headline": "Esmeralda, con dos puntos de colchón",
+     "body": "El Barón llegó anoche a Esmeralda en la cuenta del reto, cinco días después que su discípulo Dierophant. Le duró una partida: la siguiente le dejó en Esmeralda IV con dos puntos. Prometió Maestro. Le faltan setecientos noventa y ocho."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "seccion": "ECONOMÍA", "player": "grangalax",
+     "headline": "Una combinación con firma",
+     "body": "El Sorteo de la Grieta salió con el ochenta y seis, el cuarenta y siete y el trece. El ochenta y seis lo puso el Barón con las muertes de sus dos cuentas sumadas, y Barbanegra lo da por bueno. Nadie jugó. El bote sigue en 5.100."}
+  ],
+  "tiempo": [
+    {"jugador": "grangalax", "texto": "Niebla Negra de cuarenta y ocho minutos repartida entre dos cuentas. Claros a partir de medianoche y alas de madrugada. Se desaconseja salir con Xayah."},
+    {"jugador": "ipredatorz", "texto": "Veintitrés minutos en gris, casi todos a primera hora y con Yasuo. Tarde despejada en la cuenta de casa; en la comprada, bruma estable."},
+    {"jugador": "giroroo", "texto": "Seis minutos de sombra y cielo limpio sobre la jungla de Kayn. En la cuenta del reto, temporal de cinco derrotas."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "Récord de muertes del periódico con una Xayah de estreno (21) a las diez; desde medianoche las dos cuentas del Barón ganan tres seguidas en el mismo equipo y la Kayle firma un cuádruple 18/2/7. Partidas reales: 4–3. La Lonja, que cuenta a dos manos, dice 7–5.", "protagonistas": ["grangalax"]},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "resumen": "iPredatoRz vuelve a su cuenta: 4–2, con un Yasuo ganado pese a trece muertes y dos Xayah ganadas el mismo día del récord del Barón con ella. En el reto, 1–1 y quinto.", "protagonistas": ["ipredatorz"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 38: Saiko, GSJoseador y Dierophant, los tres en Esmeralda II; GSJoseador sube al segundo y, con los premios secundarios, cobraría más que el campeón. El Barón llega a Esmeralda y se queda con dos puntos.", "protagonistas": ["saiko", "gsjoseador", "dierophant", "grangalax"]},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "resumen": "Un día después de su esquela, la cuenta de TheTrevur juega una, la gana y sube a Oro II. Le faltan 34 para el mínimo.", "protagonistas": ["thetrevur"]},
+      {"id": "el-intercambio-de-maldiciones", "accion": "avanzar", "resumen": "El Zaahen pasa de GSJoseador al Barón: una derrota ante Illaoi, una victoria a medianoche, y a la una el Barón mata a un Zaahen rival con Kayle.", "protagonistas": ["grangalax", "gsjoseador"]},
+      {"id": "el-papel-de-barbanegra", "accion": "cerrar", "resumen": "Hexwick lee en sala el original: todas las apuestas de «E. P.» son sobre el Barón, firmadas la víspera de cada portada. El director protege a Barbanegra porque Barbanegra es su corredor. Plumanegra abandona la sala antes de la página tres."},
+      {"id": "la-portada-en-apuestas", "accion": "abrir", "titulo": "La portada en apuestas", "resumen": "Descubierto que el director apuesta cada noche por la portada que él mismo elige, la redacción empieza a elegir portadas a sus espaldas para romperle las apuestas.", "reparto": ["Don Evaristo Plumanegra", "Fiscal Lucrecia Hexwick", "Barbanegra el Contable", "Gaspar Leguleyo"]},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "resumen": "La Gaceta celebra «seis victorias seguidas» del Barón contando también a dos manos y pregunta en portada cuánto llevaba apostado el director.", "reparto": ["Don Evaristo Plumanegra", "Valeria Puñoférreo"]}
+    ],
+    "personajes": {
+      "grangalax": {"titulo": "Plusmarquista de la Necrópolis", "apodo": "el Barón con alas", "maldicion": "Xayah: 5/21/5 en su estreno, récord de muertes del periódico",
+                    "arco": {"tipo": "ascenso", "texto": "Del récord de muertes con Xayah al cuádruple de Kayle en tres horas: 4–3 en partidas reales y llegada a Esmeralda en el reto, con dos puntos de colchón."}},
+      "ipredatorz": {"titulo": "Ex plusmarquista de la Necrópolis",
+                     "arco": {"tipo": "ascenso", "texto": "Vuelve a su cuenta de siempre y gana cuatro de seis; la Xayah que a él le da victorias al Barón le da el récord de muertes."}},
+      "giroroo": {"apodo": "el que juega bien donde no cuenta"}
+    },
+    "elenco": [
+      {"nombre": "Fiscal Lucrecia Hexwick", "estado": "Leyó en sala el original: E. P. apuesta cada víspera por la portada que él mismo elige"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Señalado en sala como cliente de Barbanegra; abandonó la vista antes de la página tres"},
+      {"nombre": "Barbanegra el Contable", "estado": "Descubierto como corredor del director; sigue contando las partidas a dos manos"},
+      {"nombre": "Gaspar Leguleyo", "estado": "Defiende a Barbanegra porque nadie más quería; insiste en que iba ganando"}
+    ],
+    "costumbres": ["Los lunes sin Flex, el Barón abre a las cinco de la tarde, para, y desde las nueve y media juega con dos cuentas en el mismo equipo hasta pasada la una y media."],
+    "chistes": ["el dúo de uno", "la moneda"],
+    "sindicato": [{"campeon": "Xayah", "jugador": "grangalax", "motivo": "Estrenada tras doscientas once partidas para morir veintiuna veces, récord del periódico, la misma tarde en que otro la ganaba dos veces"}]
+  },
+  "gaceta": {"titular": "¡SEIS VICTORIAS SEGUIDAS Y EL RINCÓN ABRE CON UNA XAYAH!",
+             "cuerpo": "Mientras El Rincón del Feeder se regodea en una Xayah, esta Gaceta informa de lo que importa: el Barón de la Moneda encadenó anoche SEIS VICTORIAS CONSECUTIVAS y remató con un cuádruple a la una y diez de la madrugada. ¡SEIS! Fuentes de toda solvencia confirman que el Rincón cuenta las derrotas por duplicado y las victorias con cuentagotas.\n\nY una pregunta para Don Evaristo Plumanegra, que hoy no se ha dejado ver: ¿cuánto llevaba apostado a esa portada?",
+             "firma": "Valeria Puñoférreo"},
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 38: 76)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 76", "Mínimo de 50"],
+               "filas": [["Saiko", "104", "+28", "Cumplido"], ["Wôlf", "91", "+15", "Cumplido"], ["Dierophant", "83", "+7", "Cumplido"], ["Giroroo", "80", "+4", "Cumplido"], ["grangalax", "78", "+2", "Cumplido"], ["iPredatoRz", "77", "+1", "Cumplido"], ["GSJoseador", "72", "−4", "Cumplido"], ["Fr4nux", "68", "−8", "Cumplido"], ["RDV Canyon", "49", "−27", "Falta 1"], ["TheTrevur", "16", "−60", "Faltan 34"]]},
+     "pie": "TheTrevur jugó una, un día después de su esquela. RDV Canyon vuelve a estar a una del mínimo."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Qué Barón vuelve esta noche?", "opciones": ["El de la Xayah", "El de la Kayle", "Los dos, en el mismo equipo"], "juicio": false},
+  "manana": [
+    {"texto": "¿Vuelve el Barón a la Kayle o estrena otra víctima?"},
+    {"texto": "¿Pasa Saiko otra vez por Esmeralda I y se queda más de una partida?"},
+    {"texto": "¿Juega TheTrevur una segunda antes de que haya que enterrarle otra vez?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "Coincidieron cinco veces, de las nueve y media a pasada la una y media: dos derrotas y tres victorias. Nadie reclamó la culpa. El único sospechoso eran dos."},
+    {"n": 2, "texto": "Salió jugando nueve más: cinco ganadas, ascenso a Esmeralda I, vuelta a Esmeralda II con noventa y siete puntos y el liderato intacto."},
+    {"n": 3, "texto": "Volvió: seis partidas en su cuenta de siempre, cuatro ganadas. En la comprada, una y una. Se queda a vivir en las dos."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Hoy te tocará un Zaahen. Si es tuyo, lo pierdes; si es del rival, lo pisas. Pregunta antes de quién es."},
+    {"signo": "Jungla", "texto": "Los astros te conceden los dragones, las larvas y el Barón. La cuenta que puntúa no entra en el lote."},
+    {"signo": "Mid", "texto": "Tu Akali hará el menor daño del equipo y nadie lo notará, porque arriba habrá otra cuenta tuya muriendo más fuerte."},
+    {"signo": "Tirador", "texto": "Una Xayah te espera. A otro le dará dos victorias. A ti, una muerte cada minuto cuarenta y seis."},
+    {"signo": "Soporte", "texto": "Ayer nadie del grupo jugó de soporte. El Teemo de Guardia lo ha apuntado y no lo va a olvidar."}
+  ],
+  "columna": {"titulo": "Los ciento treinta y siete que nadie vino a buscar", "autor": "Un Súbdito Anónimo",
+              "cuerpo": [
+                "Soy uno de los súbditos que la Xayah del Barón no recogió anoche. No sé cuál exactamente: fuimos ciento treinta y siete menos que los que se llevó la Caitlyn de enfrente, y en una cola así uno pierde la individualidad.",
+                "No le guardo rencor. Muero cada treinta segundos desde que tengo memoria y he aprendido a distinguir a los tiradores por cómo no me matan. Hay quien no te mata porque está peleando. Hay quien no te mata porque está retrocediendo. El Barón no me mataba porque estaba muerto. Veintiuna veces.",
+                "Los compañeros del carril superior me cuentan que a la una apareció una Kayle con alas que no se dejaba ni uno. Trescientos cincuenta y seis. Me alegro por ellos.",
+                "A nosotros nadie nos dio alas. Nos dio una Caitlyn."
+              ]},
+  "especial": null,
+  "frase": "Jugar con dos cuentas a la vez no te da un aliado de confianza: te da un testigo.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}
