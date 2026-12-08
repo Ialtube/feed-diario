@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796741292008,
+ "actualizado": 1796741859029,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,15 +21,27 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda I · 16 LP",
-   "lp_hoy": 19,
-   "partidas": 106,
+   "liga": "Esmeralda I · 5 LP",
+   "lp_hoy": 8,
+   "partidas": 107,
    "victorias": 56,
-   "derrotas": 50,
-   "racha": -1
+   "derrotas": 51,
+   "racha": -2
   },
   {
    "puesto": 2,
+   "nombre": "Wôlf",
+   "apodo": "Barro",
+   "riot_id": "Theossichi#9248",
+   "liga": "Esmeralda II · 56 LP",
+   "lp_hoy": 73,
+   "partidas": 94,
+   "victorias": 49,
+   "derrotas": 45,
+   "racha": 3
+  },
+  {
+   "puesto": 3,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
@@ -41,7 +53,7 @@
    "racha": 1
   },
   {
-   "puesto": 3,
+   "puesto": 4,
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
@@ -51,18 +63,6 @@
    "victorias": 47,
    "derrotas": 37,
    "racha": 3
-  },
-  {
-   "puesto": 4,
-   "nombre": "Wôlf",
-   "apodo": "Barro",
-   "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda II · 30 LP",
-   "lp_hoy": 47,
-   "partidas": 93,
-   "victorias": 48,
-   "derrotas": 45,
-   "racha": 2
   },
   {
    "puesto": 5,
