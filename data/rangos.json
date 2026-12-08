@@ -17201,9 +17201,9 @@
       },
       "solo": {
         "tier": "GOLD",
-        "rank": "IV",
-        "lp": 98,
-        "wins": 288,
+        "rank": "III",
+        "lp": 41,
+        "wins": 290,
         "losses": 285
       }
     },
@@ -17212,19 +17212,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": true,
-      "solo": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 23,
-        "wins": 74,
-        "losses": 71
-      },
       "flex": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 1,
         "wins": 79,
         "losses": 65
+      },
+      "solo": {
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 23,
+        "wins": 74,
+        "losses": 71
       }
     },
     "wôlf172#1075": {
@@ -17332,19 +17332,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "flex": {
-        "tier": "PLATINUM",
-        "rank": "III",
-        "lp": 50,
-        "wins": 41,
-        "losses": 28
-      },
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
         "lp": 55,
         "wins": 42,
         "losses": 35
+      },
+      "flex": {
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 50,
+        "wins": 41,
+        "losses": 28
       }
     },
     "rdv canyon#rdv": {
@@ -17512,19 +17512,19 @@
       "slug": "grangalax",
       "alias": "grangalax",
       "principal": false,
+      "solo": {
+        "tier": "GOLD",
+        "rank": "II",
+        "lp": 45,
+        "wins": 47,
+        "losses": 49
+      },
       "flex": {
         "tier": "GOLD",
         "rank": "II",
         "lp": 55,
         "wins": 3,
         "losses": 2
-      },
-      "solo": {
-        "tier": "GOLD",
-        "rank": "II",
-        "lp": 3,
-        "wins": 45,
-        "losses": 49
       }
     },
     "saiiiiiiko#euw": {
