@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796838117463,
+ "actualizado": 1796838695208,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda I · 32 LP",
-   "lp_hoy": 25,
-   "partidas": 97,
+   "liga": "Esmeralda I · 17 LP",
+   "lp_hoy": 10,
+   "partidas": 98,
    "victorias": 52,
-   "derrotas": 45,
-   "racha": 6
+   "derrotas": 46,
+   "racha": -1
   },
   {
    "puesto": 2,
@@ -42,6 +42,18 @@
   },
   {
    "puesto": 3,
+   "nombre": "GSJoseador",
+   "apodo": "El Comodín de la Grieta",
+   "riot_id": "SantuJk#1510",
+   "liga": "Esmeralda II · 85 LP",
+   "lp_hoy": 30,
+   "partidas": 75,
+   "victorias": 43,
+   "derrotas": 32,
+   "racha": 2
+  },
+  {
+   "puesto": 4,
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
@@ -51,18 +63,6 @@
    "victorias": 59,
    "derrotas": 60,
    "racha": -1
-  },
-  {
-   "puesto": 4,
-   "nombre": "GSJoseador",
-   "apodo": "El Comodín de la Grieta",
-   "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda II · 55 LP",
-   "lp_hoy": 0,
-   "partidas": 74,
-   "victorias": 42,
-   "derrotas": 32,
-   "racha": 1
   },
   {
    "puesto": 5,
