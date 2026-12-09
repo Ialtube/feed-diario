@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1796840987154,
+ "actualizado": 1796841556581,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -18,6 +18,18 @@
  "clasificacion": [
   {
    "puesto": 1,
+   "nombre": "Dierophant",
+   "apodo": "Intilteable",
+   "riot_id": "smilesdeath#6859",
+   "liga": "Esmeralda I · 72 LP",
+   "lp_hoy": 60,
+   "partidas": 87,
+   "victorias": 50,
+   "derrotas": 37,
+   "racha": 6
+  },
+  {
+   "puesto": 2,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
@@ -27,18 +39,6 @@
    "victorias": 52,
    "derrotas": 46,
    "racha": -1
-  },
-  {
-   "puesto": 2,
-   "nombre": "Dierophant",
-   "apodo": "Intilteable",
-   "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda I · 12 LP",
-   "lp_hoy": 0,
-   "partidas": 87,
-   "victorias": 50,
-   "derrotas": 37,
-   "racha": 6
   },
   {
    "puesto": 3,
@@ -107,10 +107,10 @@
    "riot_id": "ReavendeMan#2719",
    "liga": "Platino II · 16 LP",
    "lp_hoy": 35,
-   "partidas": 77,
-   "victorias": 34,
+   "partidas": 78,
+   "victorias": 35,
    "derrotas": 43,
-   "racha": -1
+   "racha": 1
   },
   {
    "puesto": 9,
@@ -119,10 +119,10 @@
    "riot_id": "FisityBard#3700",
    "liga": "Platino III · 21 LP",
    "lp_hoy": 0,
-   "partidas": 49,
-   "victorias": 25,
+   "partidas": 50,
+   "victorias": 26,
    "derrotas": 24,
-   "racha": -3
+   "racha": 1
   },
   {
    "puesto": 10,
