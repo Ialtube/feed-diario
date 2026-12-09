@@ -17694,19 +17694,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "flex": {
-        "tier": "PLATINUM",
-        "rank": "III",
-        "lp": 50,
-        "wins": 41,
-        "losses": 28
-      },
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
         "lp": 55,
         "wins": 42,
         "losses": 35
+      },
+      "flex": {
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 50,
+        "wins": 41,
+        "losses": 28
       }
     },
     "rdv canyon#rdv": {
@@ -17902,11 +17902,11 @@
         "losses": 11
       },
       "solo": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 75,
-        "wins": 111,
-        "losses": 99
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 28,
+        "wins": 116,
+        "losses": 101
       }
     }
   }
