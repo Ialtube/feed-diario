@@ -1,0 +1,1977 @@
+{
+  "date": "2026-12-09",
+  "number": 59,
+  "generated_at": 1796818153717,
+  "window": [
+    1796709600000,
+    1796796000000
+  ],
+  "items": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "iPredatoRz lidera la clasificación de la vergüenza con un 2–3 que ya es historia",
+      "body": "Ni el peor día de cualquier otro se le acerca: 47 muertes, KDA 1,28 y el 19,9 % del daño de su equipo. Mañana, más.",
+      "stat": "2–3",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 5,
+        "wl": "2–3",
+        "d": 47,
+        "kda": "1,28",
+        "dmg_txt": "el 19,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 19,9 % del daño de su equipo de media",
+        "champ": "Xayah",
+        "champs": "Xayah, Lucian y Sivir",
+        "hours": "2,4"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Récord de iPredatoRz: 13 muertes en 30 minutos",
+      "body": "Con Xayah murió cada 2:22 de media. Derrota, claro. El contador de muertes pidió una pausa.",
+      "stat": "13",
+      "stat_label": "muertes en una partida",
+      "severity": 6.2,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 5,
+        "wl": "2–3",
+        "d": 13,
+        "kda": "1,28",
+        "dmg_txt": "el 19,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 19,9 % del daño de su equipo de media",
+        "champ": "Xayah",
+        "champs": "Xayah, Lucian y Sivir",
+        "hours": "2,4",
+        "kdas": "3/13/7",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 30,
+        "every": "2:22",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 2,
+      "kind": "racha",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "iPredatoRz encadena 3 derrotas seguidas y sigue dándole a «Jugar otra vez»",
+      "body": "Su día terminó 2–3. Los expertos recomiendan apagar el ordenador; iPredatoRz recomienda otra partida rápida.",
+      "stat": "3",
+      "stat_label": "derrotas seguidas",
+      "severity": 6,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 5,
+        "wl": "2–3",
+        "d": 47,
+        "kda": "1,28",
+        "dmg_txt": "el 19,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 19,9 % del daño de su equipo de media",
+        "champ": "Xayah",
+        "champs": "Xayah, Lucian y Sivir",
+        "hours": "2,4",
+        "n": 3
+      }
+    },
+    {
+      "id": 3,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Previsión para grangalax: gris durante 22 minutos",
+      "body": "Hoy pasó 22 minutos muerto, el 8,5 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
+      "stat": "22 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 4.73,
+      "facts": {
+        "alias": "grangalax",
+        "games": 8,
+        "wl": "8–0",
+        "d": 34,
+        "kda": "4,47",
+        "dmg_txt": "el 25,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 25,8 % del daño de su equipo de media",
+        "champ": "Kayle",
+        "champs": "Kayle, Akali y Zaahen",
+        "hours": "4,4",
+        "dead_mins": 22,
+        "dead_pct": "8,5 %"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "adiccion",
+      "section": "SALUD",
+      "desk": "Laboratorios de Zaun",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "grangalax juega 8 partidas en un día y su familia pregunta por él",
+      "body": "8–0 y 4,4 horas dentro del cliente. La luz del sol sigue esperándole.",
+      "stat": "8",
+      "stat_label": "partidas en un día",
+      "severity": 2.3,
+      "facts": {
+        "alias": "grangalax",
+        "games": 8,
+        "wl": "8–0",
+        "d": 34,
+        "kda": "4,47",
+        "dmg_txt": "el 25,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 25,8 % del daño de su equipo de media",
+        "champ": "Kayle",
+        "champs": "Kayle, Akali y Zaahen",
+        "hours": "4,4"
+      }
+    },
+    {
+      "id": 5,
+      "kind": "mencion",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Una luz en la Ruina: grangalax (8–0) no ha sido el peor",
+      "body": "Los Centinelas de la Luz confirman un rayo de esperanza en el grupo: KDA 4,47. Que nadie se emocione; mañana vuelve la Niebla.",
+      "stat": "8–0",
+      "stat_label": "victorias–derrotas",
+      "severity": 0.5,
+      "facts": {
+        "alias": "grangalax",
+        "games": 8,
+        "wl": "8–0",
+        "d": 34,
+        "kda": "4,47",
+        "dmg_txt": "el 25,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 25,8 % del daño de su equipo de media",
+        "champ": "Kayle",
+        "champs": "Kayle, Akali y Zaahen",
+        "hours": "4,4"
+      }
+    },
+    {
+      "id": 6,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Desaparecidos del día: Fr4nux, Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko y RDV Canyon",
+      "body": "Ni una partida. La Grieta respira tranquila por un día.",
+      "stat": "8",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "Fr4nux, Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko y RDV Canyon"
+      }
+    }
+  ],
+  "frase": "El daño a campeones no se mide en intenciones.",
+  "ranking": [
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "riot_id": "iPredatoRz#EUW",
+      "games": 5,
+      "wins": 2,
+      "losses": 3,
+      "kda": 1.28,
+      "dmg_share": 0.19926510466771735,
+      "kp": 0.3785427807486631,
+      "d": 47,
+      "dead": 1204,
+      "score": 14.34
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "riot_id": "grangalax#OVD",
+      "games": 8,
+      "wins": 8,
+      "losses": 0,
+      "kda": 4.47,
+      "dmg_share": 0.2580304018682188,
+      "kp": 0.47684908293460926,
+      "d": 34,
+      "dead": 1338,
+      "score": -3.22
+    }
+  ],
+  "absent": [
+    "Fr4nux",
+    "Dierophant",
+    "TheTrevur",
+    "Giroroo",
+    "GSJoseador",
+    "Wôlf",
+    "Saiko",
+    "RDV Canyon"
+  ],
+  "duos": [],
+  "derbies": [],
+  "totals": {
+    "matches": 9,
+    "games": 13,
+    "deaths": 81,
+    "dead_seconds": 2542,
+    "play_seconds": 24551
+  },
+  "games": [
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070057232",
+      "end": 1796750550472,
+      "dur": 1513,
+      "champ": "Zaahen",
+      "role": "top",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 6,
+      "d": 2,
+      "a": 5,
+      "dmg_share": 0.27284141394630096,
+      "gold_share": 0.19634460118889185,
+      "kp": 0.36666666666666664,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070057232",
+      "end": 1796750550472,
+      "dur": 1513,
+      "champ": "Ekko",
+      "role": "mid",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 13,
+      "d": 2,
+      "a": 6,
+      "dmg_share": 0.36757533320455865,
+      "gold_share": 0.2361813503682016,
+      "kp": 0.6333333333333333,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070102905",
+      "end": 1796752944843,
+      "dur": 2097,
+      "champ": "Kayle",
+      "role": "top",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 5,
+      "d": 8,
+      "a": 17,
+      "dmg_share": 0.22541949149489549,
+      "gold_share": 0.21122645136485968,
+      "kp": 0.5,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070102905",
+      "end": 1796752944843,
+      "dur": 2097,
+      "champ": "Akali",
+      "role": "mid",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 11,
+      "d": 4,
+      "a": 7,
+      "dmg_share": 0.17179518584427841,
+      "gold_share": 0.18833781878764577,
+      "kp": 0.4090909090909091,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070157642",
+      "end": 1796755609731,
+      "dur": 2333,
+      "champ": "Gwen",
+      "role": "top",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 20,
+      "d": 6,
+      "a": 5,
+      "dmg_share": 0.3554613814310447,
+      "gold_share": 0.2520318538470547,
+      "kp": 0.5208333333333334,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070157642",
+      "end": 1796755609731,
+      "dur": 2333,
+      "champ": "Yone",
+      "role": "mid",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 8,
+      "d": 4,
+      "a": 13,
+      "dmg_share": 0.2557882632626166,
+      "gold_share": 0.19170863098723503,
+      "kp": 0.4375,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "match": "EUW1_8070187005",
+      "end": 1796756265871,
+      "dur": 1521,
+      "champ": "Lucian",
+      "role": "ADC",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 6,
+      "d": 6,
+      "a": 9,
+      "dmg_share": 0.13567483948235137,
+      "gold_share": 0.1895741370002223,
+      "kp": 0.3125,
+      "lowest_dmg": true,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070219614",
+      "end": 1796757823181,
+      "dur": 1933,
+      "champ": "Kayle",
+      "role": "top",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 6,
+      "d": 2,
+      "a": 11,
+      "dmg_share": 0.2283019172422697,
+      "gold_share": 0.21690655888701008,
+      "kp": 0.4473684210526316,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "grangalax",
+      "alias": "grangalax",
+      "match": "EUW1_8070219614",
+      "end": 1796757823181,
+      "dur": 1933,
+      "champ": "Akali",
+      "role": "mid",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 8,
+      "d": 6,
+      "a": 11,
+      "dmg_share": 0.18706022851978568,
+      "gold_share": 0.18630483496240086,
+      "kp": 0.5,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "match": "EUW1_8070235777",
+      "end": 1796758334616,
+      "dur": 1711,
+      "champ": "Xayah",
+      "role": "ADC",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": false,
+      "k": 5,
+      "d": 11,
+      "a": 5,
+      "dmg_share": 0.2796260629406207,
+      "gold_share": 0.24933642062461173,
+      "kp": 0.5,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "match": "EUW1_8070311367",
+      "end": 1796762105176,
+      "dur": 2048,
+      "champ": "Sivir",
+      "role": "ADC",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": false,
+      "k": 2,
+      "d": 12,
+      "a": 10,
+      "dmg_share": 0.1828501873858868,
+      "gold_share": 0.22093609948654022,
+      "kp": 0.35294117647058826,
+      "lowest_dmg": false,
+      "support": false
+    },
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "match": "EUW1_8070405665",
+      "end": 1796765113487,
+      "dur": 1854,
+      "champ": "Xayah",
+      "role": "ADC",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": false,
+      "k": 3,
+      "d": 13,
+      "a": 7,
+      "dmg_share": 0.1771744132535665,
+      "gold_share": 0.2216884328358209,
+      "kp": 0.3333333333333333,
+      "lowest_dmg": true,
+      "support": false
+    },
+    {
+      "slug": "ipredatorz",
+      "alias": "iPredatoRz",
+      "match": "EUW1_8070452279",
+      "end": 1796767180374,
+      "dur": 1665,
+      "champ": "Xayah",
+      "role": "ADC",
+      "queue_name": "Ranked Solo/Dúo",
+      "win": true,
+      "k": 6,
+      "d": 5,
+      "a": 7,
+      "dmg_share": 0.2210000202761613,
+      "gold_share": 0.24465213204300396,
+      "kp": 0.3939393939393939,
+      "lowest_dmg": false,
+      "support": false
+    }
+  ],
+  "bolsa": {
+    "fecha": "2026-12-09",
+    "desde": "2026-12-08",
+    "filas": [
+      {
+        "slug": "grangalax",
+        "alias": "grangalax",
+        "cuenta": "grangalax#OVD",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Oro III · 85 LP",
+          "lp": 85,
+          "delta": 44,
+          "cambio": null,
+          "antes": "Oro III · 41 LP",
+          "partidas": 2,
+          "victorias": 292,
+          "derrotas": 285
+        },
+        "flex": {
+          "posicion": "Plata IV · 76 LP",
+          "lp": 76,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Plata IV · 76 LP",
+          "partidas": 0,
+          "victorias": 103,
+          "derrotas": 103
+        }
+      },
+      {
+        "slug": "grangalax",
+        "alias": "grangalax",
+        "cuenta": "VitasUchiha#EUW",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Oro II · 88 LP",
+          "lp": 88,
+          "delta": 43,
+          "cambio": null,
+          "antes": "Oro II · 45 LP",
+          "partidas": 2,
+          "victorias": 49,
+          "derrotas": 49
+        },
+        "flex": {
+          "posicion": "Oro II · 55 LP",
+          "lp": 55,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Oro II · 55 LP",
+          "partidas": 0,
+          "victorias": 3,
+          "derrotas": 2
+        }
+      },
+      {
+        "slug": "thetrevur",
+        "alias": "TheTrevur",
+        "cuenta": "TheTrevur#URGOD",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Diamante IV · 23 LP",
+          "lp": 23,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Diamante IV · 23 LP",
+          "partidas": 0,
+          "victorias": 74,
+          "derrotas": 71
+        },
+        "flex": {
+          "posicion": "Diamante IV · 1 LP",
+          "lp": 1,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Diamante IV · 1 LP",
+          "partidas": 0,
+          "victorias": 79,
+          "derrotas": 65
+        }
+      },
+      {
+        "slug": "thetrevur",
+        "alias": "TheTrevur",
+        "cuenta": "Sunraku#998",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Platino II · 55 LP",
+          "lp": 55,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino II · 55 LP",
+          "partidas": 0,
+          "victorias": 42,
+          "derrotas": 35
+        },
+        "flex": {
+          "posicion": "Platino III · 50 LP",
+          "lp": 50,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino III · 50 LP",
+          "partidas": 0,
+          "victorias": 41,
+          "derrotas": 28
+        }
+      },
+      {
+        "slug": "wolf",
+        "alias": "Wôlf",
+        "cuenta": "Wôlf172#1075",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Platino I · 53 LP",
+          "lp": 53,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino I · 53 LP",
+          "partidas": 0,
+          "victorias": 174,
+          "derrotas": 173
+        },
+        "flex": {
+          "posicion": "Esmeralda III · 18 LP",
+          "lp": 18,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda III · 18 LP",
+          "partidas": 0,
+          "victorias": 75,
+          "derrotas": 69
+        }
+      },
+      {
+        "slug": "wolf",
+        "alias": "Wôlf",
+        "cuenta": "crak172#EUW",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Platino IV · 72 LP",
+          "lp": 72,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino IV · 72 LP",
+          "partidas": 0,
+          "victorias": 88,
+          "derrotas": 93
+        },
+        "flex": {
+          "posicion": "Plata III · 77 LP",
+          "lp": 77,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Plata III · 77 LP",
+          "partidas": 0,
+          "victorias": 18,
+          "derrotas": 22
+        }
+      },
+      {
+        "slug": "fr4nux",
+        "alias": "Fr4nux",
+        "cuenta": "Fr4nux#EUW",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Platino IV · 58 LP",
+          "lp": 58,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino IV · 58 LP",
+          "partidas": 0,
+          "victorias": 300,
+          "derrotas": 291
+        },
+        "flex": {
+          "posicion": "Platino IV · 55 LP",
+          "lp": 55,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino IV · 55 LP",
+          "partidas": 0,
+          "victorias": 117,
+          "derrotas": 98
+        }
+      },
+      {
+        "slug": "gsjoseador",
+        "alias": "GSJoseador",
+        "cuenta": "GSJoseador#2711",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Diamante II · 85 LP",
+          "lp": 85,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Diamante II · 85 LP",
+          "partidas": 0,
+          "victorias": 104,
+          "derrotas": 80
+        },
+        "flex": {
+          "posicion": "Diamante IV · 33 LP",
+          "lp": 33,
+          "delta": -50,
+          "cambio": null,
+          "antes": "Diamante IV · 83 LP",
+          "partidas": 0,
+          "victorias": 82,
+          "derrotas": 57
+        }
+      },
+      {
+        "slug": "gsjoseador",
+        "alias": "GSJoseador",
+        "cuenta": "killuasatoru#6257",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda IV · 30 LP",
+          "lp": 30,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda IV · 30 LP",
+          "partidas": 0,
+          "victorias": 193,
+          "derrotas": 194
+        },
+        "flex": {
+          "posicion": "Plata I · 63 LP",
+          "lp": 63,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Plata I · 63 LP",
+          "partidas": 0,
+          "victorias": 6,
+          "derrotas": 5
+        }
+      },
+      {
+        "slug": "dierophant",
+        "alias": "Dierophant",
+        "cuenta": "Dierophant Green#EUW",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda III · 66 LP",
+          "lp": 66,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda III · 66 LP",
+          "partidas": 0,
+          "victorias": 102,
+          "derrotas": 112
+        },
+        "flex": {
+          "posicion": "Diamante IV · 89 LP",
+          "lp": 89,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Diamante IV · 89 LP",
+          "partidas": 0,
+          "victorias": 106,
+          "derrotas": 99
+        }
+      },
+      {
+        "slug": "ipredatorz",
+        "alias": "iPredatoRz",
+        "cuenta": "iPredatoRz#EUW",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda II · 92 LP",
+          "lp": 92,
+          "delta": -20,
+          "cambio": "descenso",
+          "antes": "Esmeralda I · 12 LP",
+          "partidas": 5,
+          "victorias": 184,
+          "derrotas": 172
+        },
+        "flex": {
+          "posicion": "Oro II · 68 LP",
+          "lp": 68,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Oro II · 68 LP",
+          "partidas": 0,
+          "victorias": 92,
+          "derrotas": 102
+        }
+      },
+      {
+        "slug": "ipredatorz",
+        "alias": "iPredatoRz",
+        "cuenta": "호아킨#OVD",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Platino III · 84 LP",
+          "lp": 84,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino III · 84 LP",
+          "partidas": 0,
+          "victorias": 35,
+          "derrotas": 34
+        },
+        "flex": {
+          "posicion": "Oro II · 36 LP",
+          "lp": 36,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Oro II · 36 LP",
+          "partidas": 0,
+          "victorias": 29,
+          "derrotas": 28
+        }
+      },
+      {
+        "slug": "ipredatorz",
+        "alias": "iPredatoRz",
+        "cuenta": "IPRZ#ESP",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda IV · 57 LP",
+          "lp": 57,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda IV · 57 LP",
+          "partidas": 0,
+          "victorias": 85,
+          "derrotas": 78
+        },
+        "flex": {
+          "posicion": "Platino III · 97 LP",
+          "lp": 97,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino III · 97 LP",
+          "partidas": 0,
+          "victorias": 31,
+          "derrotas": 27
+        }
+      },
+      {
+        "slug": "rdv-canyon",
+        "alias": "RDV Canyon",
+        "cuenta": "RDV Canyon#RDV",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda I · 75 LP",
+          "lp": 75,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda I · 75 LP",
+          "partidas": 0,
+          "victorias": 80,
+          "derrotas": 71
+        },
+        "flex": {
+          "posicion": "Esmeralda I · 75 LP",
+          "lp": 75,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda I · 75 LP",
+          "partidas": 0,
+          "victorias": 69,
+          "derrotas": 65
+        }
+      },
+      {
+        "slug": "rdv-canyon",
+        "alias": "RDV Canyon",
+        "cuenta": "SAIIIIIIKO#EUW",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda I · 75 LP",
+          "lp": 75,
+          "delta": -25,
+          "cambio": "descenso",
+          "antes": "Diamante IV · 0 LP",
+          "partidas": 1,
+          "victorias": 111,
+          "derrotas": 99
+        },
+        "flex": {
+          "posicion": "Platino IV · 1 LP",
+          "lp": 1,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino IV · 1 LP",
+          "partidas": 0,
+          "victorias": 15,
+          "derrotas": 11
+        }
+      },
+      {
+        "slug": "giroroo",
+        "alias": "Giroroo",
+        "cuenta": "Giroroo#RdV",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Diamante IV · 18 LP",
+          "lp": 18,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Diamante IV · 18 LP",
+          "partidas": 0,
+          "victorias": 82,
+          "derrotas": 77
+        },
+        "flex": {
+          "posicion": "Platino I · 53 LP",
+          "lp": 53,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Platino I · 53 LP",
+          "partidas": 0,
+          "victorias": 31,
+          "derrotas": 37
+        }
+      },
+      {
+        "slug": "giroroo",
+        "alias": "Giroroo",
+        "cuenta": "飛 べ#rdv",
+        "principal": false,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda III · 99 LP",
+          "lp": 99,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda III · 99 LP",
+          "partidas": 0,
+          "victorias": 236,
+          "derrotas": 208
+        },
+        "flex": {
+          "posicion": "Esmeralda IV · 29 LP",
+          "lp": 29,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda IV · 29 LP",
+          "partidas": 0,
+          "victorias": 29,
+          "derrotas": 17
+        }
+      },
+      {
+        "slug": "saiko",
+        "alias": "Saiko",
+        "cuenta": "Kailordl#EUW",
+        "principal": true,
+        "desde": "2026-12-08",
+        "solo": {
+          "posicion": "Esmeralda III · 27 LP",
+          "lp": 27,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Esmeralda III · 27 LP",
+          "partidas": 0,
+          "victorias": 173,
+          "derrotas": 160
+        },
+        "flex": {
+          "posicion": "Oro III · 89 LP",
+          "lp": 89,
+          "delta": 0,
+          "cambio": null,
+          "antes": "Oro III · 89 LP",
+          "partidas": 0,
+          "victorias": 12,
+          "derrotas": 15
+        }
+      }
+    ]
+  },
+  "soloq": {
+    "nombre": "SoloQ Challenge",
+    "fase": "en_juego",
+    "inicio": "2026-11-01",
+    "fin": "2026-12-22",
+    "empieza": "domingo, 1 de noviembre de 2026 a las 00:00",
+    "acaba": "miércoles, 23 de diciembre de 2026 a las 00:00",
+    "dias_restantes": 14,
+    "dia_del_reto": 39,
+    "min_partidas": 50,
+    "premio": "Campeón: 30 €. Segundo: 25 €. Tercero: 15 €. Y 5 € por cada premio secundario. Bote: 10 € por jugador.",
+    "castigo": "El farolillo rojo paga la primera ronda en la próxima quedada y juega una partida entera de soporte con Teemo.",
+    "url": "https://ialtube.github.io/feed-diario/soloq/",
+    "clasificacion": [
+      {
+        "puesto": 1,
+        "cambio_de_puesto": 2,
+        "nombre": "Dierophant",
+        "mote": "Intilteable",
+        "riot_id": "smilesdeath#6859",
+        "jugador": "dierophant",
+        "liga": "Esmeralda I · 12 LP",
+        "lp_en_el_dia": 90,
+        "victorias_dia": 3,
+        "derrotas_dia": 0,
+        "partidas_reto": 86,
+        "victorias_reto": 49,
+        "derrotas_reto": 37,
+        "winrate_reto": 0.57,
+        "racha": 5,
+        "lp_en_el_reto": 975,
+        "empezo_en": "Sin clasificar",
+        "pico": "Esmeralda I · 12 LP",
+        "nivel": 40,
+        "objetivo_declarado": "Esmeralda",
+        "objetivo_cumplido": true,
+        "lp_para_el_objetivo": null,
+        "grito_de_guerra": "Que la luz de grangalax me guíe",
+        "cualifica": true,
+        "campeones": [
+          "Rakan (30)",
+          "Wukong (22)",
+          "Rell (15)"
+        ],
+        "veredicto_web": "Líder. Ser el mejor de este grupo es como ser el más alto de los enanitos, pero la corona pesa igual."
+      },
+      {
+        "puesto": 2,
+        "cambio_de_puesto": 2,
+        "nombre": "Wôlf",
+        "mote": "Barro",
+        "riot_id": "Theossichi#9248",
+        "jugador": "wolf",
+        "liga": "Esmeralda I · 7 LP",
+        "lp_en_el_dia": 124,
+        "victorias_dia": 5,
+        "derrotas_dia": 0,
+        "partidas_reto": 96,
+        "victorias_reto": 51,
+        "derrotas_reto": 45,
+        "winrate_reto": 0.531,
+        "racha": 5,
+        "lp_en_el_reto": 1097,
+        "empezo_en": "Sin clasificar",
+        "pico": "Esmeralda I · 7 LP",
+        "nivel": 41,
+        "objetivo_declarado": "Aspirante",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 493,
+        "grito_de_guerra": "Hola",
+        "cualifica": true,
+        "campeones": [
+          "Ekko (22)",
+          "Ornn (18)",
+          "Tahm Kench (12)"
+        ],
+        "veredicto_web": "5 seguidas ganadas. Que alguien compruebe si le está jugando el primo."
+      },
+      {
+        "puesto": 3,
+        "cambio_de_puesto": -2,
+        "nombre": "Saiko",
+        "mote": "KOI Huerfano",
+        "riot_id": "Mastersuftine#6535",
+        "jugador": "saiko",
+        "liga": "Esmeralda II · 99 LP",
+        "lp_en_el_dia": 2,
+        "victorias_dia": 3,
+        "derrotas_dia": 7,
+        "partidas_reto": 114,
+        "victorias_reto": 58,
+        "derrotas_reto": 56,
+        "winrate_reto": 0.509,
+        "racha": -3,
+        "lp_en_el_reto": 962,
+        "empezo_en": "Sin clasificar",
+        "pico": "Esmeralda I · 38 LP",
+        "nivel": 42,
+        "objetivo_declarado": "Aspirante",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 501,
+        "grito_de_guerra": "Minguez Maricon",
+        "cualifica": true,
+        "campeones": [
+          "Blitzcrank (74)",
+          "Taric (10)",
+          "Galio (9)"
+        ],
+        "veredicto_web": "Se apuntó diciendo Aspirante. A este ritmo llega para la temporada que viene, o la otra."
+      },
+      {
+        "puesto": 4,
+        "cambio_de_puesto": -2,
+        "nombre": "GSJoseador",
+        "mote": "El Comodín de la Grieta",
+        "riot_id": "SantuJk#1510",
+        "jugador": "gsjoseador",
+        "liga": "Esmeralda II · 55 LP",
+        "lp_en_el_dia": 30,
+        "victorias_dia": 1,
+        "derrotas_dia": 1,
+        "partidas_reto": 74,
+        "victorias_reto": 42,
+        "derrotas_reto": 32,
+        "winrate_reto": 0.568,
+        "racha": 1,
+        "lp_en_el_reto": 1000,
+        "empezo_en": "Sin clasificar",
+        "pico": "Esmeralda II · 55 LP",
+        "nivel": 39,
+        "objetivo_declarado": "Esmeralda",
+        "objetivo_cumplido": true,
+        "lp_para_el_objetivo": null,
+        "grito_de_guerra": "Top damage del equipo",
+        "cualifica": true,
+        "campeones": [
+          "Xerath (32)",
+          "Viktor (6)",
+          "Ahri (4)"
+        ],
+        "veredicto_web": "Ha llegado a Esmeralda, como prometió. Que alguien le baje el ego antes de que lo tire todo."
+      },
+      {
+        "puesto": 5,
+        "cambio_de_puesto": 0,
+        "nombre": "iPredatoRz",
+        "mote": "el depredador depredado",
+        "riot_id": "Jungledetter#1065",
+        "jugador": "ipredatorz",
+        "liga": "Esmeralda IV · 15 LP",
+        "lp_en_el_dia": 0,
+        "victorias_dia": 0,
+        "derrotas_dia": 0,
+        "partidas_reto": 77,
+        "victorias_reto": 37,
+        "derrotas_reto": 40,
+        "winrate_reto": 0.481,
+        "racha": -1,
+        "lp_en_el_reto": 775,
+        "empezo_en": "Oro IV · 40 LP",
+        "pico": "Esmeralda IV · 28 LP",
+        "nivel": 39,
+        "objetivo_declarado": "Diamante",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 385,
+        "grito_de_guerra": "me gustas cuando callas por que estas callado",
+        "cualifica": true,
+        "campeones": [
+          "Lucian (17)",
+          "Xayah (15)",
+          "Ornn (11)"
+        ],
+        "veredicto_web": "Prometió Diamante. Ahora mismo lo tiene tan lejos como un Barón bien hecho."
+      },
+      {
+        "puesto": 6,
+        "cambio_de_puesto": 0,
+        "nombre": "grangalax",
+        "mote": "Showmanco",
+        "riot_id": "nandaris#6071",
+        "jugador": "grangalax",
+        "liga": "Esmeralda IV · 0 LP",
+        "lp_en_el_dia": -2,
+        "victorias_dia": 0,
+        "derrotas_dia": 1,
+        "partidas_reto": 79,
+        "victorias_reto": 37,
+        "derrotas_reto": 42,
+        "winrate_reto": 0.468,
+        "racha": -2,
+        "lp_en_el_reto": 745,
+        "empezo_en": "Oro IV · 55 LP",
+        "pico": "Esmeralda IV · 17 LP",
+        "nivel": 40,
+        "objetivo_declarado": "Maestro",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 800,
+        "grito_de_guerra": "ALTUBE TU PUTA MADRE",
+        "cualifica": true,
+        "campeones": [
+          "Syndra (24)",
+          "Ahri (21)",
+          "Ekko (7)"
+        ],
+        "veredicto_web": "Prometió Maestro. Ahora mismo lo tiene tan lejos como un Barón bien hecho."
+      },
+      {
+        "puesto": 7,
+        "cambio_de_puesto": 0,
+        "nombre": "Giroroo",
+        "mote": "La Guadaña de la Mon",
+        "riot_id": "Xillie#8107",
+        "jugador": "giroroo",
+        "liga": "Platino II · 82 LP",
+        "lp_en_el_dia": 58,
+        "victorias_dia": 3,
+        "derrotas_dia": 2,
+        "partidas_reto": 85,
+        "victorias_reto": 38,
+        "derrotas_reto": 47,
+        "winrate_reto": 0.447,
+        "racha": -2,
+        "lp_en_el_reto": 543,
+        "empezo_en": "Sin clasificar",
+        "pico": "Platino I · 8 LP",
+        "nivel": 40,
+        "objetivo_declarado": "Esmeralda",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 118,
+        "grito_de_guerra": "Te rasuro hasta el totito si hace falta",
+        "cualifica": true,
+        "campeones": [
+          "Kayn (37)",
+          "Ornn (29)",
+          "Sylas (4)"
+        ],
+        "veredicto_web": "Ha subido 543 LP en el reto. Sospechoso de narices."
+      },
+      {
+        "puesto": 8,
+        "cambio_de_puesto": 0,
+        "nombre": "Fr4nux",
+        "mote": "Fr4nux",
+        "riot_id": "ReavendeMan#2719",
+        "jugador": "fr4nux",
+        "liga": "Platino III · 81 LP",
+        "lp_en_el_dia": 36,
+        "victorias_dia": 3,
+        "derrotas_dia": 3,
+        "partidas_reto": 74,
+        "victorias_reto": 32,
+        "derrotas_reto": 42,
+        "winrate_reto": 0.432,
+        "racha": -1,
+        "lp_en_el_reto": 442,
+        "empezo_en": "Sin clasificar",
+        "pico": "Platino III · 95 LP",
+        "nivel": 39,
+        "objetivo_declarado": "Esmeralda",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 219,
+        "grito_de_guerra": "Barro tullido",
+        "cualifica": true,
+        "campeones": [
+          "Corki (9)",
+          "Zeri (9)",
+          "Jhin (8)"
+        ],
+        "veredicto_web": "Ha subido 442 LP en el reto. Sospechoso de narices."
+      },
+      {
+        "puesto": 9,
+        "cambio_de_puesto": 0,
+        "nombre": "RDV Canyon",
+        "mote": "Minguez",
+        "riot_id": "FisityBard#3700",
+        "jugador": "rdv-canyon",
+        "liga": "Platino III · 21 LP",
+        "lp_en_el_dia": 0,
+        "victorias_dia": 0,
+        "derrotas_dia": 0,
+        "partidas_reto": 49,
+        "victorias_reto": 25,
+        "derrotas_reto": 24,
+        "winrate_reto": 0.51,
+        "racha": -3,
+        "lp_en_el_reto": 424,
+        "empezo_en": "Sin clasificar",
+        "pico": "Platino III · 51 LP",
+        "nivel": 37,
+        "objetivo_declarado": "Diamante",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 679,
+        "grito_de_guerra": null,
+        "cualifica": false,
+        "campeones": [
+          "Alistar (9)",
+          "Nautilus (9)",
+          "Karma (8)"
+        ],
+        "veredicto_web": "Dijo Diamante. Va Platino III. Le faltan 679 LP y bastante vergüenza."
+      },
+      {
+        "puesto": 10,
+        "cambio_de_puesto": 0,
+        "nombre": "TheTrevur",
+        "mote": "Urgod",
+        "riot_id": "Grred#6577",
+        "jugador": "thetrevur",
+        "liga": "Oro II · 55 LP",
+        "lp_en_el_dia": 30,
+        "victorias_dia": 1,
+        "derrotas_dia": 0,
+        "partidas_reto": 17,
+        "victorias_reto": 11,
+        "derrotas_reto": 6,
+        "winrate_reto": 0.647,
+        "racha": 2,
+        "lp_en_el_reto": 160,
+        "empezo_en": "Sin clasificar",
+        "pico": "Oro II · 55 LP",
+        "nivel": 33,
+        "objetivo_declarado": "Esmeralda",
+        "objetivo_cumplido": false,
+        "lp_para_el_objetivo": 545,
+        "grito_de_guerra": "E + Flash",
+        "cualifica": false,
+        "campeones": [
+          "Urgot (17)"
+        ],
+        "veredicto_web": "Último de la tabla. Si el elo fuera un ligue, ya le habría bloqueado."
+      }
+    ],
+    "lider": "Dierophant",
+    "lider_antes": "Saiko",
+    "cambia_el_lider": true,
+    "farolillo_rojo": "TheTrevur",
+    "inscritos_del_dia": [],
+    "movimientos_del_dia": [
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "baja",
+        "antes": "Platino III · 95 LP",
+        "ahora": "Platino III · 81 LP",
+        "delta": -14,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Dierophant",
+        "jugador": "dierophant",
+        "tipo": "ascenso",
+        "antes": "Esmeralda II · 82 LP",
+        "ahora": "Esmeralda I · 12 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "sube",
+        "antes": "Platino III · 69 LP",
+        "ahora": "Platino III · 95 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "descenso",
+        "antes": "Esmeralda I · 12 LP",
+        "ahora": "Esmeralda II · 99 LP",
+        "delta": -13,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 25 LP",
+        "ahora": "Esmeralda I · 12 LP",
+        "delta": -13,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 38 LP",
+        "ahora": "Esmeralda I · 25 LP",
+        "delta": -13,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "baja",
+        "antes": "Platino III · 83 LP",
+        "ahora": "Platino III · 69 LP",
+        "delta": -14,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "sube",
+        "antes": "Platino III · 57 LP",
+        "ahora": "Platino III · 83 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "sube",
+        "antes": "Platino III · 31 LP",
+        "ahora": "Platino III · 57 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "tipo": "baja",
+        "antes": "Platino III · 45 LP",
+        "ahora": "Platino III · 31 LP",
+        "delta": -14,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "sube",
+        "antes": "Esmeralda I · 10 LP",
+        "ahora": "Esmeralda I · 38 LP",
+        "delta": 28,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Dierophant",
+        "jugador": "dierophant",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 52 LP",
+        "ahora": "Esmeralda II · 82 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 22 LP",
+        "ahora": "Esmeralda I · 10 LP",
+        "delta": -12,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "ascenso",
+        "antes": "Esmeralda II · 82 LP",
+        "ahora": "Esmeralda I · 7 LP",
+        "delta": 25,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 34 LP",
+        "ahora": "Esmeralda I · 22 LP",
+        "delta": -12,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 56 LP",
+        "ahora": "Esmeralda II · 82 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "sube",
+        "antes": "Esmeralda I · 5 LP",
+        "ahora": "Esmeralda I · 34 LP",
+        "delta": 29,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 30 LP",
+        "ahora": "Esmeralda II · 56 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 16 LP",
+        "ahora": "Esmeralda I · 5 LP",
+        "delta": -11,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Giroroo",
+        "jugador": "giroroo",
+        "tipo": "baja",
+        "antes": "Platino II · 95 LP",
+        "ahora": "Platino II · 82 LP",
+        "delta": -13,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Giroroo",
+        "jugador": "giroroo",
+        "tipo": "descenso",
+        "antes": "Platino I · 8 LP",
+        "ahora": "Platino II · 95 LP",
+        "delta": -13,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "GSJoseador",
+        "jugador": "gsjoseador",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 25 LP",
+        "ahora": "Esmeralda II · 55 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Giroroo",
+        "jugador": "giroroo",
+        "tipo": "ascenso",
+        "antes": "Platino II · 80 LP",
+        "ahora": "Platino I · 8 LP",
+        "delta": 28,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "grangalax",
+        "jugador": "grangalax",
+        "tipo": "baja",
+        "antes": "Esmeralda IV · 2 LP",
+        "ahora": "Esmeralda IV · 0 LP",
+        "delta": -2,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Giroroo",
+        "jugador": "giroroo",
+        "tipo": "sube",
+        "antes": "Platino II · 52 LP",
+        "ahora": "Platino II · 80 LP",
+        "delta": 28,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "GSJoseador",
+        "jugador": "gsjoseador",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 15 LP",
+        "ahora": "Esmeralda II · 25 LP",
+        "delta": 10,
+        "partidas": 0,
+        "victorias": 0,
+        "derrotas": 0
+      },
+      {
+        "nombre": "GSJoseador",
+        "jugador": "gsjoseador",
+        "tipo": "baja",
+        "antes": "Esmeralda II · 25 LP",
+        "ahora": "Esmeralda II · 15 LP",
+        "delta": -10,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 4 LP",
+        "ahora": "Esmeralda II · 30 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "TheTrevur",
+        "jugador": "thetrevur",
+        "tipo": "sube",
+        "antes": "Oro II · 25 LP",
+        "ahora": "Oro II · 55 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Dierophant",
+        "jugador": "dierophant",
+        "tipo": "sube",
+        "antes": "Esmeralda II · 22 LP",
+        "ahora": "Esmeralda II · 52 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "ascenso",
+        "antes": "Esmeralda III · 78 LP",
+        "ahora": "Esmeralda II · 4 LP",
+        "delta": 26,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Giroroo",
+        "jugador": "giroroo",
+        "tipo": "sube",
+        "antes": "Platino II · 24 LP",
+        "ahora": "Platino II · 52 LP",
+        "delta": 28,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "baja",
+        "antes": "Esmeralda I · 27 LP",
+        "ahora": "Esmeralda I · 16 LP",
+        "delta": -11,
+        "partidas": 1,
+        "victorias": 0,
+        "derrotas": 1
+      },
+      {
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "tipo": "baja",
+        "antes": "Esmeralda III · 83 LP",
+        "ahora": "Esmeralda III · 78 LP",
+        "delta": -5,
+        "partidas": 0,
+        "victorias": 0,
+        "derrotas": 0
+      },
+      {
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "tipo": "ascenso",
+        "antes": "Esmeralda II · 97 LP",
+        "ahora": "Esmeralda I · 27 LP",
+        "delta": 30,
+        "partidas": 1,
+        "victorias": 1,
+        "derrotas": 0
+      }
+    ],
+    "muro_de_la_verguenza": [
+      {
+        "titulo": "El Adicto",
+        "criterio": "Más partidas jugadas",
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "texto": "114 partidas. La silla ya tiene la forma exacta de su culo."
+      },
+      {
+        "titulo": "Horas que no volverán",
+        "criterio": "Más horas en la Grieta",
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "texto": "54,5 horas en Solo/Dúo. Con eso se sacaba un máster."
+      },
+      {
+        "titulo": "Donante de LP",
+        "criterio": "Peor porcentaje de victorias (mín. 10)",
+        "nombre": "Fr4nux",
+        "jugador": "fr4nux",
+        "texto": "Gana el 43 %. Gracias por su generosidad."
+      },
+      {
+        "titulo": "El Kamikaze",
+        "criterio": "Más muertes por partida (mín. 5)",
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "texto": "7,0 muertes por partida. El rival ya le tiene en favoritos."
+      },
+      {
+        "titulo": "El Cohete",
+        "criterio": "Más LP ganados desde que se apuntó",
+        "nombre": "Wôlf",
+        "jugador": "wolf",
+        "texto": "+1097 LP. Que alguien revise quién juega en esa cuenta."
+      },
+      {
+        "titulo": "Racha maldita",
+        "criterio": "Más derrotas seguidas en el reto",
+        "nombre": "Saiko",
+        "jugador": "saiko",
+        "texto": "6 seguidas sin levantarse de la silla. Fe o masoquismo."
+      },
+      {
+        "titulo": "Fiel hasta la muerte",
+        "criterio": "Un mismo campeón en más partidas (mín. 10)",
+        "nombre": "TheTrevur",
+        "jugador": "thetrevur",
+        "texto": "Urgot en el 100 % de sus partidas. Más fiel que a nadie."
+      },
+      {
+        "titulo": "El Turista",
+        "criterio": "Menos partidas jugadas",
+        "nombre": "TheTrevur",
+        "jugador": "thetrevur",
+        "texto": "17 partidas. Vino a hacerse la foto y a irse."
+      }
+    ],
+    "premios_del_reto": [
+      {
+        "titulo": "Campeón del torneo",
+        "valor": "30 €",
+        "criterio": "Primero de la clasificación final",
+        "estado": "en_cabeza",
+        "nombre": "Dierophant",
+        "dato": "Esmeralda I · 12 LP",
+        "nota": null
+      },
+      {
+        "titulo": "Segundo clasificado",
+        "valor": "25 €",
+        "criterio": "Segundo de la clasificación final",
+        "estado": "en_cabeza",
+        "nombre": "Wôlf",
+        "dato": "Esmeralda I · 7 LP",
+        "nota": null
+      },
+      {
+        "titulo": "Tercer clasificado",
+        "valor": "15 €",
+        "criterio": "Tercero de la clasificación final",
+        "estado": "en_cabeza",
+        "nombre": "Saiko",
+        "dato": "Esmeralda II · 99 LP",
+        "nota": null
+      },
+      {
+        "titulo": "Mayor racha",
+        "valor": "5 €",
+        "criterio": "Más victorias seguidas",
+        "estado": "en_cabeza",
+        "nombre": "Saiko",
+        "dato": "7 victorias seguidas",
+        "nota": null
+      },
+      {
+        "titulo": "Mejor winrate",
+        "valor": "5 €",
+        "criterio": "Mínimo 30 partidas",
+        "estado": "en_cabeza",
+        "nombre": "Dierophant",
+        "dato": "57 % en 86 partidas",
+        "nota": null
+      },
+      {
+        "titulo": "Campeón más versátil",
+        "valor": "5 €",
+        "criterio": "Más campeones distintos con al menos una victoria",
+        "estado": "en_cabeza",
+        "nombre": "GSJoseador",
+        "dato": "18 campeones",
+        "nota": null
+      },
+      {
+        "titulo": "OTP",
+        "valor": "5 €",
+        "criterio": "Mejor winrate con un mismo campeón (mínimo 30 partidas con él)",
+        "estado": "en_cabeza",
+        "nombre": "GSJoseador",
+        "dato": "Xerath: 62 % en 32 partidas",
+        "nota": null
+      },
+      {
+        "titulo": "Rey del carry",
+        "valor": "5 €",
+        "criterio": "Mayor KDA medio (mínimo 20 partidas)",
+        "estado": "en_cabeza",
+        "nombre": "RDV Canyon",
+        "dato": "KDA 3,74",
+        "nota": null
+      },
+      {
+        "titulo": "Speedrun",
+        "valor": "5 €",
+        "criterio": "El primero en llegar a Platino",
+        "estado": "ganado",
+        "nombre": "GSJoseador",
+        "dato": "Platino el 10 de noviembre de 2026 a las 19:29",
+        "nota": null
+      }
+    ]
+  },
+  "quien_fue": {
+    "pistas": [
+      "Una SoloQ de ayer. Acabó en victoria.",
+      "KDA 8/6/11 y el 19 % del daño de su equipo.",
+      "Empezó a las 19:51 y duró 32 minutos.",
+      "Campeón: Akali."
+    ],
+    "opciones": [
+      {
+        "slug": "grangalax",
+        "alias": "grangalax"
+      },
+      {
+        "slug": "ipredatorz",
+        "alias": "iPredatoRz"
+      }
+    ],
+    "clave": "eGFsYWduYXJn",
+    "campeon": "Akali",
+    "alias": "grangalax"
+  },
+  "mercados": {
+    "cierre": "2026-12-09T19:00:00Z",
+    "lista": [
+      {
+        "id": "2026-12-09-muertes",
+        "tipo": "muertes",
+        "pregunta": "¿Quién morirá más veces en la próxima edición?",
+        "opciones": [
+          {
+            "id": "rdv-canyon",
+            "texto": "RDV Canyon",
+            "cuota": 2.5
+          },
+          {
+            "id": "grangalax",
+            "texto": "grangalax",
+            "cuota": 3.6
+          },
+          {
+            "id": "ipredatorz",
+            "texto": "iPredatoRz",
+            "cuota": 6.9
+          },
+          {
+            "id": "giroroo",
+            "texto": "Giroroo",
+            "cuota": 14.7
+          },
+          {
+            "id": "gsjoseador",
+            "texto": "GSJoseador",
+            "cuota": 15.0
+          },
+          {
+            "id": "fr4nux",
+            "texto": "Fr4nux",
+            "cuota": 15.0
+          }
+        ]
+      },
+      {
+        "id": "2026-12-09-flex",
+        "tipo": "flex",
+        "pregunta": "¿Cómo acabará la Flex del grupo?",
+        "opciones": [
+          {
+            "id": "mas_v",
+            "texto": "Más victorias que derrotas",
+            "cuota": 15.0
+          },
+          {
+            "id": "mas_d",
+            "texto": "Más derrotas que victorias",
+            "cuota": 15.0
+          },
+          {
+            "id": "empate",
+            "texto": "Empate",
+            "cuota": 15.0
+          },
+          {
+            "id": "sin_flex",
+            "texto": "No habrá Flex del grupo",
+            "cuota": 1.1
+          }
+        ]
+      },
+      {
+        "id": "2026-12-09-podio-grangalax",
+        "tipo": "podio",
+        "jugador": "grangalax",
+        "pregunta": "¿Acabará grangalax en el podio de la vergüenza?",
+        "opciones": [
+          {
+            "id": "si",
+            "texto": "Sí",
+            "cuota": 1.8
+          },
+          {
+            "id": "no",
+            "texto": "No",
+            "cuota": 1.8
+          }
+        ]
+      }
+    ]
+  },
+  "sorteo": {
+    "combinacion": [
+      47,
+      34,
+      13
+    ],
+    "origen": [
+      "muertes de iPredatoRz",
+      "muertes de grangalax",
+      "partidas del grupo"
+    ],
+    "estado": "ok",
+    "participantes": 0,
+    "acertantes": [],
+    "segundos": [],
+    "bote": 5200
+  },
+  "porra": {
+    "peor": "iPredatoRz",
+    "peor_slug": "ipredatorz",
+    "participantes": 0,
+    "acertantes": [],
+    "votos": {},
+    "estado": "ok"
+  }
+}
