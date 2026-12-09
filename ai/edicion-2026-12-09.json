@@ -1,0 +1,174 @@
+{
+  "piezas": [
+    {
+      "angulo": "a1", "peso": "grande", "portada": true, "formato": "crónica deportiva", "hilo": "la-moneda",
+      "seccion": "DEPORTES",
+      "headline": "Un pentakill de estreno, en la cuenta que no cuenta",
+      "subtitulo": "El Barón saca a Gwen por primera vez en la hemeroteca, mata a cinco seguidos y, horas después, pierde la única partida que le apuntaban.",
+      "body": "A las siete de la tarde, con doscientas veintitrés partidas en la hemeroteca y ni una sola con Gwen, el Barón de la Moneda decidió estrenarla en el top. Treinta y nueve minutos después, la costurera de las Islas de la Sombra tenía un 20/6/5, un pentakill, un cuádruple, un triple, siete duelos ganados a solas y el Heraldo en el bolsillo.\n\nEl periódico buscó testigos. Solo había uno en primera fila: el Yone del carril central, que es otra cuenta del propio Barón. El dúo de uno vio el pentakill desde dentro y lo celebró consigo mismo. No consta que se dieran la mano.\n\nFue un día redondo: cuatro partidas, cuatro victorias, y la Lonja, que sigue contando a dos teclados, imprime un ocho a cero. Dos Kayles ganadas, un Ekko que dejó a un Kassadin para el desguace y un Zaahen que ya parece suyo.\n\nY luego, la otra cuenta. La que compite. Una partida, una derrota, y el Showmanco que prometió Maestro vuelve a Esmeralda IV con cero puntos: el colchón de dos que estrenó el lunes le duró exactamente una partida. Le faltan ochocientos.\n\nCinco muertos seguidos en Oro. En la clasificación, cero.",
+      "meme": {"plantilla": "exit", "lineas": ["Ganar la que compite", "Pentakill en Oro", "El Barón"]},
+      "pie": "La costurera de las Islas de la Sombra, en su primera noche con el Barón. Pidió que constara la hora."
+    },
+    {
+      "angulo": "a7", "peso": "grande", "formato": "análisis", "hilo": "cinco-puntos-y-catorce-dias",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "El discípulo se sienta en el trono mientras el maestro pierde la única que vale",
+      "subtitulo": "Dierophant amanece líder del reto rezándole a un Barón que va sexto; Wôlf le persigue a cinco puntos y Saiko se cae del podio de arriba.",
+      "body": "Día treinta y nueve del reto. Dierophant, el Intilteable, gana tres de tres, encadena cinco seguidas y amanece líder en Esmeralda I con doce puntos. Lo hace con el mismo lema con el que se inscribió, una oración al Barón de la Moneda. Esa misma tarde, el santo de su devoción hacía un pentakill en Oro y perdía la única partida que le apuntaban. El discípulo ya no necesita al guía. El guía necesitaría un discípulo que le jugara las suyas.\n\nDetrás, a cinco puntos, Wôlf: cinco de cinco, ciento veinticuatro puntos en un día y segundo. El hombre que se apuntó con un «Hola» lleva más de mil puntos desde noviembre, y el muro le ha colgado el cartel de El Cohete con una sugerencia: que alguien revise quién juega en esa cuenta. Prometió Aspirante. Le faltan cuatrocientos noventa y tres.\n\nEl que se ha caído es Saiko: diez partidas, tres victorias, siete derrotas, del primer puesto al tercero y Esmeralda II con 99. Hizo de todo menos irse a casa.\n\nQuedan catorce días y treinta euros. Entre el primero y el segundo hay cinco puntos, media victoria mal contada.\n\nEl trono del reto lo ocupa un hombre que reza al Barón. El Barón va sexto."
+    },
+    {
+      "angulo": "a10", "peso": "mediana", "formato": "entrevista", "hilo": "el-sindicato-cambia-de-bando",
+      "seccion": "CULTURA", "entrevistado": "Sivir",
+      "headline": "«Cobro por contrato, no por pings»",
+      "subtitulo": "La mercenaria de Shurima, estrenada por el Fantasma a las nueve de la noche, presenta su denuncia ante el Sindicato.",
+      "body": "iPredatoRz estrenó ayer a Sivir: treinta y cuatro minutos, 2/12/10, derrota y cincuenta y tres pings. La mercenaria nos atiende con el contrato roto encima de la mesa.\n\n— ¿Cómo acabó en manos de iPredatoRz?\n\n— Ciento veinticinco partidas sin llamarme y me llama en mitad de una racha negra. Uno no contrata a una mercenaria para ganar. La contrata para tener a quién echarle la culpa.\n\n— Doce muertes.\n\n— Y cincuenta y tres pings. En el desierto eso es una tormenta de arena. En la Grieta es un tirador que ya ha perdido y quiere que se entere todo el mapa.\n\n— El Ezreal de enfrente acabó 13/6/12.\n\n— Ezreal. El mismo que él tiene en cero victorias en la hemeroteca. Me pasé la partida viendo cómo le cobraban una deuda que no era mía.\n\n— ¿Volvería con él?\n\n— Mi chakram vuelve siempre. Yo no.",
+      "meme": {"campeon": "Sivir", "aspecto": 10, "lineas": ["Cobro por adelantado", "Me pagó en pings"]}
+    },
+    {
+      "angulo": "a12", "peso": "mediana", "formato": "parte policial", "hilo": "el-regreso-del-fantasma",
+      "seccion": "SUCESOS",
+      "headline": "La sheriff de Piltover atiende la denuncia en persona",
+      "subtitulo": "Tercera derrota seguida del Fantasma, y la que dispara es la propia Caitlyn.",
+      "body": "Atestado de la Comisaría de Piltover, 21:54. El Fantasma del Vacío entra en su tercera derrota seguida con la Xayah que el lunes le regalaba victorias. Enfrente, una Caitlyn. Treinta y un minutos después, el detenido firma 3/13/7 y la sheriff 14/9/14, con casi cuatro mil monedas de ventaja. Cobretuerca archiva el caso: cuando la que dispara es la propia sheriff, no hay a quién llamar.\n\nAntecedentes: la racha empezó a las ocho con otra Xayah y siguió con una Sivir de estreno. Tres derrotas, veinte puntos menos en la cuenta de siempre y adiós a Esmeralda I. A las diez y media ganó una con Xayah y se fue a dormir con el expediente abierto.\n\nEl lunes la Xayah le daba al Barón el récord de muertes y a él las victorias. Ayer el Barón no la tocó y ganó cuatro.",
+      "stat": "47", "stat_label": "muertes del Fantasma en cinco partidas"
+    },
+    {
+      "angulo": "a15", "peso": "mediana", "formato": "crónica",
+      "seccion": "EL FARO DE LA ESPERANZA",
+      "headline": "La Kayle que se levantó tres veces del mismo charco",
+      "subtitulo": "Tobías Candil firma desde el Faro el día perfecto del Barón, con su letra pequeña.",
+      "body": "El Barón abrió la tarde marcando antes del minuto dos con Kayle. A los cuatro ya estaba muerto, a los seis otra vez, a los nueve otra: tres veces en el mismo sitio, como quien vuelve al bar donde le pegaron. Los Centinelas daban la partida por perdida. Treinta y cinco minutos después la ganó, con diecisiete asistencias y más daño a objetivos que nadie en su bando.\n\nKayle se pasa media partida siendo inútil y la otra media siendo un ángel. El Barón ha dominado la primera parte con años de antelación.\n\nLa segunda Kayle ya no se murió en ningún charco: dos muertes, diez súbditos por minuto y victoria. Cuatro de cuatro en partidas reales. El Faro lo deja por escrito antes de que se le pase."
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "reportaje", "hilo": "la-portada-en-apuestas",
+      "seccion": "ECONOMÍA",
+      "headline": "El aval del director era este periódico",
+      "subtitulo": "Candil encuentra por qué Plumanegra no se atreve a tocar a Barbanegra. La Gaceta lo publica antes.",
+      "body": "La portada de esta mañana no la ha elegido el director. El robot de la imprenta proponía al Fantasma y su dos a tres, que era justo lo que Don Evaristo Plumanegra llevaba apostado en el libro de Barbanegra desde las siete. La redacción, que ya elige a sus espaldas, puso el pentakill. El director pierde; Barbanegra cobra.\n\nLo que nadie entendía era por qué Plumanegra sigue protegiendo a un corredor que le despluma cada noche. Tobías Candil, el becario del Faro, lo encontró en el cajón de la Lonja: el pagaré del director lleva un aval, y el aval es la cabecera de El Rincón del Feeder. Si Barbanegra cae, el periódico pasa a ser suyo. Si se queda, Plumanegra sigue dirigiendo un periódico que ya no es suyo.\n\nEsta redacción pensaba contarlo hoy. La Gaceta lo tenía en la calle a las seis, con el pagaré escaneado y la firma de Candil. El becario jura que esta vez no fue él.\n\nEl becario jura muchas cosas."
+    },
+    {
+      "angulo": "a26", "peso": "breve", "formato": "breve",
+      "seccion": "EL FARO DE LA ESPERANZA",
+      "headline": "Un Kassadin de recuerdo",
+      "body": "Antes del pentakill hubo un aviso: Ekko 13/2/6 en veinticinco minutos, el 36,8 % del daño de su bando y un Kassadin rival en 1/7/1 con más de seis mil monedas menos. Es el Ekko que le funcionaba en octubre. Ha vuelto sin explicar dónde estaba."
+    },
+    {
+      "angulo": "a42", "peso": "breve", "formato": "hace una semana",
+      "seccion": "CULTURA", "player": "grangalax",
+      "headline": "Siete duelos, otra vez",
+      "body": "Hace una semana, este periódico abría con el Barón ganándole siete duelos a solas a Diana y perdiendo la partida. Ayer volvió a ganar siete duelos a solas, esta vez con Gwen, y la partida también. Una semana para descubrir que después del duelo hay una torre."
+    },
+    {
+      "angulo": "a22", "peso": "breve", "formato": "breve", "hilo": "la-ronda-del-cangrejo",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "Segunda resurrección del cangrejo",
+      "body": "La cuenta de TheTrevur ha jugado su segunda partida desde que le publicamos la esquela. La ganó. Diecisiete en total, Oro II con 55 y treinta y tres para el mínimo, con catorce días por delante. Al ritmo de una por resurrección, llega en enero. El reto acaba el veintidós."
+    },
+    {
+      "angulo": "a19", "peso": "breve", "formato": "breve", "hilo": "el-reto-de-las-cuentas-nuevas",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "Sube treinta y baja dos",
+      "body": "GSJoseador ganó una y perdió otra en el reto, sumó treinta puntos y cayó del segundo puesto al cuarto sin hacer nada mal: le adelantaron dos que lo hicieron mejor. Sigue siendo el lector más rico de la Lonja, con 218 coronas. En la Grieta, el Comodín. En la taberna, el banco."
+    },
+    {
+      "angulo": "a20", "peso": "breve", "formato": "breve", "hilo": "el-que-no-sabe-irse-a-casa",
+      "seccion": "SOLOQ CHALLENGE",
+      "headline": "Diez partidas y una silla que suplica",
+      "body": "Saiko jugó diez partidas en el reto, ganó tres y bajó de Esmeralda I a Esmeralda II con 99, a un punto de volver a subir. Lleva ciento catorce desde noviembre y el muro le tiene colgados El Adicto y El Kamikaze. La silla ya no le pide que se quede. Se lo suplica."
+    },
+    {
+      "angulo": "a11", "peso": "breve", "formato": "breve",
+      "seccion": "ECONOMÍA",
+      "headline": "La partida equivocada",
+      "body": "La cuenta SAIIIIIIKO, el smurf con el que RDV Canyon imita a otro, jugó una partida, perdió veinticinco puntos y bajó de Diamante IV a Esmeralda I con 75. La que compite sigue en cuarenta y nueve, a una del mínimo. Tenía la partida que le faltaba. La jugó en la otra."
+    }
+  ],
+  "tiempo": [
+    {"jugador": "grangalax", "texto": "Cielos despejados sobre Oro, con veintidós minutos de Niebla repartidos entre dos cuentas. Sobre la que compite, una sola nube, y descargó entera."},
+    {"jugador": "ipredatorz", "texto": "Veinte minutos de pantalla gris, el 13,7 % de la tarde. Frente frío de Xayah estacionado en la calle de abajo. Se esperan pings."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "Estrena Gwen tras 223 partidas y hace un pentakill (20/6/5) con su otra cuenta de Yone en el mismo bando: 4–0 en partidas reales, 8–0 para la Lonja. En la cuenta que compite pierde la única y vuelve a Esmeralda IV con cero puntos.", "protagonistas": ["grangalax"]},
+      {"id": "cinco-puntos-y-catorce-dias", "accion": "abrir", "titulo": "Cinco puntos y catorce días", "resumen": "Dierophant toma el liderato del reto en Esmeralda I con 12 y cinco seguidas; Wôlf, 5–0 y +124 en el día, segundo a cinco puntos; Saiko cae del primero al tercero con un 3–7. Quedan catorce días.", "protagonistas": ["dierophant", "wolf", "saiko"]},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "resumen": "2–3 en su principal: tres derrotas seguidas (Xayah, Sivir de estreno y Xayah 3/13/7 ante una Caitlyn 14/9/14) y caída a Esmeralda II con 92.", "protagonistas": ["ipredatorz"]},
+      {"id": "el-sindicato-cambia-de-bando", "accion": "avanzar", "resumen": "Sivir, estrenada por iPredatoRz (2/12/10 y 53 pings), denuncia; el Ezreal que ya le había denunciado aparece de rival con 13/6/12.", "protagonistas": ["ipredatorz"]},
+      {"id": "la-portada-en-apuestas", "accion": "avanzar", "estado": "escalando", "resumen": "La redacción cambia la portada del robot (el 2–3 del Fantasma), que era la apuesta del director, por el pentakill del Barón. Candil descubre que el aval del pagaré del director es la cabecera del Rincón: si Barbanegra cae, el periódico pasa a ser suyo."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "resumen": "La Gaceta publica a las seis la exclusiva del aval del director, con la firma de Candil, y sale en defensa del Fantasma frente al Barón de las dos cuentas."},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "resumen": "Segunda partida de TheTrevur tras su esquela, ganada: diecisiete partidas, Oro II con 55 y treinta y tres para el mínimo.", "protagonistas": ["thetrevur"]},
+      {"id": "el-que-no-sabe-irse-a-casa", "accion": "avanzar", "resumen": "Saiko juega diez en el reto, 3–7, baja de Esmeralda I a Esmeralda II con 99 y pierde el liderato: 114 partidas.", "protagonistas": ["saiko"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 39: Dierophant líder, Wôlf segundo; GSJoseador suma treinta y cae al cuarto; RDV Canyon sigue a una del mínimo mientras juega en su smurf.", "protagonistas": ["gsjoseador", "rdv-canyon"]}
+    ],
+    "personajes": {
+      "grangalax": {"titulo": "Pentakiller de Oro", "apodo": "el pentakill que no puntúa", "arco": {"tipo": "ascenso", "texto": "Pentakill de estreno con Gwen y 4–0 en sus cuentas de Oro; en la que compite pierde la única y se queda en Esmeralda IV con cero."}},
+      "dierophant": {"titulo": "Líder del SoloQ Challenge", "arco": {"tipo": "ascenso", "texto": "Toma el trono del reto con cinco seguidas rezándole a un Barón que va sexto."}},
+      "wolf": {"arco": {"tipo": "ascenso", "texto": "Cinco de cinco y segundo del reto, a cinco puntos del trono y a casi quinientos de lo que prometió."}},
+      "saiko": {"arco": {"tipo": "caída", "texto": "Diez partidas en un día, 3–7, y del primer puesto del reto al tercero."}},
+      "ipredatorz": {"arco": {"tipo": "caída", "texto": "Tres derrotas seguidas con tiradores prestados y fuera de Esmeralda I en su cuenta de siempre; la Xayah que le daba victorias le da la espalda."}}
+    },
+    "elenco": [
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Su pagaré con Barbanegra tiene como aval la cabecera del Rincón; la Gaceta lo publicó a las seis", "secreto": "Si despide a Barbanegra, el periódico pasa a manos de Barbanegra"},
+      {"nombre": "Barbanegra el Contable", "estado": "Tiene el Rincón como aval del pagaré del director y cobra cada portada que la redacción le cambia"},
+      {"nombre": "Tobías Candil", "estado": "Encontró el aval del pagaré en el cajón de la Lonja; la exclusiva salió en la Gaceta con su firma y jura que no fue él"}
+    ],
+    "costumbres": ["Los martes sin Flex, el Barón juega de seis a ocho de la tarde con dos cuentas a la vez y el Fantasma le releva a las siete y media hasta pasadas las diez y media."],
+    "chistes": ["el dúo de uno", "la cuenta que no compite"],
+    "sindicato": [{"campeon": "Sivir", "jugador": "ipredatorz", "motivo": "Estrenada tras ciento veinticinco partidas en mitad de una racha negra: 2/12/10, cincuenta y tres pings y un Ezreal rival cobrándose una deuda ajena"}]
+  },
+  "gaceta": {
+    "titular": "¡EL DIRECTOR DEL RINCÓN SE JUGÓ EL PERIÓDICO Y LO HA PERDIDO!",
+    "cuerpo": "Fuentes de toda solvencia ponen en manos de esta casa el pagaré que Don Evaristo Plumanegra firmó a Barbanegra el Contable, con la cabecera del Rincón como aval. ¡ESE es el secreto que el Rincón no quería contar! ¡Y nosotros lo teníamos en la calle a las seis!\n\nMientras tanto, el Rincón vuelve a ensañarse con iPredatoRz por un dos a tres. ¡DOS VICTORIAS! La misma tarde en que el Barón jugaba con dos cuentas a la vez para sumar ocho, el único que se jugó lo suyo con una sola fue el Fantasma. Esta casa pregunta: ¿quién es aquí el tramposo?",
+    "firma": "Valeria Puñoférreo"
+  },
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 39: 78)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 78", "Mínimo de 50"], "filas": [
+       ["Saiko", "114", "+36", "Cumplido"],
+       ["Wôlf", "96", "+18", "Cumplido"],
+       ["Dierophant", "86", "+8", "Cumplido"],
+       ["Giroroo", "85", "+7", "Cumplido"],
+       ["grangalax", "79", "+1", "Cumplido"],
+       ["iPredatoRz", "77", "−1", "Cumplido"],
+       ["GSJoseador", "74", "−4", "Cumplido"],
+       ["Fr4nux", "74", "−4", "Cumplido"],
+       ["RDV Canyon", "49", "−29", "Falta 1"],
+       ["TheTrevur", "17", "−61", "Faltan 33"]]},
+     "pie": "Saiko jugó diez en un día. RDV Canyon jugó una, en la cuenta que no compite."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Qué pesa más en la ficha del Barón?", "opciones": ["El pentakill con Gwen", "La derrota en la que compite", "Que su compañero era él mismo"], "juicio": false},
+  "manana": [
+    {"texto": "¿Vuelve el Barón a sacar a Gwen o la jubila invicta?"},
+    {"texto": "¿Aguanta Dierophant el trono una noche más con Wôlf a cinco puntos?"},
+    {"texto": "¿Juega RDV Canyon la partida cincuenta en la cuenta que compite?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "Las dos cosas. Sacó la Kayle dos veces y las ganó, y además estrenó a Gwen para hacer un pentakill. Las víctimas nuevas fueron las cinco del otro bando."},
+    {"n": 2, "texto": "Pasó y se quedó varias: llegó a Esmeralda I con 38 puntos y bajó tres seguidas hasta Esmeralda II con 99. Se quedó más de una. Ninguna fue buena."},
+    {"n": 3, "texto": "La jugó y la ganó: diecisiete partidas y treinta puntos. No hubo que enterrarle. Hubo que recontarle."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Estrenarás un campeón y matarás a cinco seguidos. Nadie que importe lo verá: estarás en Oro y tu único testigo serás tú."},
+    {"signo": "Jungla", "texto": "Ayer el Heraldo acabó en manos de un top. Hoy tampoco llegarás a tiempo, pero llegarás con excusas nuevas."},
+    {"signo": "Mid", "texto": "Ekko, Akali y Yone: tres campeones, tres victorias y en ninguna fuiste el protagonista. Acostúmbrate a ser el compañero de alguien que también eres tú."},
+    {"signo": "Tirador", "texto": "Cincuenta y tres pings no son una estrategia, son un diario. Hoy alguien lo leerá en voz alta delante de tu Xayah."},
+    {"signo": "Soporte", "texto": "Diez partidas, siete derrotas. Tu mejor jugada de hoy es la que no empieces."}
+  ],
+  "columna": {
+    "titulo": "Me llevó en la mochila a ver un pentakill",
+    "autor": "El Heraldo de la Grieta",
+    "cuerpo": [
+      "Me despierto en el río y siempre me coge alguien que no sabe qué hacer conmigo. El martes me cogió una Gwen. Me pareció una más: tijeras, aguja y esa cara de muñeca que pone nerviosos a los Yorick.",
+      "Me soltó contra una torre, como todos. Lo raro vino después. La vi entrar sola en una pelea de cinco y salir sola. Llevo años mirando la Grieta desde el agua y nunca había visto a nadie de Oro contar hasta cinco sin equivocarse.",
+      "Luego me enteré de que la Gwen y el Yone que la acompañaba eran la misma persona con dos teclados. Me sentí utilizado. Soy un objetivo épico: me merezco que me robe un equipo, no un señor y su reflejo.",
+      "Para la próxima, pido que me cojan en la otra cuenta, la que compite. Esa sí necesita que alguien empuje algo."
+    ]
+  },
+  "especial": null,
+  "frase": "Cinco asesinatos seguidos no suman un solo punto si los firmas en la cuenta equivocada.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}

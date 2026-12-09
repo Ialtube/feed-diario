@@ -81,6 +81,10 @@
         {
           "fecha": "2026-12-08",
           "texto": "el Barón con alas"
+        },
+        {
+          "fecha": "2026-12-09",
+          "texto": "el pentakill que no puntúa"
         }
       ],
       "rasgos": [
@@ -155,6 +159,10 @@
         {
           "fecha": "2026-12-08",
           "texto": "Plusmarquista de la Necrópolis"
+        },
+        {
+          "fecha": "2026-12-09",
+          "texto": "Pentakiller de Oro"
         }
       ],
       "arcos": [
@@ -247,6 +255,11 @@
           "tipo": "ascenso",
           "texto": "Del récord de muertes con Xayah al cuádruple de Kayle en tres horas: 4–3 en partidas reales y llegada a Esmeralda en el reto, con dos puntos de colchón.",
           "fecha": "2026-12-08"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Pentakill de estreno con Gwen y 4–0 en sus cuentas de Oro; en la que compite pierde la única y se queda en Esmeralda IV con cero.",
+          "fecha": "2026-12-09"
         }
       ]
     },
@@ -389,6 +402,11 @@
           "tipo": "caída",
           "texto": "Pierde el liderato del reto en una sola partida: del primero al cuarto.",
           "fecha": "2026-11-10"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Cinco de cinco y segundo del reto, a cinco puntos del trono y a casi quinientos de lo que prometió.",
+          "fecha": "2026-12-09"
         }
       ]
     },
@@ -696,6 +714,10 @@
         {
           "fecha": "2026-12-07",
           "texto": "Segundo del reto"
+        },
+        {
+          "fecha": "2026-12-09",
+          "texto": "Líder del SoloQ Challenge"
         }
       ],
       "arcos": [
@@ -728,6 +750,11 @@
           "tipo": "ascenso",
           "texto": "Ya no sigue la luz de nadie: va segundo y el que le guiaba, sexto.",
           "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Toma el trono del reto con cinco seguidas rezándole a un Barón que va sexto.",
+          "fecha": "2026-12-09"
         }
       ]
     },
@@ -847,6 +874,11 @@
           "tipo": "ascenso",
           "texto": "Vuelve a su cuenta de siempre y gana cuatro de seis; la Xayah que a él le da victorias al Barón le da el récord de muertes.",
           "fecha": "2026-12-08"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Tres derrotas seguidas con tiradores prestados y fuera de Esmeralda I en su cuenta de siempre; la Xayah que le daba victorias le da la espalda.",
+          "fecha": "2026-12-09"
         }
       ]
     },
@@ -1165,6 +1197,11 @@
           "tipo": "caída",
           "texto": "Líder del reto que encadena cuatro derrotas con Blitzcrank y conserva el trono porque los de abajo también pierden.",
           "fecha": "2026-11-19"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Diez partidas en un día, 3–7, y del primer puesto del reto al tercero.",
+          "fecha": "2026-12-09"
         }
       ]
     }
@@ -1461,6 +1498,11 @@
           "fecha": "2026-12-08",
           "campo": "estado",
           "texto": "Descubierto como corredor del director; sigue contando las partidas a dos manos"
+        },
+        {
+          "fecha": "2026-12-09",
+          "campo": "estado",
+          "texto": "Tiene el Rincón como aval del pagaré del director y cobra cada portada que la redacción le cambia"
         }
       ]
     },
@@ -1695,6 +1737,16 @@
           "fecha": "2026-12-08",
           "campo": "estado",
           "texto": "Señalado en sala como cliente de Barbanegra; abandonó la vista antes de la página tres"
+        },
+        {
+          "fecha": "2026-12-09",
+          "campo": "secreto",
+          "texto": "Si despide a Barbanegra, el periódico pasa a manos de Barbanegra"
+        },
+        {
+          "fecha": "2026-12-09",
+          "campo": "estado",
+          "texto": "Su pagaré con Barbanegra tiene como aval la cabecera del Rincón; la Gaceta lo publicó a las seis"
         }
       ]
     },
@@ -1824,6 +1876,11 @@
           "fecha": "2026-12-03",
           "campo": "estado",
           "texto": "Encontró el libro de apuestas de Barbanegra con la cuenta «E. P.» y, por primera vez, se lo trajo al Rincón y no a la Gaceta"
+        },
+        {
+          "fecha": "2026-12-09",
+          "campo": "estado",
+          "texto": "Encontró el aval del pagaré en el cajón de la Lonja; la exclusiva salió en la Gaceta con su firma y jura que no fue él"
         }
       ]
     },
@@ -1952,6 +2009,10 @@
         },
         {
           "fecha": "2026-12-08",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-09",
           "estado": "escalando"
         }
       ],
@@ -2147,6 +2208,13 @@
             "Murió veintiuna veces antes de las once y a la una le salieron alas",
             "El forense de Zaun cubre el mes con una sola paciente",
             "La Lonja certifica cinco derrotas seguidas del Barón. Fueron tres partidas"
+          ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Estrena Gwen tras 223 partidas y hace un pentakill (20/6/5) con su otra cuenta de Yone en el mismo bando: 4–0 en partidas reales, 8–0 para la Lonja. En la cuenta que compite pierde la única y vuelve a Esmeralda IV con cero puntos.",
+          "titulares": [
+            "Un pentakill de estreno, en la cuenta que no cuenta"
           ]
         }
       ]
@@ -3004,6 +3072,11 @@
           "fecha": "2026-12-08",
           "resumen": "La Gaceta celebra «seis victorias seguidas» del Barón contando también a dos manos y pregunta en portada cuánto llevaba apostado el director.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "La Gaceta publica a las seis la exclusiva del aval del director, con la firma de Candil, y sale en defensa del Fantasma frente al Barón de las dos cuentas.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -3257,6 +3330,13 @@
           "titulares": [
             "El Fantasma vuelve a su casa y descubre que allí sí se gana"
           ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "2–3 en su principal: tres derrotas seguidas (Xayah, Sivir de estreno y Xayah 3/13/7 ante una Caitlyn 14/9/14) y caída a Esmeralda II con 92.",
+          "titulares": [
+            "La sheriff de Piltover atiende la denuncia en persona"
+          ]
         }
       ]
     },
@@ -3482,6 +3562,13 @@
           "resumen": "El tablón enseña ya el ritmo a todos: Saiko, 86 partidas el día 32, veintidós por encima de las dos diarias. Líder sin jugar.",
           "titulares": [
             "Veintidós por encima"
+          ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Saiko juega diez en el reto, 3–7, baja de Esmeralda I a Esmeralda II con 99 y pierde el liderato: 114 partidas.",
+          "titulares": [
+            "Diez partidas y una silla que suplica"
           ]
         }
       ]
@@ -3953,6 +4040,13 @@
             "El podio cabe en una división y el dinero ya tiene dueño",
             "Esmeralda, con dos puntos de colchón"
           ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Día 39: Dierophant líder, Wôlf segundo; GSJoseador suma treinta y cae al cuarto; RDV Canyon sigue a una del mínimo mientras juega en su smurf.",
+          "titulares": [
+            "Sube treinta y baja dos"
+          ]
         }
       ]
     },
@@ -4092,6 +4186,13 @@
           "resumen": "Por primera vez el cobro va al revés: la Kalista que perseguía a iPredatoRz aparece en el equipo rival y muere dieciséis veces ante su Lucian 20/8/9.",
           "titulares": [
             "Los Centinelas ven disparar a Lucian, y no contra los suyos"
+          ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Sivir, estrenada por iPredatoRz (2/12/10 y 53 pings), denuncia; el Ezreal que ya le había denunciado aparece de rival con 13/6/12.",
+          "titulares": [
+            "«Cobro por contrato, no por pings»"
           ]
         }
       ]
@@ -4499,6 +4600,13 @@
           "titulares": [
             "Resucita un día después del funeral"
           ]
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Segunda partida de TheTrevur tras su esquela, ganada: diecisiete partidas, Oro II con 55 y treinta y tres para el mínimo.",
+          "titulares": [
+            "Segunda resurrección del cangrejo"
+          ]
         }
       ]
     },
@@ -4732,6 +4840,10 @@
         {
           "fecha": "2026-12-08",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-09",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4739,6 +4851,40 @@
           "fecha": "2026-12-08",
           "resumen": "Descubierto que el director apuesta cada noche por la portada que él mismo elige, la redacción empieza a elegir portadas a sus espaldas para romperle las apuestas.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-09",
+          "resumen": "La redacción cambia la portada del robot (el 2–3 del Fantasma), que era la apuesta del director, por el pentakill del Barón. Candil descubre que el aval del pagaré del director es la cabecera del Rincón: si Barbanegra cae, el periódico pasa a ser suyo.",
+          "titulares": [
+            "El aval del director era este periódico"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cinco-puntos-y-catorce-dias",
+      "titulo": "Cinco puntos y catorce días",
+      "abierto": "2026-12-09",
+      "protagonistas": [
+        "dierophant",
+        "saiko",
+        "wolf"
+      ],
+      "reparto": [],
+      "resumen": "Dierophant toma el liderato del reto en Esmeralda I con 12 y cinco seguidas; Wôlf, 5–0 y +124 en el día, segundo a cinco puntos; Saiko cae del primero al tercero con un 3–7. Quedan catorce días.",
+      "estados": [
+        {
+          "fecha": "2026-12-09",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-09",
+          "resumen": "Dierophant toma el liderato del reto en Esmeralda I con 12 y cinco seguidas; Wôlf, 5–0 y +124 en el día, segundo a cinco puntos; Saiko cae del primero al tercero con un 3–7. Quedan catorce días.",
+          "titulares": [
+            "El discípulo se sienta en el trono mientras el maestro pierde la única que vale"
+          ]
         }
       ]
     }
@@ -4883,6 +5029,10 @@
     {
       "fecha": "2026-12-08",
       "texto": "Los lunes sin Flex, el Barón abre a las cinco de la tarde, para, y desde las nueve y media juega con dos cuentas en el mismo equipo hasta pasada la una y media."
+    },
+    {
+      "fecha": "2026-12-09",
+      "texto": "Los martes sin Flex, el Barón juega de seis a ocho de la tarde con dos cuentas a la vez y el Fantasma le releva a las siete y media hasta pasadas las diez y media."
     }
   ],
   "chistes": [
@@ -5080,9 +5230,10 @@
     {
       "texto": "la cuenta que no compite",
       "fechas": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-09"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "el verdugo de Darius",
@@ -5094,9 +5245,10 @@
     {
       "texto": "el dúo de uno",
       "fechas": [
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-09"
       ],
-      "usos": 1
+      "usos": 2
     }
   ],
   "sindicato": [
@@ -5489,6 +5641,12 @@
       "jugador": "grangalax",
       "motivo": "Estrenada tras doscientas once partidas para morir veintiuna veces, récord del periódico, la misma tarde en que otro la ganaba dos veces",
       "fecha": "2026-12-08"
+    },
+    {
+      "campeon": "Sivir",
+      "jugador": "ipredatorz",
+      "motivo": "Estrenada tras ciento veinticinco partidas en mitad de una racha negra: 2/12/10, cincuenta y tres pings y un Ezreal rival cobrándose una deuda ajena",
+      "fecha": "2026-12-09"
     }
   ]
 }
