@@ -85,6 +85,10 @@
         {
           "fecha": "2026-12-09",
           "texto": "el pentakill que no puntúa"
+        },
+        {
+          "fecha": "2026-12-10",
+          "texto": "el que cobra sin pegar"
         }
       ],
       "rasgos": [
@@ -419,6 +423,10 @@
         {
           "fecha": "2026-11-16",
           "texto": "el récord de mediodía"
+        },
+        {
+          "fecha": "2026-12-10",
+          "texto": "el daño que apareció en Platino"
         }
       ],
       "rasgos": [
@@ -528,6 +536,11 @@
           "tipo": "caída",
           "texto": "Bate el récord de asesinatos con una Zeri 26/4/13 a mediodía y por la noche pierde cinco de seis y noventa y un puntos: baja a Platino II.",
           "fecha": "2026-11-16"
+        },
+        {
+          "tipo": "redención",
+          "texto": "7–1 en el reto y a 33 puntos de Esmeralda: el tirador sin daño se acerca a su promesa.",
+          "fecha": "2026-12-10"
         }
       ]
     },
@@ -931,6 +944,10 @@
         {
           "fecha": "2026-12-03",
           "texto": "el de la emisora equivocada"
+        },
+        {
+          "fecha": "2026-12-10",
+          "texto": "el Locutor de las dos frecuencias"
         }
       ],
       "rasgos": [
@@ -974,6 +991,11 @@
           "tipo": "caída",
           "texto": "Cuatro partidas y treinta y siete muertes en la cuenta que no compite mientras a la del reto le faltan tres para el mínimo.",
           "fecha": "2026-12-03"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Cumple el mínimo del reto con un 3–0 mientras su otra cuenta muere ochenta y una veces con Blitzcrank, a ratos a la misma hora.",
+          "fecha": "2026-12-10"
         }
       ]
     },
@@ -1333,6 +1355,11 @@
           "fecha": "2026-12-08",
           "campo": "estado",
           "texto": "Leyó en sala el original: E. P. apuesta cada víspera por la portada que él mismo elige"
+        },
+        {
+          "fecha": "2026-12-10",
+          "campo": "estado",
+          "texto": "Ha calculado en una servilleta que la rebelión de la redacción engorda el pagaré de Barbanegra"
         }
       ]
     },
@@ -1503,6 +1530,11 @@
           "fecha": "2026-12-09",
           "campo": "estado",
           "texto": "Tiene el Rincón como aval del pagaré del director y cobra cada portada que la redacción le cambia"
+        },
+        {
+          "fecha": "2026-12-10",
+          "campo": "estado",
+          "texto": "Cobra cada portada que la redacción cambia; nadie sabe todavía quién paga a los que las cambian"
         }
       ]
     },
@@ -2014,6 +2046,10 @@
         {
           "fecha": "2026-12-09",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -2216,6 +2252,13 @@
           "titulares": [
             "Un pentakill de estreno, en la cuenta que no cuenta"
           ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "Akali 9/8/7 ganada siendo el que menos daño hace de su equipo con el 18,1 % del oro; la Gwen del pentakill queda jubilada invicta. En el reto, 2–1 con Ekko 1/12/5 y Ahri: Esmeralda IV con 46 y Maestro a 754.",
+          "titulares": [
+            "La Lonja cotiza a la baja una victoria"
+          ]
         }
       ]
     },
@@ -2323,6 +2366,10 @@
         },
         {
           "fecha": "2026-11-20",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
           "estado": "escalando"
         }
       ],
@@ -2486,6 +2533,13 @@
           "resumen": "Fr4nux pierde las dos del reto, veintisiete puntos, octavo; el muro le nombra Donante de LP.",
           "titulares": [
             "Fr4nux dona otros veintisiete"
+          ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "Fr4nux va 7–1 en el reto, sube 186 puntos a Platino I con 67 y se queda a 33 de su Esmeralda; el Instituto Hextech admite que el daño ha aparecido «en Platino».",
+          "titulares": [
+            "Siete de ocho, y el Instituto Hextech no encuentra al culpable"
           ]
         }
       ]
@@ -3077,6 +3131,11 @@
           "fecha": "2026-12-09",
           "resumen": "La Gaceta publica a las seis la exclusiva del aval del director, con la firma de Candil, y sale en defensa del Fantasma frente al Barón de las dos cuentas.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "La Gaceta presume de tener en imprenta el 7–1 de Fr4nux a las doce y cuarenta y ocho, horas antes que el Rincón, y defiende el 3–0 del Locutor frente a sus 81 muertes.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -3138,6 +3197,10 @@
         },
         {
           "fecha": "2026-12-07",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
           "estado": "escalando"
         }
       ]
@@ -3889,6 +3952,10 @@
         {
           "fecha": "2026-11-18",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4047,6 +4114,13 @@
           "titulares": [
             "Sube treinta y baja dos"
           ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "Día 40: GSJoseador recupera el tercer puesto en Esmeralda I con 5, Saiko cae al cuarto, Fr4nux sube al séptimo y RDV Canyon cumple por fin el mínimo de 50.",
+          "titulares": [
+            "El Comodín vuelve al podio con lo justo"
+          ]
         }
       ]
     },
@@ -4121,6 +4195,10 @@
         {
           "fecha": "2026-11-09",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4193,6 +4271,13 @@
           "resumen": "Sivir, estrenada por iPredatoRz (2/12/10 y 53 pings), denuncia; el Ezreal que ya le había denunciado aparece de rival con 13/6/12.",
           "titulares": [
             "«Cobro por contrato, no por pings»"
+          ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "El Sindicato declara a Blitzcrank zona catastrófica: diez salidas con el Locutor y seis con Saiko en el reto el mismo día; Saiko cae al cuarto puesto.",
+          "titulares": [
+            "El Sindicato declara a Blitzcrank zona catastrófica"
           ]
         }
       ]
@@ -4844,6 +4929,10 @@
         {
           "fecha": "2026-12-09",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-10",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4857,6 +4946,13 @@
           "resumen": "La redacción cambia la portada del robot (el 2–3 del Fantasma), que era la apuesta del director, por el pentakill del Barón. Candil descubre que el aval del pagaré del director es la cabecera del Rincón: si Barbanegra cae, el periódico pasa a ser suyo.",
           "titulares": [
             "El aval del director era este periódico"
+          ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "La redacción vuelve a cambiar la portada del robot (el 1–0 de GSJoseador). La fiscal Hexwick calcula en una servilleta que cada portada cambiada engorda el pagaré de Barbanegra: la rebelión de la redacción es el mejor negocio de la Lonja. Nadie sabe aún quién paga a quién por cambiarlas.",
+          "titulares": [
+            "Este periódico no se vende"
           ]
         }
       ]
@@ -4876,6 +4972,10 @@
         {
           "fecha": "2026-12-09",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-10",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4884,6 +4984,36 @@
           "resumen": "Dierophant toma el liderato del reto en Esmeralda I con 12 y cinco seguidas; Wôlf, 5–0 y +124 en el día, segundo a cinco puntos; Saiko cae del primero al tercero con un 3–7. Quedan catorce días.",
           "titulares": [
             "El discípulo se sienta en el trono mientras el maestro pierde la única que vale"
+          ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "resumen": "Dierophant pierde con Wukong y baja a 62; Wôlf pierde con Ornn y se queda en 17. La distancia pasa de cinco puntos a 45 con trece días por delante.",
+          "titulares": []
+        }
+      ]
+    },
+    {
+      "id": "las-dos-frecuencias",
+      "titulo": "Las dos frecuencias de Radio Zaun",
+      "abierto": "2026-12-10",
+      "protagonistas": [
+        "rdv-canyon"
+      ],
+      "reparto": [],
+      "resumen": "RDV Canyon juega diez Blitzcrank en la cuenta que no compite (5–5, 81 muertes) mientras gana tres seguidas en el reto y cumple el mínimo con 52 partidas; al menos dos de esas victorias coinciden en el reloj con partidas del Blitzcrank.",
+      "estados": [
+        {
+          "fecha": "2026-12-10",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-10",
+          "resumen": "RDV Canyon juega diez Blitzcrank en la cuenta que no compite (5–5, 81 muertes) mientras gana tres seguidas en el reto y cumple el mínimo con 52 partidas; al menos dos de esas victorias coinciden en el reloj con partidas del Blitzcrank.",
+          "titulares": [
+            "Radio Zaun emite en dos frecuencias y en una de ellas se muere"
           ]
         }
       ]
@@ -5033,6 +5163,10 @@
     {
       "fecha": "2026-12-09",
       "texto": "Los martes sin Flex, el Barón juega de seis a ocho de la tarde con dos cuentas a la vez y el Fantasma le releva a las siete y media hasta pasadas las diez y media."
+    },
+    {
+      "fecha": "2026-12-10",
+      "texto": "Los miércoles sin Flex, el Locutor juega de las once de la mañana a pasada la medianoche con dos cuentas, a ratos a la vez."
     }
   ],
   "chistes": [
@@ -5171,9 +5305,10 @@
       "texto": "la moneda",
       "fechas": [
         "2026-11-10",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-10"
       ],
-      "usos": 2
+      "usos": 3
     },
     {
       "texto": "Locke en negativo",
@@ -5231,9 +5366,10 @@
       "texto": "la cuenta que no compite",
       "fechas": [
         "2026-12-03",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ],
-      "usos": 2
+      "usos": 3
     },
     {
       "texto": "el verdugo de Darius",
@@ -5249,6 +5385,13 @@
         "2026-12-09"
       ],
       "usos": 2
+    },
+    {
+      "texto": "el Locutor de Radio Zaun",
+      "fechas": [
+        "2026-12-10"
+      ],
+      "usos": 1
     }
   ],
   "sindicato": [
@@ -5647,6 +5790,24 @@
       "jugador": "ipredatorz",
       "motivo": "Estrenada tras ciento veinticinco partidas en mitad de una racha negra: 2/12/10, cincuenta y tres pings y un Ezreal rival cobrándose una deuda ajena",
       "fecha": "2026-12-09"
+    },
+    {
+      "campeon": "Blitzcrank",
+      "jugador": "rdv-canyon",
+      "motivo": "Diez salidas en un día y ochenta y una muertes, trece en una sola partida ante una Karma",
+      "fecha": "2026-12-10"
+    },
+    {
+      "campeon": "Blitzcrank",
+      "jugador": "saiko",
+      "motivo": "Seis salidas en el reto antes de comer, una victoria oficial y caída del podio",
+      "fecha": "2026-12-10"
+    },
+    {
+      "campeon": "Ekko",
+      "jugador": "grangalax",
+      "motivo": "Abrió la tarde del reto con 1/12/5 y fue sustituido por Ahri en la siguiente partida",
+      "fecha": "2026-12-10"
     }
   ]
 }
