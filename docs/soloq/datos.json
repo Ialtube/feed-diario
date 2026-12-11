@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797006508778,
+ "actualizado": 1797010501010,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -66,18 +66,6 @@
   },
   {
    "puesto": 5,
-   "nombre": "grangalax",
-   "apodo": "Showmanco",
-   "riot_id": "nandaris#6071",
-   "liga": "Esmeralda IV · 29 LP",
-   "lp_hoy": 0,
-   "partidas": 83,
-   "victorias": 39,
-   "derrotas": 44,
-   "racha": -1
-  },
-  {
-   "puesto": 6,
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
@@ -89,16 +77,28 @@
    "racha": -1
   },
   {
+   "puesto": 6,
+   "nombre": "grangalax",
+   "apodo": "Showmanco",
+   "riot_id": "nandaris#6071",
+   "liga": "Esmeralda IV · 12 LP",
+   "lp_hoy": -17,
+   "partidas": 84,
+   "victorias": 39,
+   "derrotas": 45,
+   "racha": -2
+  },
+  {
    "puesto": 7,
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
-   "liga": "Platino I · 49 LP",
-   "lp_hoy": -10,
-   "partidas": 88,
-   "victorias": 41,
+   "liga": "Platino I · 72 LP",
+   "lp_hoy": 13,
+   "partidas": 89,
+   "victorias": 42,
    "derrotas": 47,
-   "racha": -2
+   "racha": 1
   },
   {
    "puesto": 8,
