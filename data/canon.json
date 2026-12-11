@@ -89,6 +89,10 @@
         {
           "fecha": "2026-12-10",
           "texto": "el que cobra sin pegar"
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "el Barón a fondo perdido"
         }
       ],
       "rasgos": [
@@ -264,6 +268,11 @@
           "tipo": "ascenso",
           "texto": "Pentakill de estreno con Gwen y 4–0 en sus cuentas de Oro; en la que compite pierde la única y se queda en Esmeralda IV con cero.",
           "fecha": "2026-12-09"
+        },
+        {
+          "tipo": "en pausa",
+          "texto": "Cinco de cinco y una Miss Fortune 23/1/6 donde no puntúa; en la cuenta del reto pierde la única y Maestro se aleja a 771. La moneda elige dónde caer.",
+          "fecha": "2026-12-11"
         }
       ]
     },
@@ -288,6 +297,10 @@
         {
           "fecha": "2026-11-17",
           "texto": "el cangrejo de alquiler"
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "el cangrejo de Flex"
         }
       ],
       "rasgos": [
@@ -427,6 +440,10 @@
         {
           "fecha": "2026-12-10",
           "texto": "el daño que apareció en Platino"
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "el de los nueve puntos"
         }
       ],
       "rasgos": [
@@ -541,6 +558,11 @@
           "tipo": "redención",
           "texto": "7–1 en el reto y a 33 puntos de Esmeralda: el tirador sin daño se acerca a su promesa.",
           "fecha": "2026-12-10"
+        },
+        {
+          "tipo": "caída",
+          "texto": "A nueve puntos de su Esmeralda, pierde dos seguidas y se queda a cuarenta y uno.",
+          "fecha": "2026-12-11"
         }
       ]
     },
@@ -892,6 +914,11 @@
           "tipo": "caída",
           "texto": "Tres derrotas seguidas con tiradores prestados y fuera de Esmeralda I en su cuenta de siempre; la Xayah que le daba victorias le da la espalda.",
           "fecha": "2026-12-09"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "La Xayah vuelve: tres de tres muriendo treinta veces. El Fantasma ya no se esconde; se le ve morir.",
+          "fecha": "2026-12-11"
         }
       ]
     },
@@ -948,13 +975,22 @@
         {
           "fecha": "2026-12-10",
           "texto": "el Locutor de las dos frecuencias"
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "el inmortal con testigos"
         }
       ],
       "rasgos": [
         "Récord de pings de la primera semana",
         "Soporte de voz incansable"
       ],
-      "maldiciones": [],
+      "maldiciones": [
+        {
+          "fecha": "2026-12-11",
+          "texto": "Sylas: 0–3 en su estreno de soporte, veintisiete muertes en sesenta y ocho minutos"
+        }
+      ],
       "rivales": [],
       "titulos": [
         {
@@ -996,6 +1032,11 @@
           "tipo": "ascenso",
           "texto": "Cumple el mínimo del reto con un 3–0 mientras su otra cuenta muere ochenta y una veces con Blitzcrank, a ratos a la misma hora.",
           "fecha": "2026-12-10"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Una muerte en dos Flex con el grupo y ciento ocho en trece SoloQ solo; cierra la noche estrenando Sylas de soporte.",
+          "fecha": "2026-12-11"
         }
       ]
     },
@@ -1027,6 +1068,10 @@
         {
           "fecha": "2026-12-08",
           "texto": "el que juega bien donde no cuenta"
+        },
+        {
+          "fecha": "2026-12-11",
+          "texto": "el segador de las siete"
         }
       ],
       "rasgos": [
@@ -1360,6 +1405,11 @@
           "fecha": "2026-12-10",
           "campo": "estado",
           "texto": "Ha calculado en una servilleta que la rebelión de la redacción engorda el pagaré de Barbanegra"
+        },
+        {
+          "fecha": "2026-12-11",
+          "campo": "estado",
+          "texto": "Su expediente sobre las apuestas del director desapareció de su mesa y salió en la Gaceta a las doce y cuarto"
         }
       ]
     },
@@ -1535,6 +1585,11 @@
           "fecha": "2026-12-10",
           "campo": "estado",
           "texto": "Cobra cada portada que la redacción cambia; nadie sabe todavía quién paga a los que las cambian"
+        },
+        {
+          "fecha": "2026-12-11",
+          "campo": "estado",
+          "texto": "Descubierto como corredor de apuestas del director; apunta las portadas perdidas en la pizarra de la Lonja con tiza nueva"
         }
       ]
     },
@@ -1568,6 +1623,11 @@
           "fecha": "2026-11-14",
           "campo": "estado",
           "texto": "Ha acertado una, y era mala: leyó del revés la firma del margen y era la del director"
+        },
+        {
+          "fecha": "2026-12-11",
+          "campo": "estado",
+          "texto": "Asegura que vio venir el robo del expediente; no consta por escrito"
         }
       ]
     },
@@ -1779,6 +1839,11 @@
           "fecha": "2026-12-09",
           "campo": "estado",
           "texto": "Su pagaré con Barbanegra tiene como aval la cabecera del Rincón; la Gaceta lo publicó a las seis"
+        },
+        {
+          "fecha": "2026-12-11",
+          "campo": "estado",
+          "texto": "Se sabe que apuesta cada portada en la Lonja de Barbanegra; no ha declarado porque estaba en la Lonja"
         }
       ]
     },
@@ -1926,6 +1991,14 @@
       "institucion": "Exploradores de Bandle",
       "fecha": "2026-11-12",
       "cambios": []
+    },
+    {
+      "nombre": "Una Larva del Vacío",
+      "cargo": "Columnista invitada",
+      "deseo": "Llegar viva a las ocho de la mañana",
+      "rasgo": "Escribe en nombre de las siete hermanas que Giroroo se llevó antes de desayunar",
+      "institucion": "El Vacío",
+      "fecha": "2026-12-11"
     }
   ],
   "hilos": [
@@ -2049,6 +2122,10 @@
         },
         {
           "fecha": "2026-12-10",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
           "estado": "escalando"
         }
       ],
@@ -2259,6 +2336,13 @@
           "titulares": [
             "La Lonja cotiza a la baja una victoria"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Cinco de cinco en las partidas del periódico, con una Miss Fortune de estreno 23/1/6 (39,5 % del daño, una muerte) tras 232 partidas; en la cuenta del reto pierde la única, baja a Esmeralda IV con 29 y Maestro queda a 771.",
+          "titulares": [
+            "Veintitrés asesinatos a fondo perdido"
+          ]
         }
       ]
     },
@@ -2370,6 +2454,10 @@
         },
         {
           "fecha": "2026-12-10",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
           "estado": "escalando"
         }
       ],
@@ -2541,6 +2629,13 @@
           "titulares": [
             "Siete de ocho, y el Instituto Hextech no encuentra al culpable"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Fr4nux llega a Platino I con 91, a nueve puntos de su Esmeralda, y pierde las dos siguientes: se queda a 41. Además, un Ezreal con tres de visión perdido en el centro.",
+          "titulares": [
+            "Donde dice treinta y tres"
+          ]
         }
       ]
     },
@@ -2551,6 +2646,7 @@
       "protagonistas": [
         "dierophant",
         "fr4nux",
+        "giroroo",
         "grangalax",
         "gsjoseador",
         "rdv-canyon",
@@ -2571,6 +2667,10 @@
         },
         {
           "fecha": "2026-10-22",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
           "estado": "escalando"
         }
       ],
@@ -2609,6 +2709,13 @@
           "resumen": "Sábado 0–4 en Flex, con una derrota de quince minutos (5 asesinatos, 23 muertes). grangalax, iPredatoRz y RDV Canyon jugaron las cuatro.",
           "titulares": [
             "Quince minutos bastan"
+          ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "La plantilla juega dos Flex de cinco un jueves y gana las dos: Fr4nux gana con el Corki denunciado y el Barón con la Diana de su primera maldición; TheTrevur, el peor en las dos.",
+          "titulares": [
+            "El jueves que no se rompió"
           ]
         }
       ]
@@ -3136,6 +3243,13 @@
           "fecha": "2026-12-10",
           "resumen": "La Gaceta presume de tener en imprenta el 7–1 de Fr4nux a las doce y cuarenta y ocho, horas antes que el Rincón, y defiende el 3–0 del Locutor frente a sus 81 muertes.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Desaparece de la mesa de la fiscal Hexwick el expediente que explica por qué el director protege a Barbanegra (le lleva las apuestas) y la Gaceta lo publica en una edición extraordinaria a las 00:15. El Rincón confirma la exclusiva robada.",
+          "titulares": [
+            "Se busca expediente con subrayado rojo"
+          ]
         }
       ],
       "estados": [
@@ -3201,6 +3315,10 @@
         },
         {
           "fecha": "2026-12-10",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
           "estado": "escalando"
         }
       ]
@@ -3316,6 +3434,10 @@
         {
           "fecha": "2026-12-07",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3399,6 +3521,13 @@
           "resumen": "2–3 en su principal: tres derrotas seguidas (Xayah, Sivir de estreno y Xayah 3/13/7 ante una Caitlyn 14/9/14) y caída a Esmeralda II con 92.",
           "titulares": [
             "La sheriff de Piltover atiende la denuncia en persona"
+          ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "La Xayah vuelve con iPredatoRz: 3–0 con treinta muertes, un triple en una partida de catorce muertes; en el reto, +13 y Esmeralda IV con 28.",
+          "titulares": [
+            "La Xayah vuelve, por las malas"
           ]
         }
       ]
@@ -4199,6 +4328,10 @@
         {
           "fecha": "2026-12-10",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4279,6 +4412,11 @@
           "titulares": [
             "El Sindicato declara a Blitzcrank zona catastrófica"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Blitzcrank aparece de rival del Locutor el día que este estrena Sylas: 2/3/28 contra un Sylas 1/12/5. Sylas denuncia.",
+          "titulares": []
         }
       ]
     },
@@ -4627,6 +4765,10 @@
         {
           "fecha": "2026-11-17",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4691,6 +4833,13 @@
           "resumen": "Segunda partida de TheTrevur tras su esquela, ganada: diecisiete partidas, Oro II con 55 y treinta y tres para el mínimo.",
           "titulares": [
             "Segunda resurrección del cangrejo"
+          ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "TheTrevur juega dos Flex con el grupo (Cho'Gath y Tahm Kench, saco de golpes en ambas) pero no toca la cuenta del reto: dieciocho partidas el día 41, le faltan 32 en doce días.",
+          "titulares": [
+            "Sano para la Flex, en coma para el reto"
           ]
         }
       ]
@@ -4890,6 +5039,10 @@
         {
           "fecha": "2026-12-03",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4905,6 +5058,13 @@
           "resumen": "El Barón vuelve a sacar a Ezreal y lo pierde: diez muertes ante una Mel 14/3/12 y cinco mil de oro abajo. El Tribunal abre vista de custodia.",
           "titulares": [
             "Vista de custodia: Ezreal pide volver al centro de acogida"
+          ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Ezreal pasa a manos de Fr4nux: tres de visión en 31 minutos y derrota en el centro ante un Akshan 13/3/10. Tercera casa, tercera desgracia.",
+          "titulares": [
+            "Ezreal, a oscuras en su tercera casa"
           ]
         }
       ]
@@ -4933,6 +5093,10 @@
         {
           "fecha": "2026-12-10",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4954,6 +5118,13 @@
           "titulares": [
             "Este periódico no se vende"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Se sabe por qué el director protege a Barbanegra: es su corredor de apuestas y guarda los resguardos de cada portada apostada. La redacción cambia la tercera portada seguida (las 109 muertes del Locutor por el Barón). Sigue sin saberse quién paga a los que las cambian.",
+          "titulares": [
+            "Tercera portada cambiada"
+          ]
         }
       ]
     },
@@ -4963,6 +5134,7 @@
       "abierto": "2026-12-09",
       "protagonistas": [
         "dierophant",
+        "gsjoseador",
         "saiko",
         "wolf"
       ],
@@ -4975,6 +5147,10 @@
         },
         {
           "fecha": "2026-12-10",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-11",
           "estado": "escalando"
         }
       ],
@@ -4990,6 +5166,13 @@
           "fecha": "2026-12-10",
           "resumen": "Dierophant pierde con Wukong y baja a 62; Wôlf pierde con Ornn y se queda en 17. La distancia pasa de cinco puntos a 45 con trece días por delante.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Wôlf pierde la única y cae a Esmeralda I con 2; GSJoseador sube al segundo sin jugar. Podio: Dierophant 62, GSJoseador 5, Wôlf 2, con doce días por delante.",
+          "titulares": [
+            "Subir sin jugar"
+          ]
         }
       ]
     },
@@ -5006,6 +5189,10 @@
         {
           "fecha": "2026-12-10",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-11",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5014,6 +5201,13 @@
           "resumen": "RDV Canyon juega diez Blitzcrank en la cuenta que no compite (5–5, 81 muertes) mientras gana tres seguidas en el reto y cumple el mínimo con 52 partidas; al menos dos de esas victorias coinciden en el reloj con partidas del Blitzcrank.",
           "titulares": [
             "Radio Zaun emite en dos frecuencias y en una de ellas se muere"
+          ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "resumen": "Quince partidas y 109 muertes: una sola en dos Flex con el grupo (69 minutos) y el resto en solitario; cierra estrenando Sylas de soporte, 0–3 y 27 muertes, la primera ante un Blitzcrank 2/3/28. En el reto, una victoria y +30.",
+          "titulares": [
+            "«Rompí las cadenas de Demacia para acabar de soporte»"
           ]
         }
       ]
@@ -5167,6 +5361,10 @@
     {
       "fecha": "2026-12-10",
       "texto": "Los miércoles sin Flex, el Locutor juega de las once de la mañana a pasada la medianoche con dos cuentas, a ratos a la vez."
+    },
+    {
+      "fecha": "2026-12-11",
+      "texto": "Los jueves con Flex del grupo, los cinco entran a las nueve menos doce, ganan dos y a las diez y cuarto ya han terminado."
     }
   ],
   "chistes": [
@@ -5306,9 +5504,10 @@
       "fechas": [
         "2026-11-10",
         "2026-12-08",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "usos": 3
+      "usos": 4
     },
     {
       "texto": "Locke en negativo",
@@ -5337,9 +5536,10 @@
     {
       "texto": "la baldosa acordonada",
       "fechas": [
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-11"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "el Saiko de repuesto",
@@ -5358,9 +5558,10 @@
     {
       "texto": "el Ezreal de acogida",
       "fechas": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-11"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "la cuenta que no compite",
@@ -5389,9 +5590,10 @@
     {
       "texto": "el Locutor de Radio Zaun",
       "fechas": [
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-11"
       ],
-      "usos": 1
+      "usos": 2
     }
   ],
   "sindicato": [
@@ -5808,6 +6010,18 @@
       "jugador": "grangalax",
       "motivo": "Abrió la tarde del reto con 1/12/5 y fue sustituido por Ahri en la siguiente partida",
       "fecha": "2026-12-10"
+    },
+    {
+      "campeon": "Sylas",
+      "jugador": "rdv-canyon",
+      "motivo": "Estrenado de soporte pasadas las once: tres derrotas y veintisiete muertes en sesenta y ocho minutos, la primera ante un Blitzcrank 2/3/28",
+      "fecha": "2026-12-11"
+    },
+    {
+      "campeon": "Ezreal",
+      "jugador": "fr4nux",
+      "motivo": "Tres puntos de visión en treinta y un minutos y derrota en el centro ante un Akshan 13/3/10",
+      "fecha": "2026-12-11"
     }
   ]
 }

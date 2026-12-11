@@ -1,0 +1,166 @@
+{
+  "piezas": [
+    {"angulo": "a43", "peso": "grande", "portada": true, "formato": "análisis", "hilo": "la-moneda",
+     "seccion": "DAÑO", "player": "grangalax", "campeon": "Miss Fortune",
+     "headline": "Veintitrés asesinatos a fondo perdido",
+     "subtitulo": "El Barón estrena Miss Fortune, firma el día más limpio de su vida y después entra en la única cuenta que puntúa.",
+     "body": "El Instituto Hextech de Piltover lleva dos meses midiendo el daño de este grupo con la paciencia de quien mide la marea en un charco. Ayer, a las seis y veinte de la tarde, el aparato se quedó sin escala: grangalax sacó a Miss Fortune por primera vez en doscientas treinta y dos partidas registradas y la dejó en 23/1/6. El 39,5 % del daño de su equipo, más de nueve mil piezas de oro por encima de la Yunara rival y una sola muerte en treinta y cinco minutos.\n\nLos técnicos han revisado el cable dos veces. No había error. Anteayer era el que cobraba sin pegar; ayer pegó como si alguien, por fin, le hubiera explicado el juego.\n\nEl resto del día fue igual de limpio: una Ahri, una Akali y las dos Flex del grupo. Cinco partidas, cinco victorias, ni una cruz. Para un hombre cuyo winrate es un empate técnico con su propia leyenda, cinco caras seguidas es un fenómeno que en Piltover se estudia con guantes.\n\nY entonces entró en la cuenta del reto, la única cuyos puntos apunta alguien. Perdió. Diecisiete puntos menos, Esmeralda IV con veintinueve y Maestro, que es lo que prometió, a setecientos setenta y uno.\n\nLa moneda no ha cambiado. Ha aprendido a elegir dónde caer.",
+     "pie": "Miss Fortune, la noche en que Aguasturbias cobró y el reto no se enteró."},
+
+    {"angulo": "a19", "peso": "grande", "formato": "entrevista", "hilo": "las-dos-frecuencias",
+     "seccion": "CULTURA", "player": "rdv-canyon", "campeon": "Sylas", "entrevistado": "Sylas",
+     "headline": "«Rompí las cadenas de Demacia para acabar de soporte»",
+     "subtitulo": "El campeón estrenado por RDV Canyon pasadas las once habla tras tres derrotas y veintisiete muertes en sesenta y ocho minutos.",
+     "body": "El Locutor de Radio Zaun cerró una jornada de quince partidas con un estreno: Sylas, de soporte, tres veces seguidas a partir de las once y veinte de la noche. Horas antes, con el grupo, había jugado dos Flex muriendo una sola vez. Después, solo, murió veintisiete. Sylas nos recibe con los grilletes en la mano.\n\n—¿Cómo se enteró de que iba a jugar de soporte?\n\n—Al cargar la partida. Rompí las cadenas de Demacia para acabar comprando guardianes.\n\n—La primera fue la peor: doce muertes en veinticuatro minutos.\n\n—Y enfrente, un Blitzcrank. Su Blitzcrank, el de toda la tarde. Me enganchó con la cara de quien saluda a su antiguo dueño.\n\n—Usted roba las habilidades definitivas del rival. ¿No pudo quitarle nada?\n\n—Él me quitó a mí la partida y se llevó veintiocho asistencias. El robo fue en la otra dirección.\n\n—Luego vinieron dos más.\n\n—Diez muertes en la segunda y cinco en la tercera. El forense lo llama mejoría. Yo lo llamo cansancio del rival.\n\n—Con el grupo delante, su jugador murió una vez en sesenta y nueve minutos.\n\n—Con testigos se porta. A mí me sacó a medianoche, cuando ya no mira nadie.\n\n—¿Va a denunciar?\n\n—Ya he firmado. Blitzcrank me ha avisado de que la cola del Sindicato da la vuelta a la manzana y de que me traiga silla.",
+     "meme": {"plantilla": "panik-kalm-panik", "lineas": ["Trece SoloQ solo y ciento ocho muertes", "Dos Flex con el grupo: una muerte", "Las once y veinte: Sylas de soporte"]},
+     "pie": "Sylas, con los grilletes recién estrenados."},
+
+    {"angulo": "a5", "peso": "grande", "formato": "crónica deportiva", "hilo": "el-rincon-del-viciado",
+     "seccion": "DEPORTES",
+     "headline": "El jueves que no se rompió",
+     "subtitulo": "Cinco del grupo, dos Flex, dos victorias y dos maldiciones absueltas en hora y media.",
+     "body": "La costumbre dice que los jueves la Flex del grupo arranca antes de las ocho y se rompe en la segunda. Ayer arrancó a las nueve menos doce, y lo único que se rompió fueron dos maldiciones.\n\nLa primera, la de Corki, el campeón que el Sindicato le denunció a Fr4nux en noviembre tras seis derrotas de seis. Lo sacó, firmó un triple y ganó. En la segunda, el Barón de la Moneda cogió a Diana, la campeona que enterró con diecisiete muertes en su estreno, y la llevó a la victoria abriendo él la cuenta de muertos de la partida. Diana no ha retirado la denuncia. Dice que quiere verlo dos veces.\n\nGiroroo sostuvo las dos desde la jungla con tres barones en dos partidas, y RDV Canyon, el mismo que colecciona muertes cuando juega solo, murió una vez en sesenta y nueve minutos. Con cuatro amigos mirando, el Locutor es inmortal.\n\nEl único que no se enteró de la fiesta fue TheTrevur, el peor del grupo en las dos. Con Tahm Kench terminó doscientos trece súbditos por detrás de una Illaoi y con más de seis mil piezas de oro de desventaja. El Gran Maestre del Cangrejo, sin Urgot, es un señor con pinzas.\n\nDos de dos. La ACE League sigue sin calendario, pero la plantilla ya ha encontrado la fórmula: que no juegue nadie solo.",
+     "imagen": "biblioteca/escudo-rincon-del-viciado.png",
+     "pie": "El escudo del Rincón del Viciado, por fin con algo que celebrar un jueves."},
+
+    {"angulo": "a24", "peso": "mediana", "formato": "boletín médico", "hilo": "la-ronda-del-cangrejo",
+     "seccion": "SALUD", "player": "thetrevur",
+     "headline": "Sano para la Flex, en coma para el reto",
+     "body": "Parte de los Laboratorios de Zaun, emitido a primera hora. El paciente TheTrevur ingresó dos veces en la Grieta con el grupo y salió con dos victorias, lo cual no le libra del parte. Con Cho'Gath encajó el 36,8 % del daño que recibió su equipo, entregó el primer muerto de la partida con dos minutos y pico en el reloj y cayó cuatro veces en el mismo sitio. Con Tahm Kench repitió dosis: más de un tercio de los golpes, para él. El doctor Humoverde describe el cuadro como «un saco de boxeo con buena actitud».\n\nLo preocupante no es el cuerpo, es la otra cuenta. La que compite en el reto lleva dieciocho partidas en cuarenta y un días, anoche no se movió y necesita treinta y dos más en doce días para llegar al mínimo. Los Laboratorios la mantienen en coma inducido.\n\nPronóstico reservado. El Teemo de Guardia ha pedido que le avisen si despierta.",
+     "meme": {"plantilla": "fine", "lineas": ["Cuenta del reto: dieciocho partidas, faltan treinta y dos", "Esta noche, Flex con los amigos"]},
+     "pie": "El farolillo rojo, tranquilo como un cangrejo en una olla."},
+
+    {"angulo": "a27", "peso": "mediana", "formato": "ranking", "seccion": "EL FARO DE LA ESPERANZA",
+     "player": "giroroo",
+     "headline": "Todo lo que había en el mapa, por orden de llegada",
+     "body": "El mejor del día según el robot: cuatro de cuatro y un KDA de 10,50. Los Centinelas de la Luz han hecho inventario de lo que Giroroo se llevó de la Grieta, porque alguien tenía que hacerlo.\n\n1. Cinco barones Nashor en tres partidas. Nashor ha pedido una orden de alejamiento.\n2. Once dragones. Los once murieron sin saber para qué.\n3. Siete larvas del Vacío, cuatro de ellas antes de que abrieran las panaderías.\n4. Dos heraldos, de propina.\n5. Una partida entera con Kayn terminada a las ocho menos veinte de la mañana, que es cuando la gente normal busca las llaves.\n6. Lo único que no se llevó: los cien puntos que su otra cuenta, 飛 べ, perdió en cinco partidas para bajar de Esmeralda II a Esmeralda III.\n\nEsa cuenta también es suya. Pero esto es el Faro, y aquí solo se cuenta lo que alumbra.",
+     "pie": "Kayn, a la hora del desayuno."},
+
+    {"angulo": null, "peso": "mediana", "formato": "fe de erratas", "hilo": "carry-not-found",
+     "seccion": "SOLOQ CHALLENGE", "player": "fr4nux",
+     "headline": "Donde dice treinta y tres",
+     "body": "En la edición de ayer, este periódico publicó que a Fr4nux le faltaban treinta y tres puntos para la Esmeralda que prometió en el reto. Era cierto a esa hora. Anoche ganó una, subió a Platino I con 91 y se quedó a nueve puntos: una victoria más y el Tirador sin Pólvora habría cumplido.\n\nDonde decía «a treinta y tres», debe decir «a cuarenta y uno». Fr4nux perdió las dos siguientes, dieciséis puntos cada una, y hoy está más lejos que ayer. El Instituto Hextech, que lleva semanas buscando su daño, aclara que esta vez el problema no fue el daño. Fue no saber parar con nueve puntos de margen.\n\nEl Rincón lamenta el error. Fr4nux, suponemos, también.",
+     "stat": "9", "stat_label": "puntos de Esmeralda, antes de perder dos"},
+
+    {"angulo": null, "peso": "mediana", "formato": "parte policial", "hilo": "la-guerra-de-los-periodicos",
+     "seccion": "SUCESOS",
+     "headline": "Se busca expediente con subrayado rojo",
+     "body": "Atestado de la Comisaría de Piltover sobre los hechos ocurridos anoche en la redacción. A las 23:40, la fiscal Lucrecia Hexwick deja sobre su mesa un expediente de doce folios con una conclusión subrayada en rojo: el director, Don Evaristo Plumanegra, protege a Barbanegra porque Barbanegra le lleva las apuestas. Cada portada que el director elige, la apuesta en la Lonja; Barbanegra la anota, la cobra y guarda los resguardos. Despedirle sería publicar los resguardos.\n\nA las 23:55 la fiscal vuelve del café y el expediente ya no está. A las 00:15, La Gaceta de Noxus saca una edición extraordinaria con los doce folios, subrayado rojo incluido.\n\nCobretuerca ha tomado declaración a toda la redacción. El becario Candil jura, por tercera vez, que no fue él. Madame Niebla asegura que lo vio venir, aunque no consta por escrito. El director no ha declarado: estaba en la Lonja.\n\nEste periódico confirma una exclusiva que ya no es suya."},
+
+    {"angulo": "a9", "peso": "mediana", "formato": "crónica", "hilo": "el-regreso-del-fantasma",
+     "seccion": "EL FARO DE LA ESPERANZA", "player": "ipredatorz", "campeon": "Xayah",
+     "headline": "La Xayah vuelve, por las malas",
+     "body": "La Xayah que hace dos días le dio la espalda al Fantasma volvió anoche a su lado. Tres partidas, tres victorias y treinta muertes. En la última, cuarenta y un minutos contra una Vayne, iPredatoRz firmó un triple y doce asesinatos; también murió catorce veces. Los Centinelas de la Luz lo cuentan como victoria, que es lo que dice el marcador, y no como lo que fue: un hombre que se levantaba del suelo cada tres minutos para volver a caer encima del rival.\n\nLa segunda tampoco fue un paseo: diez muertes, el 22,3 % del oro de su equipo y el 15,4 % del daño. Cobró como un tirador y devolvió como un soporte. Ganó igual.\n\nEn el reto, una victoria y trece puntos: Esmeralda IV con veintiocho, a 372 de su Diamante. El Fantasma ya no es invisible.\n\nAhora se le ve morir.",
+     "pie": "Xayah, de vuelta y con los mismos agujeros."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "hilo": "cinco-puntos-y-catorce-dias",
+     "seccion": "SOLOQ CHALLENGE", "player": "wolf",
+     "headline": "Subir sin jugar",
+     "body": "Wôlf, que se apuntó al reto diciendo «Hola», jugó una partida anoche, la perdió y se deja quince puntos: Esmeralda I con dos. GSJoseador no jugó y sube al segundo puesto. El podio queda en Dierophant con 62, GSJoseador con 5 y Wôlf con 2. Quedan doce días y nadie quiere ser el primero en tocar la cuenta."},
+
+    {"angulo": "a23", "peso": "breve", "formato": "breve", "seccion": "COMUNICACIÓN", "player": "grangalax",
+     "headline": "Setenta y un avisos y una muerte",
+     "body": "En la Miss Fortune 23/1/6, grangalax mandó 71 pings, la cifra más alta del grupo en una sola partida en todo el día. Radio Zaun ha escuchado la grabación entera. Avisó de todo. De su única muerte, no."},
+
+    {"angulo": "a35", "peso": "breve", "formato": "breve", "hilo": "el-ezreal-de-acogida",
+     "seccion": "CIENCIA", "player": "fr4nux",
+     "headline": "Ezreal, a oscuras en su tercera casa",
+     "body": "La Academia de Piltover ha medido la visión del Ezreal de Fr4nux: tres puntos en treinta y un minutos y cuatro guardianes. Perdió en el centro ante un Akshan 13/3/10. Ezreal, que ya pasó por las manos de iPredatoRz y del Barón, pide volver al centro de acogida. Con linterna."},
+
+    {"angulo": "a6", "peso": "breve", "formato": "breve", "seccion": "SUCESOS", "player": "rdv-canyon",
+     "headline": "Taric se abona a la baldosa",
+     "body": "A las tres de la tarde, RDV Canyon ganó con Taric sin matar a nadie y muriendo diez veces, cuatro en el mismo punto del mapa. La Comisaría ha dejado de poner cinta en esa baldosa. Ahora ha puesto un banco."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "hilo": "la-portada-en-apuestas",
+     "seccion": "POLÍTICA",
+     "headline": "Tercera portada cambiada",
+     "body": "El robot proponía hoy las 109 muertes del Locutor. La redacción ha preferido al Barón. Es la tercera portada seguida que se cambia a espaldas del director. Barbanegra, que desde las doce y cuarto ya no tiene nada que esconder, ha apuntado la apuesta perdida en la pizarra de la Lonja con tiza nueva."}
+  ],
+  "tiempo": [
+    {"jugador": "rdv-canyon", "texto": "Niebla cerrada sobre el carril inferior: cuarenta y ocho minutos de gris repartidos en quince partidas. Despeja solo cuando juega acompañado."},
+    {"jugador": "grangalax", "texto": "Doce minutos de gris, ninguno con Miss Fortune. Nubes de evolución sobre la cuenta del reto."},
+    {"jugador": "ipredatorz", "texto": "Trece minutos de gris y tres victorias: chubascos de muerte con final soleado. Se esperan más chubascos."},
+    {"jugador": "thetrevur", "texto": "Seis minutos y medio de gris en la Flex. Sobre la cuenta del reto, calma chicha: no se mueve ni una hoja."},
+    {"jugador": "fr4nux", "texto": "Cinco minutos y medio de gris. Visibilidad nula en el centro con Ezreal: tres puntos de visión. Lleve linterna."},
+    {"jugador": "giroroo", "texto": "Tres minutos y medio de gris en cuatro partidas. Cielo despejado en la principal; borrasca de cien puntos en la otra cuenta."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "Cinco de cinco en las partidas del periódico, con una Miss Fortune de estreno 23/1/6 (39,5 % del daño, una muerte) tras 232 partidas; en la cuenta del reto pierde la única, baja a Esmeralda IV con 29 y Maestro queda a 771.", "protagonistas": ["grangalax"]},
+      {"id": "las-dos-frecuencias", "accion": "avanzar", "estado": "escalando", "resumen": "Quince partidas y 109 muertes: una sola en dos Flex con el grupo (69 minutos) y el resto en solitario; cierra estrenando Sylas de soporte, 0–3 y 27 muertes, la primera ante un Blitzcrank 2/3/28. En el reto, una victoria y +30.", "protagonistas": ["rdv-canyon"]},
+      {"id": "el-rincon-del-viciado", "accion": "avanzar", "estado": "escalando", "resumen": "La plantilla juega dos Flex de cinco un jueves y gana las dos: Fr4nux gana con el Corki denunciado y el Barón con la Diana de su primera maldición; TheTrevur, el peor en las dos.", "protagonistas": ["fr4nux", "giroroo", "grangalax", "rdv-canyon", "thetrevur"]},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "estado": "escalando", "resumen": "TheTrevur juega dos Flex con el grupo (Cho'Gath y Tahm Kench, saco de golpes en ambas) pero no toca la cuenta del reto: dieciocho partidas el día 41, le faltan 32 en doce días.", "protagonistas": ["thetrevur"]},
+      {"id": "carry-not-found", "accion": "avanzar", "estado": "escalando", "resumen": "Fr4nux llega a Platino I con 91, a nueve puntos de su Esmeralda, y pierde las dos siguientes: se queda a 41. Además, un Ezreal con tres de visión perdido en el centro.", "protagonistas": ["fr4nux"]},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "estado": "escalando", "resumen": "Desaparece de la mesa de la fiscal Hexwick el expediente que explica por qué el director protege a Barbanegra (le lleva las apuestas) y la Gaceta lo publica en una edición extraordinaria a las 00:15. El Rincón confirma la exclusiva robada."},
+      {"id": "la-portada-en-apuestas", "accion": "avanzar", "estado": "escalando", "resumen": "Se sabe por qué el director protege a Barbanegra: es su corredor de apuestas y guarda los resguardos de cada portada apostada. La redacción cambia la tercera portada seguida (las 109 muertes del Locutor por el Barón). Sigue sin saberse quién paga a los que las cambian."},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "estado": "escalando", "resumen": "La Xayah vuelve con iPredatoRz: 3–0 con treinta muertes, un triple en una partida de catorce muertes; en el reto, +13 y Esmeralda IV con 28.", "protagonistas": ["ipredatorz"]},
+      {"id": "cinco-puntos-y-catorce-dias", "accion": "avanzar", "estado": "escalando", "resumen": "Wôlf pierde la única y cae a Esmeralda I con 2; GSJoseador sube al segundo sin jugar. Podio: Dierophant 62, GSJoseador 5, Wôlf 2, con doce días por delante.", "protagonistas": ["dierophant", "gsjoseador", "wolf"]},
+      {"id": "el-ezreal-de-acogida", "accion": "avanzar", "estado": "escalando", "resumen": "Ezreal pasa a manos de Fr4nux: tres de visión en 31 minutos y derrota en el centro ante un Akshan 13/3/10. Tercera casa, tercera desgracia.", "protagonistas": ["fr4nux"]},
+      {"id": "el-sindicato-cambia-de-bando", "accion": "avanzar", "estado": "escalando", "resumen": "Blitzcrank aparece de rival del Locutor el día que este estrena Sylas: 2/3/28 contra un Sylas 1/12/5. Sylas denuncia."}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "el Barón a fondo perdido", "arco": {"tipo": "en pausa", "texto": "Cinco de cinco y una Miss Fortune 23/1/6 donde no puntúa; en la cuenta del reto pierde la única y Maestro se aleja a 771. La moneda elige dónde caer."}},
+      "rdv-canyon": {"apodo": "el inmortal con testigos", "maldicion": "Sylas: 0–3 en su estreno de soporte, veintisiete muertes en sesenta y ocho minutos", "arco": {"tipo": "caída", "texto": "Una muerte en dos Flex con el grupo y ciento ocho en trece SoloQ solo; cierra la noche estrenando Sylas de soporte."}},
+      "thetrevur": {"apodo": "el cangrejo de Flex"},
+      "giroroo": {"apodo": "el segador de las siete"},
+      "fr4nux": {"apodo": "el de los nueve puntos", "arco": {"tipo": "caída", "texto": "A nueve puntos de su Esmeralda, pierde dos seguidas y se queda a cuarenta y uno."}},
+      "ipredatorz": {"arco": {"tipo": "ascenso", "texto": "La Xayah vuelve: tres de tres muriendo treinta veces. El Fantasma ya no se esconde; se le ve morir."}}
+    },
+    "elenco": [
+      {"nombre": "Fiscal Lucrecia Hexwick", "estado": "Su expediente sobre las apuestas del director desapareció de su mesa y salió en la Gaceta a las doce y cuarto"},
+      {"nombre": "Barbanegra el Contable", "estado": "Descubierto como corredor de apuestas del director; apunta las portadas perdidas en la pizarra de la Lonja con tiza nueva"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Se sabe que apuesta cada portada en la Lonja de Barbanegra; no ha declarado porque estaba en la Lonja"},
+      {"nombre": "Madame Niebla", "estado": "Asegura que vio venir el robo del expediente; no consta por escrito"},
+      {"nombre": "Una Larva del Vacío", "cargo": "Columnista invitada", "institucion": "El Vacío", "rasgo": "Escribe en nombre de las siete hermanas que Giroroo se llevó antes de desayunar", "deseo": "Llegar viva a las ocho de la mañana"}
+    ],
+    "costumbres": ["Los jueves con Flex del grupo, los cinco entran a las nueve menos doce, ganan dos y a las diez y cuarto ya han terminado."],
+    "chistes": ["la moneda", "el Locutor de Radio Zaun", "el Ezreal de acogida", "la baldosa acordonada"],
+    "sindicato": [
+      {"campeon": "Sylas", "jugador": "rdv-canyon", "motivo": "Estrenado de soporte pasadas las once: tres derrotas y veintisiete muertes en sesenta y ocho minutos, la primera ante un Blitzcrank 2/3/28"},
+      {"campeon": "Ezreal", "jugador": "fr4nux", "motivo": "Tres puntos de visión en treinta y un minutos y derrota en el centro ante un Akshan 13/3/10"}
+    ]
+  },
+  "gaceta": {"titular": "¡CINCO DE CINCO Y EL RINCÓN SE LO COBRA EN PORTADA!", "cuerpo": "Fuentes de toda solvencia lo confirman: grangalax ganó ayer CINCO PARTIDAS DE CINCO, con una Miss Fortune que hizo casi el cuarenta por ciento del daño de su equipo muriendo UNA VEZ. ¿Y qué hace el Rincón? Ir a buscarle la única derrota en una cuenta comprada para seguir humillándole. ¡ENVIDIA DE REDACCIÓN!\n\nY que no presuman de exclusivas: el expediente de su propia fiscal lo publicamos nosotros a las doce y cuarto de la noche. El Rincón lo confirma hoy, con nuestra tinta todavía fresca.", "firma": "Valeria Puñoférreo"},
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 41: 82)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 82", "Mínimo de 50"], "filas": [
+       ["Saiko", "119", "+37", "Cumplido"], ["Wôlf", "99", "+17", "Cumplido"], ["Giroroo", "89", "+7", "Cumplido"],
+       ["Dierophant", "88", "+6", "Cumplido"], ["Fr4nux", "85", "+3", "Cumplido"], ["grangalax", "83", "+1", "Cumplido"],
+       ["iPredatoRz", "77", "−5", "Cumplido"], ["GSJoseador", "77", "−5", "Cumplido"], ["RDV Canyon", "53", "−29", "Cumplido"],
+       ["TheTrevur", "18", "−64", "Faltan 32"]]},
+     "pie": "TheTrevur jugó dos Flex con los amigos anoche. En el reto, ninguna."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Qué pesa más: las cinco victorias del Barón o la derrota que contaba?", "opciones": ["Las cinco", "La que contaba", "Ninguna: es la moneda"], "juicio": false},
+  "jurado_veredicto": "Votó un solo lector, anónimo, y eligió la frecuencia del Blitzcrank: 5–5. El jurado declara oficialmente que el Locutor de verdad es el que muere; el del 3–0 queda como rumor. El Locutor acató la sentencia sacando a Blitzcrank siete veces más al día siguiente.",
+  "manana": [
+    {"texto": "¿Toca TheTrevur la cuenta del reto? Le faltan 32 partidas en doce días."},
+    {"texto": "¿Vuelve RDV Canyon a sacar a Sylas de soporte, o el Sindicato se lo impide?"},
+    {"texto": "¿Recupera Fr4nux los nueve puntos que tuvo en la mano?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "No. Llegó a quedarse a nueve puntos con Platino I y 91, perdió las dos siguientes y hoy le faltan cuarenta y uno. Prometimos vigilarle; no prometimos que mereciera la pena."},
+    {"n": 2, "texto": "Sí, a las diez y media de la mañana, y lo ganó. Después sacó otros seis, siete Blitzcrank en el día, y terminó estrenando Sylas para morir contra uno."},
+    {"n": 3, "texto": "Saiko no jugó. Sigue cuarto en Esmeralda II con 82, que es la forma más cómoda de no recuperar un podio."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Te comerás más de un tercio de los golpes de tu equipo y alguien lo llamará victoria. Tu cuenta del reto sigue esperándote, como las setas."},
+    {"signo": "Jungla", "texto": "Te llevarás todos los barones del mapa antes de desayunar. Tu otra cuenta pagará la factura."},
+    {"signo": "Mid", "texto": "Cara, cara, cara, cara, cara. Cuando por fin importe, cruz."},
+    {"signo": "Tirador", "texto": "Hoy harás daño. Te faltarán nueve puntos para que alguien lo recuerde."},
+    {"signo": "Soporte", "texto": "Con amigos, inmortal. Solo y a medianoche, Sylas. Elige bien la compañía."}
+  ],
+  "columna": {"titulo": "Siete de nosotras antes de desayunar", "autor": "Una Larva del Vacío", "cuerpo": [
+    "Somos las larvas del Vacío. Salimos a la Grieta temprano, sin hacer ruido, para que alguien con prisa no nos vea. Ayer, a las siete y veinticinco, nos vio Giroroo.",
+    "Se llevó a siete de nosotras en dos partidas. Y no paró ahí: dragones, heraldos, dos barones con Kayn a la hora en que los demás todavía buscan las zapatillas. Por la noche volvió con Vi y con Lee Sin a terminar el trabajo.",
+    "Lo que más nos duele no es morir. Es que su otra cuenta, la de los caracteres que nadie sabe pronunciar, perdió cien puntos ese mismo día. Nos mató a todas para compensar algo que no tenía arreglo.",
+    "Mañana saldremos otra vez a las siete. Por si acaso, iremos a buscarle a la cuenta que pierde."
+  ]},
+  "especial": null,
+  "frase": "Ganar donde no mira nadie también es una forma de esconderse.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}
