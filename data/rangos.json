@@ -18298,19 +18298,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": true,
-      "solo": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 23,
-        "wins": 74,
-        "losses": 71
-      },
       "flex": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 1,
         "wins": 79,
         "losses": 65
+      },
+      "solo": {
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 23,
+        "wins": 74,
+        "losses": 71
       }
     },
     "wôlf172#1075": {
@@ -18328,9 +18328,9 @@
       "solo": {
         "tier": "PLATINUM",
         "rank": "I",
-        "lp": 31,
-        "wins": 174,
-        "losses": 174
+        "lp": 27,
+        "wins": 175,
+        "losses": 175
       }
     },
     "fr4nux#euw": {
@@ -18398,19 +18398,19 @@
       "slug": "ipredatorz",
       "alias": "iPredatoRz",
       "principal": true,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 52,
-        "wins": 187,
-        "losses": 172
-      },
       "flex": {
         "tier": "GOLD",
         "rank": "II",
         "lp": 68,
         "wins": 92,
         "losses": 102
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 10,
+        "wins": 187,
+        "losses": 175
       }
     },
     "sunraku#998": {
@@ -18418,19 +18418,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "II",
-        "lp": 55,
-        "wins": 42,
-        "losses": 35
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "III",
         "lp": 50,
         "wins": 41,
         "losses": 28
+      },
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 55,
+        "wins": 42,
+        "losses": 35
       }
     },
     "rdv canyon#rdv": {
@@ -18498,19 +18498,19 @@
       "slug": "gsjoseador",
       "alias": "GSJoseador",
       "principal": false,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "IV",
-        "lp": 30,
-        "wins": 193,
-        "losses": 194
-      },
       "flex": {
         "tier": "SILVER",
         "rank": "I",
         "lp": 63,
         "wins": 6,
         "losses": 5
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "IV",
+        "lp": 28,
+        "wins": 194,
+        "losses": 195
       }
     },
     "crak172#euw": {
@@ -18618,19 +18618,19 @@
       "slug": "rdv-canyon",
       "alias": "RDV Canyon",
       "principal": false,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "II",
-        "lp": 57,
-        "wins": 119,
-        "losses": 114
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "IV",
         "lp": 1,
         "wins": 15,
         "losses": 11
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 34,
+        "wins": 119,
+        "losses": 115
       }
     }
   }
