@@ -18643,9 +18643,9 @@
       "solo": {
         "tier": "GOLD",
         "rank": "II",
-        "lp": 40,
-        "wins": 296,
-        "losses": 287
+        "lp": 44,
+        "wins": 297,
+        "losses": 288
       },
       "flex": {
         "tier": "SILVER",
@@ -18680,19 +18680,19 @@
       "slug": "wolf",
       "alias": "Wôlf",
       "principal": true,
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "I",
-        "lp": 46,
-        "wins": 176,
-        "losses": 175
-      },
       "flex": {
         "tier": "EMERALD",
         "rank": "III",
         "lp": 18,
         "wins": 75,
         "losses": 69
+      },
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "I",
+        "lp": 4,
+        "wins": 176,
+        "losses": 177
       }
     },
     "fr4nux#euw": {
@@ -18750,9 +18750,9 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "III",
-        "lp": 66,
+        "lp": 44,
         "wins": 102,
-        "losses": 112
+        "losses": 113
       }
     },
     "ipredatorz#euw": {
@@ -18763,8 +18763,8 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
-        "lp": 10,
-        "wins": 187,
+        "lp": 48,
+        "wins": 189,
         "losses": 175
       },
       "flex": {
@@ -18780,19 +18780,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "II",
-        "lp": 55,
-        "wins": 42,
-        "losses": 35
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "III",
         "lp": 50,
         "wins": 41,
         "losses": 28
+      },
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 55,
+        "wins": 42,
+        "losses": 35
       }
     },
     "rdv canyon#rdv": {
@@ -18821,11 +18821,11 @@
       "alias": "Giroroo",
       "principal": true,
       "solo": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 18,
-        "wins": 82,
-        "losses": 77
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 50,
+        "wins": 83,
+        "losses": 81
       },
       "flex": {
         "tier": "PLATINUM",
@@ -18851,8 +18851,8 @@
         "tier": "EMERALD",
         "rank": "III",
         "lp": 39,
-        "wins": 238,
-        "losses": 213
+        "wins": 239,
+        "losses": 214
       }
     },
     "killuasatoru#6257": {
