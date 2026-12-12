@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797094556211,
+ "actualizado": 1797095694616,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -18,6 +18,18 @@
  "clasificacion": [
   {
    "puesto": 1,
+   "nombre": "Dierophant",
+   "apodo": "Intilteable",
+   "riot_id": "smilesdeath#6859",
+   "liga": "Esmeralda I · 82 LP",
+   "lp_hoy": 20,
+   "partidas": 90,
+   "victorias": 51,
+   "derrotas": 39,
+   "racha": 1
+  },
+  {
+   "puesto": 2,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
@@ -29,28 +41,16 @@
    "racha": 1
   },
   {
-   "puesto": 2,
-   "nombre": "Dierophant",
-   "apodo": "Intilteable",
-   "riot_id": "smilesdeath#6859",
-   "liga": "Esmeralda I · 52 LP",
-   "lp_hoy": -10,
-   "partidas": 89,
-   "victorias": 50,
-   "derrotas": 39,
-   "racha": -2
-  },
-  {
    "puesto": 3,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda I · 2 LP",
-   "lp_hoy": 0,
-   "partidas": 99,
+   "liga": "Esmeralda II · 86 LP",
+   "lp_hoy": -16,
+   "partidas": 100,
    "victorias": 52,
-   "derrotas": 47,
-   "racha": -2
+   "derrotas": 48,
+   "racha": -3
   },
   {
    "puesto": 4,
@@ -69,12 +69,12 @@
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
-   "liga": "Esmeralda IV · 54 LP",
-   "lp_hoy": 26,
-   "partidas": 78,
+   "liga": "Esmeralda IV · 40 LP",
+   "lp_hoy": 12,
+   "partidas": 79,
    "victorias": 38,
-   "derrotas": 40,
-   "racha": 1
+   "derrotas": 41,
+   "racha": -1
   },
   {
    "puesto": 6,
