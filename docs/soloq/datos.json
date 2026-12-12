@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797079841706,
+ "actualizado": 1797081535056,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -33,12 +33,12 @@
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda I · 25 LP",
-   "lp_hoy": 20,
-   "partidas": 79,
-   "victorias": 45,
+   "liga": "Esmeralda I · 55 LP",
+   "lp_hoy": 50,
+   "partidas": 80,
+   "victorias": 46,
    "derrotas": 34,
-   "racha": -1
+   "racha": 1
   },
   {
    "puesto": 3,
@@ -129,12 +129,12 @@
    "nombre": "TheTrevur",
    "apodo": "Urgod",
    "riot_id": "Grred#6577",
-   "liga": "Oro I · 25 LP",
-   "lp_hoy": 60,
-   "partidas": 22,
-   "victorias": 14,
+   "liga": "Oro I · 55 LP",
+   "lp_hoy": 90,
+   "partidas": 23,
+   "victorias": 15,
    "derrotas": 8,
-   "racha": 2
+   "racha": 3
   }
  ]
 }
