@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797082657670,
+ "actualizado": 1797083800860,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -83,10 +83,10 @@
    "riot_id": "nandaris#6071",
    "liga": "Esmeralda IV · 0 LP",
    "lp_hoy": -12,
-   "partidas": 85,
+   "partidas": 86,
    "victorias": 39,
-   "derrotas": 46,
-   "racha": -3
+   "derrotas": 47,
+   "racha": -4
   },
   {
    "puesto": 7,
