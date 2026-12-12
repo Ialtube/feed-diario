@@ -1,0 +1,161 @@
+{
+  "piezas": [
+    {"angulo": "a3", "peso": "grande", "portada": true, "formato": "noticia", "hilo": "la-resaca-del-segador", "seccion": "DEPORTES",
+     "headline": "El segador de las siete madruga para perder",
+     "subtitulo": "Giroroo, invicto el jueves, abre el viernes a las 07:40 y no encuentra la salida en cinco partidas de jungla.",
+     "body": "El jueves Giroroo era el hombre del día: cuatro victorias, ocho muertes en total y una Larva del Vacío firmando en este periódico la columna de las siete hermanas que se llevó antes de desayunar. El viernes volvió a poner el despertador. A las 07:40 ya estaba en la jungla con Kayn. A las ocho y veinte, con la primera derrota todavía caliente, se sentó a por la segunda.\n\nLas larvas, esta vez, desayunaron tranquilas. El Udyr de la primera partida acabó 10/4/9. Kayn se llevó dos dragones y el 21,7 % del oro de su equipo para devolver el 11,5 % del daño: cobró como titular y pegó como suplente.\n\nPor la tarde cambió de campeón como quien cambia la bombilla esperando que el problema sea la bombilla. Lillia, otra vez Kayn, Cho'Gath. Un Sion 11/1/10 en la cuarta. Un Dr. Mundo en la quinta, que fue también la más corta: veintidós minutos, siete muertes, y a las siete y cuarto de la tarde el segador de las siete ya podía irse a cenar.\n\nTreinta y cuatro muertes en un día. Ninguna partida en la cuenta del reto, que es lo único que le salió bien.\n\nCinco de cinco. Pero al revés.",
+     "meme": {"campeon": "Kayn", "aspecto": 9, "lineas": ["Aspecto de prestigio", "Jungla de saldo"]},
+     "pie": "Rhaast, en la foto, ya ha pedido el traslado a otra mano."},
+
+    {"angulo": "a1", "peso": "grande", "formato": "comunicado oficial", "hilo": "la-portada-en-apuestas", "seccion": "ECONOMÍA", "player": "grangalax",
+     "headline": "La Lonja retira la calificación al carril central del Barón",
+     "subtitulo": "Barbanegra el Contable declara activo tóxico una Akali que perdió su calle ante un Xerath que juega sin moverse.",
+     "body": "COMUNICADO DE LA LONJA DE CORONAS. La correduría de Barbanegra el Contable informa a sus inversores de que el carril central de grangalax deja de cotizar con efecto inmediato. El jueves, el Barón cerró cinco de cinco con una Miss Fortune de veintitrés asesinatos. El viernes, a las tres de la tarde, se puso Akali contra un Xerath y acabó 1/7/8. El Xerath, 14/1/8. La calle se cerró con 4.518 de oro de diferencia a favor de un mago que dispara desde lejos y corre mal.\n\nLa Lonja recuerda a sus clientes que para perder esa cifra contra un Xerath hay que ir a buscarlo, morir, volver y repetir. Los analistas de la casa lo han contado siete veces. Para que conste, el Xerath es el campeón con el que GSJoseador escala en el reto: el Barón ha perdido su calle contra los deberes de un amigo.\n\nPor todo ello, la correduría congela las apuestas a favor del Barón también en la cuenta del reto, donde perdió la única que jugó, diecisiete puntos y el sexto puesto.\n\nNota interna, publicada por error: en la pizarra de la Lonja ya pone «cuarta». El robot había dejado preparada la portada del Locutor y la redacción la ha vuelto a cambiar. La fiscal Hexwick ha fotografiado la pizarra y, al fondo de la foto, sale un becario de los Centinelas guardándose un resguardo en la túnica.\n\nLa Lonja no hace comentarios. La Lonja cobra.",
+     "campeon": "Xerath", "pie": "El Xerath, en el centro, sin haberse movido todavía."},
+
+    {"angulo": "a12", "peso": "mediana", "formato": "nota de prensa", "hilo": "la-moneda", "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "Ahri, invicta en los duelos y enterrada en la partida",
+     "subtitulo": "Dos horas después del Xerath, el Barón sale a vengarse de uno en uno.",
+     "body": "NOTA DE PRENSA DE LOS CENTINELAS DE LA LUZ. Dos horas después del Xerath, el Barón se puso Ahri y salió a buscar venganza de uno en uno. La encontró seis veces: seis asesinatos en solitario, catorce en total, el 24,3 % del daño de su equipo y la primera calle ganada del día, contra una Annie.\n\nLos Centinelas lo celebran con la sobriedad debida: fueron cuarenta y un minutos, catorce muertes y nueve minutos en gris, que en esta casa es lo que tarda en perderse un Barón Nashor.\n\nDerrota. Ganó todas las peleas que eligió y ninguna de las que importaban.",
+     "meme": {"plantilla": "harold", "lineas": ["Seis duelos ganados en solitario", "Derrota"]}},
+
+    {"angulo": "a16", "peso": "mediana", "formato": "perfil", "hilo": "el-regreso-del-fantasma", "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "Tres derrotas con la mejor nota",
+     "subtitulo": "iPredatoRz cierra el viernes sin ganar ninguna y con la mejor nota del grupo, que es exactamente lo que parece.",
+     "body": "Hay días en que el que mejor juega del grupo pierde las tres. Este es uno, y el Hermano Venda, que ya no pide milagros, ha tenido que subir al Faro a iPredatoRz con un 0–3 en la mano.\n\nLa primera Xayah fue una exhibición: 12/6/9, el 30,5 % del daño de su equipo y 3.479 de oro más que la Miss Fortune de enfrente. También fueron cincuenta y siete pings, que no ganan partidas pero dejan muy claro a quién hay que culpar. La tercera, otra Xayah con cuatro duelos en solitario. En medio, una Tristana 3/10/5 que perdió su calle contra una Xayah rival.\n\nLa única Xayah que ganó el viernes fue la del otro equipo."},
+
+    {"angulo": "a5", "peso": "mediana", "formato": "juicio", "hilo": "el-sindicato-cambia-de-bando", "seccion": "SUCESOS",
+     "headline": "Sylas pide una orden de alejamiento",
+     "body": "Vista rápida en el Tribunal de Piltover. La fiscal Hexwick acusa a RDV Canyon de reincidencia: el jueves estrenó a Sylas de soporte y lo perdió tres veces; el viernes, pasada la una y media de la tarde, lo volvió a sacar. Murió en el minuto dos, en el tres, en el cinco y en el siete. Tres de sus doce muertes, en el mismo sitio: el rival ya no tenía ni que buscarlo.\n\nEl abogado Leguleyo alega que su cliente iba ganando en visión, y es verdad. El Rell de su calle acabó 1/4/20 y ganó la partida.\n\nSylas, que rompió las cadenas de Demacia para esto, suma 0–4 en la hemeroteca y ha pedido al Sindicato que se las vuelvan a poner. El Locutor encadena cinco derrotas en dos días.",
+     "campeon": "Sylas", "meme_arriba": "Rompí las cadenas de Demacia", "meme_abajo": "Devolvedme las cadenas"},
+
+    {"angulo": "a11", "peso": "mediana", "formato": "noticia", "seccion": "COMUNICACIÓN", "player": "wolf",
+     "headline": "Wôlf descubre el silencio",
+     "body": "Sesenta y siete partidas en la hemeroteca y ni un Talon. El viernes Wôlf lo estrenó en la jungla, murió diez veces ante una Shyvana 12/6/13 y, como no quedó convencido, lo volvió a sacar media hora después: 3/7/0, ni una asistencia, y presente en el 18,8 % de los asesinatos de su equipo. Entre las dos partidas, cuarenta y nueve pings.\n\nDespués cambió de calle, de campeón y de idioma. Vayne en el top, veintiún minutos, victoria contra un Ornn. Pings: dos.\n\nRadio Zaun estudia el caso. La primera hipótesis es que, para ganar, Wôlf tiene que callarse. La segunda es la misma."},
+
+    {"angulo": "a13", "peso": "mediana", "formato": "boletín médico", "hilo": "el-intercambio-de-maldiciones", "seccion": "SALUD",
+     "headline": "Alta médica con nueve muertes",
+     "body": "PARTE DE LOS LABORATORIOS DE ZAUN. Paciente: GSJoseador, con Zaahen, el campeón que estrenó hace unos días, perdió dos veces en la misma baldosa y acabó prestándole al Barón. Ingresa a las once menos dos de la noche. Pierde la calle contra un Yone por 3.385 de oro, se traga el 29,3 % del daño que recibe su equipo y muere nueve veces, cuatro en el mismo sitio.\n\nEvolución: favorable. El equipo gana. El doctor Humoverde firma el alta sin entender nada y factura las nueve autopsias igual.\n\nRecaída a medianoche: la Gwen que el Barón jubiló invicta tras su pentakill cae en sus manos. Doce muertes, un Barón Nashor y derrota ante un Jax 14/6/6. Pronóstico: el intercambio de maldiciones sigue abierto, y GSJoseador acaba de quedarse con las dos."},
+
+    {"angulo": "a44", "peso": "mediana", "formato": "ranking", "hilo": "el-reto-de-las-cuentas-nuevas", "seccion": "SOLOQ CHALLENGE",
+     "headline": "El farolillo rojo enciende la cuenta, por fin",
+     "body": "Día 42 del reto, once por delante. Lo que se movió el viernes, de arriba abajo:\n\n1. El podio, quieto: Dierophant, GSJoseador y Wôlf no tocaron sus cuentas. Nadie pierde puntos si nadie juega, la estrategia más sólida vista en este certamen. 2. iPredatoRz sube al quinto sin jugar, porque el que tenía delante sí jugó. 3. Ese era grangalax: una derrota, diecisiete puntos menos y al sexto. Le pidió Maestro al reto y el reto le va devolviendo el cambio. 4. Saiko pierde la única y se queda en Esmeralda II con 66.\n\n5. TheTrevur, el farolillo, vuelve a la cuenta después de la Flex del jueves: una ganada, una perdida, veinte partidas. Para el mínimo de cincuenta le faltan treinta en once días, y el Teemo de Guardia ya ha empezado a regar las setas."},
+
+    {"angulo": "a35", "peso": "breve", "formato": "breve", "seccion": "CIENCIA",
+     "headline": "Dos guardianes",
+     "body": "Veintinueve minutos de Kayn en la jungla, dos guardianes y diez de visión. La Academia de Piltover confirma que Giroroo encontró a los rivales igualmente, por el método de entrar y morir."},
+
+    {"angulo": "a14", "peso": "breve", "formato": "breve", "seccion": "ECONOMÍA",
+     "headline": "Sueldo de titular",
+     "body": "El Kayn de las 07:40 se quedó con el 21,7 % del oro de su equipo y devolvió el 11,5 % del daño. En cualquier otra empresa a eso lo llaman consejo de administración."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "fr4nux", "hilo": "carry-not-found",
+     "headline": "A cinco, y luego a diez",
+     "body": "Fr4nux juega cinco en el reto, gana tres y llega a Platino I con 95: a cinco puntos de su Esmeralda. Amanece con 90, cinco más abajo sin partida que lo explique. El daño apareció en Platino. La Esmeralda, de momento, no."},
+
+    {"angulo": "a54", "peso": "breve", "formato": "breve", "seccion": "SOCIEDAD",
+     "headline": "Viernes, cada uno en su casa",
+     "body": "Los viernes no hay Flex, y este no fue la excepción: diecisiete partidas de SoloQ, cada uno en su casa y con su desgracia. Dos victorias. Fr4nux, Dierophant, TheTrevur y Saiko no salieron en la jornada, y no se perdieron nada."},
+
+    {"angulo": null, "peso": "breve", "formato": "breve", "seccion": "CIENCIA", "player": "rdv-canyon", "hilo": "las-dos-frecuencias",
+     "headline": "Lo vio todo",
+     "body": "A las once de la noche el Locutor volvió a Blitzcrank: sesenta y un guardianes, 113 de visión y once muertes, tres en el mismo sitio. Derrota ante un Thresh. Las vio venir todas."}
+  ],
+  "tiempo": [
+    {"jugador": "giroroo", "texto": "Despejado a las siete de la mañana y gris el resto del día: dieciséis minutos de pantalla muerta repartidos en cinco junglas. Madrugar no despeja nada."},
+    {"jugador": "grangalax", "texto": "Trece minutos de niebla sobre el centro, nueve de ellos con Ahri. Chubascos de Xerath por la tarde."},
+    {"jugador": "gsjoseador", "texto": "Trece minutos en gris, ocho a medianoche con Gwen. Baldosas resbaladizas en el top."},
+    {"jugador": "ipredatorz", "texto": "Doce minutos de niebla, casi seis con Tristana. Buena visibilidad para ver ganar al otro tirador."},
+    {"jugador": "wolf", "texto": "Diez minutos grises, seis con el primer Talon. Despeja con Vayne y los pings bajan a mínimos históricos."},
+    {"jugador": "rdv-canyon", "texto": "Diez minutos en gris y niebla fija en la misma esquina, tres veces por partida. Visibilidad excelente, para lo que sirve."}
+  ],
+  "canon": {
+    "hilos": [
+      {"accion": "abrir", "id": "la-resaca-del-segador", "titulo": "La resaca del segador", "estado": "abierto", "resumen": "Giroroo pasa del 4–0 del jueves al 0–5 del viernes: dos derrotas antes de las nueve de la mañana, treinta y cuatro muertes en cinco junglas y la cuenta del reto sin tocar.", "protagonistas": ["giroroo"]},
+      {"id": "la-portada-en-apuestas", "accion": "avanzar", "estado": "escalando", "resumen": "Cuarta portada cambiada (el Locutor por Giroroo). Hexwick fotografía la pizarra de la Lonja y, al fondo, sale el becario Tobías Candil guardándose un resguardo."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "estado": "escalando", "resumen": "La Gaceta presume de haber tenido el 0–5 de Giroroo antes de las ocho de la tarde del viernes y asegura tener el nombre de quien cobra los resguardos de las portadas."},
+      {"id": "la-moneda", "accion": "avanzar", "resumen": "Del 5–0 del jueves al 0–2 del viernes: Akali 1/7/8 ante un Xerath 14/1/8 (4.518 de oro abajo) y Ahri 14/14/12 con seis duelos ganados y derrota. En el reto, −17 y sexto puesto.", "protagonistas": ["grangalax"]},
+      {"id": "el-regreso-del-fantasma", "accion": "avanzar", "resumen": "0–3 siendo el que mejor juega del grupo: dos Xayah con más del 30 % del daño perdidas y una Tristana que pierde su calle contra una Xayah rival. Sube al quinto del reto sin jugar.", "protagonistas": ["ipredatorz"]},
+      {"id": "el-sindicato-cambia-de-bando", "accion": "avanzar", "resumen": "RDV Canyon vuelve a sacar a Sylas de soporte: cuatro muertes en los primeros siete minutos, 0–4 en la hemeroteca. Sylas pide que le devuelvan las cadenas.", "protagonistas": ["rdv-canyon"]},
+      {"id": "el-intercambio-de-maldiciones", "accion": "avanzar", "resumen": "El Zaahen vuelve a GSJoseador y gana pese a nueve muertes, cuatro en la misma baldosa; a medianoche le cae la Gwen jubilada del Barón y la pierde con doce muertes.", "protagonistas": ["gsjoseador", "grangalax"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 42: podio quieto; grangalax pierde y cae al sexto, iPredatoRz sube al quinto sin jugar; TheTrevur vuelve a la cuenta (1–1) y le faltan treinta para el mínimo."},
+      {"id": "carry-not-found", "accion": "avanzar", "resumen": "Fr4nux, 3–2 en el reto, llega a Platino I con 95, a cinco de Esmeralda, y amanece con 90 sin partida que lo explique.", "protagonistas": ["fr4nux"]},
+      {"id": "la-ronda-del-cangrejo", "accion": "avanzar", "resumen": "TheTrevur toca por fin la cuenta del reto: 1–1, veinte partidas, treinta por jugar en once días.", "protagonistas": ["thetrevur"]},
+      {"id": "las-dos-frecuencias", "accion": "avanzar", "resumen": "Sylas a mediodía y Blitzcrank a las once de la noche (sesenta y un guardianes, once muertes): cinco derrotas seguidas en dos días, ninguna en la cuenta del reto.", "protagonistas": ["rdv-canyon"]}
+    ],
+    "personajes": {
+      "giroroo": {"apodo": "el madrugador sin premio", "arco": {"tipo": "caída", "texto": "Del invicto de las siete larvas al 0–5 del viernes: la jungla también madruga, y él no ha tocado la cuenta del reto mientras se hunde en la otra."}},
+      "wolf": {"apodo": "el que gana callado", "maldicion": "Talon: estrenado y perdido dos veces seguidas, cuarenta y nueve pings entre las dos"},
+      "rdv-canyon": {"maldicion": "Sylas de soporte: 0–4 en la hemeroteca, cuatro muertes en los siete primeros minutos de la cuarta"}
+    },
+    "elenco": [
+      {"nombre": "Tobías Candil", "estado": "Sale al fondo de la foto que la fiscal Hexwick hizo a la pizarra de la Lonja, guardándose un resguardo en la túnica"},
+      {"nombre": "Barbanegra el Contable", "estado": "Ha escrito «cuarta» en la pizarra de la Lonja y retira la calificación al carril central del Barón"},
+      {"nombre": "Rhaast", "cargo": "Columnista invitado", "institucion": "La guadaña de Kayn", "rasgo": "Arma darkin que habla del jugador que la empuña como de un mal inquilino", "deseo": "Que lo empuñe alguien que gane, o al menos alguien que pierda rápido", "secreto": "Ha empezado a preferir a Lillia", "relacion": "Comparte despacho con la Larva del Vacío, que no le dirige la palabra"}
+    ],
+    "costumbres": ["Los viernes por la mañana Giroroo abre la jungla antes de las ocho, y a las nueve ya lleva dos partidas perdidas."],
+    "chistes": ["el segador de las siete", "el Locutor", "los viernes no hay Flex"],
+    "sindicato": [
+      {"campeon": "Sylas", "jugador": "rdv-canyon", "motivo": "Sacado otra vez de soporte un día después de su estreno: cuatro muertes en los siete primeros minutos y 0–4 en la hemeroteca"},
+      {"campeon": "Talon", "jugador": "wolf", "motivo": "Estrenado tras sesenta y siete partidas, perdido dos veces seguidas en una hora, la segunda 3/7/0"},
+      {"campeon": "Kayn", "jugador": "giroroo", "motivo": "Tres salidas en un día, tres derrotas, la primera a las 07:40 de la mañana"},
+      {"campeon": "Gwen", "jugador": "gsjoseador", "motivo": "Heredada invicta del Barón y perdida a medianoche con doce muertes"}
+    ]
+  },
+  "gaceta": {
+    "titular": "¡EL RINCÓN ESCONDE AL LOCUTOR Y SE ENSAÑA CON UN MADRUGADOR!",
+    "cuerpo": "Fuentes de toda solvencia confirman lo que esta casa ya tenía en imprenta el viernes antes de las ocho de la tarde: Giroroo perdió cinco partidas. ¡CINCO! ¿Y sabe el lector cuántas perdió en la cuenta del reto? NINGUNA. Mientras otros regalan puntos, él protege su plaza como un general de Noxus protege la frontera.\n\nEl robot del Rincón quería abrir con las muertes del Locutor. La redacción lo ha vuelto a tapar: CUARTA portada cambiada, y la pizarra de Barbanegra lo sabe mejor que nadie. ¿Quién cobra esos resguardos? La Gaceta tiene un nombre. El Rincón tiene una foto movida.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 42: 84)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 84", "Mínimo de 50"], "filas": [
+       ["Saiko", "120", "+36", "Cumplido"],
+       ["Wôlf", "99", "+15", "Cumplido"],
+       ["Fr4nux", "90", "+6", "Cumplido"],
+       ["Giroroo", "89", "+5", "Cumplido"],
+       ["Dierophant", "88", "+4", "Cumplido"],
+       ["grangalax", "84", "0", "Cumplido"],
+       ["iPredatoRz", "77", "−7", "Cumplido"],
+       ["GSJoseador", "77", "−7", "Cumplido"],
+       ["RDV Canyon", "53", "−31", "Cumplido"],
+       ["TheTrevur", "20", "−64", "Faltan 30"]]},
+     "pie": "TheTrevur jugó dos. Le faltan treinta y quedan once días: ni con Urgot sale la cuenta."}
+  ],
+  "jurado": {"pregunta": "¿Quién se lleva el peor viernes?", "opciones": ["Giroroo y sus cinco junglas", "El Locutor y su Sylas", "El Barón y su Xerath"], "juicio": false},
+  "manana": [
+    {"texto": "¿Rompe Giroroo el cero, o vuelve a madrugar para nada?"},
+    {"texto": "¿Juega Fr4nux los diez puntos que le faltan para Esmeralda?"},
+    {"texto": "¿Suma TheTrevur alguna de las treinta partidas que le faltan?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "Sí: TheTrevur tocó la cuenta del reto. Dos partidas, una ganada y una perdida, y ya van veinte. Le faltan treinta en once días."},
+    {"n": 2, "texto": "Volvió a sacarlo, pasada la una y media de la tarde. El Sindicato no llegó a tiempo: cuatro muertes en los siete primeros minutos, 4/12/10 y derrota. Sylas ya va 0–4."},
+    {"n": 3, "texto": "Casi. Fr4nux ganó tres de cinco y llegó a quedarse a cinco puntos de Esmeralda. Amaneció a diez."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Hoy se gana callado. Cuenta tus pings antes de cada partida y, si pasas de dos, apaga el ordenador."},
+    {"signo": "Jungla", "texto": "Cinco derrotas seguidas no son una racha, son un horario. Si te despiertas antes de las ocho, vuelve a dormirte."},
+    {"signo": "Mid", "texto": "Ganarás seis duelos y perderás la partida. Decide a cuál de las dos cosas le tienes más cariño."},
+    {"signo": "Tirador", "texto": "Tu mejor partida no te salvará, y tu peor será contra tu propio campeón. Cambia de campeón o de equipo, lo que pille antes."},
+    {"signo": "Soporte", "texto": "Sesenta guardianes no tapan doce muertes. El Sindicato ya tiene tu foto en la pared."}
+  ],
+  "columna": {
+    "titulo": "Tres veces en la misma mano",
+    "autor": "Rhaast, la guadaña de Kayn",
+    "cuerpo": [
+      "Soy Rhaast. Llevo siglos intentando comerme el alma de Kayn y el viernes, por fin, alguien me lo puso fácil. Se llama Giroroo.",
+      "Me empuñó a las 07:40. Le pedí sangre y me dio un Udyr 10/4/9. A las ocho y veinte me volvió a coger, con la determinación de quien no ha entendido la primera. Por la tarde me guardó para probar con Lillia, y yo, que soy un arma darkin, tuve que ver desde la funda cómo una cierva perdía con la misma eficacia.",
+      "A las seis me sacó otra vez. Un Sion acabó 11/1/10. Yo he arrasado ejércitos enteros. Él se llevó un Heraldo y unas larvas, y perdió.",
+      "No pido mucho. Que me use alguien que gane, o alguien que pierda rápido. Lo segundo lo hizo: ninguna de las tres pasó de la media hora. Aun así, se me hicieron largas.",
+      "Ya no quiero el alma de Kayn. Quiero el traslado."
+    ]
+  },
+  "especial": {"antetitulo": "VIERNES SIN FLEX", "titulo": "Diecisiete partidas, dos victorias y un madrugador", "subtitulo": "Giroroo pierde las cinco que juega, el grupo gana dos de diecisiete y nadie se libra.", "tema": "negro"},
+  "frase": "Los viernes no hay Flex porque para perder no hace falta quedar.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}
