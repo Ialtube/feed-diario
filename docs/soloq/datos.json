@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797173218681,
+ "actualizado": 1797174351925,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Diamante III · 11 LP",
-   "lp_hoy": 79,
-   "partidas": 97,
+   "liga": "Diamante III · 0 LP",
+   "lp_hoy": 68,
+   "partidas": 98,
    "victorias": 56,
-   "derrotas": 41,
-   "racha": -1
+   "derrotas": 42,
+   "racha": -2
   },
   {
    "puesto": 2,
@@ -78,6 +78,18 @@
   },
   {
    "puesto": 6,
+   "nombre": "Fr4nux",
+   "apodo": "Fr4nux",
+   "riot_id": "ReavendeMan#2719",
+   "liga": "Esmeralda IV · 13 LP",
+   "lp_hoy": 23,
+   "partidas": 91,
+   "victorias": 44,
+   "derrotas": 47,
+   "racha": 3
+  },
+  {
+   "puesto": 7,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -87,18 +99,6 @@
    "victorias": 39,
    "derrotas": 47,
    "racha": -4
-  },
-  {
-   "puesto": 7,
-   "nombre": "Fr4nux",
-   "apodo": "Fr4nux",
-   "riot_id": "ReavendeMan#2719",
-   "liga": "Platino I · 90 LP",
-   "lp_hoy": 0,
-   "partidas": 90,
-   "victorias": 43,
-   "derrotas": 47,
-   "racha": 2
   },
   {
    "puesto": 8,
