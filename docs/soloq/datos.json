@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797155106477,
+ "actualizado": 1797156810962,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Diamante IV · 32 LP",
-   "lp_hoy": 0,
-   "partidas": 93,
-   "victorias": 53,
+   "liga": "Diamante IV · 62 LP",
+   "lp_hoy": 30,
+   "partidas": 94,
+   "victorias": 54,
    "derrotas": 40,
-   "racha": -1
+   "racha": 1
   },
   {
    "puesto": 2,
@@ -45,12 +45,12 @@
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Esmeralda I · 40 LP",
-   "lp_hoy": 4,
-   "partidas": 132,
+   "liga": "Esmeralda I · 22 LP",
+   "lp_hoy": -14,
+   "partidas": 133,
    "victorias": 66,
-   "derrotas": 66,
-   "racha": 1
+   "derrotas": 67,
+   "racha": -1
   },
   {
    "puesto": 4,
