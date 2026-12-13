@@ -19005,8 +19005,8 @@
       "solo": {
         "tier": "GOLD",
         "rank": "II",
-        "lp": 44,
-        "wins": 297,
+        "lp": 83,
+        "wins": 299,
         "losses": 288
       },
       "flex": {
@@ -19042,19 +19042,19 @@
       "slug": "wolf",
       "alias": "Wôlf",
       "principal": true,
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "II",
-        "lp": 79,
-        "wins": 177,
-        "losses": 179
-      },
       "flex": {
         "tier": "EMERALD",
         "rank": "III",
         "lp": 18,
         "wins": 75,
         "losses": 69
+      },
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 91,
+        "wins": 179,
+        "losses": 180
       }
     },
     "fr4nux#euw": {
@@ -19072,9 +19072,9 @@
       "solo": {
         "tier": "PLATINUM",
         "rank": "IV",
-        "lp": 35,
-        "wins": 300,
-        "losses": 292
+        "lp": 29,
+        "wins": 301,
+        "losses": 293
       }
     },
     "gsjoseador#2711": {
@@ -19085,16 +19085,16 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "I",
-        "lp": 4,
-        "wins": 105,
+        "lp": 42,
+        "wins": 106,
         "losses": 80
       },
       "flex": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 75,
-        "wins": 82,
-        "losses": 57
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 8,
+        "wins": 84,
+        "losses": 59
       }
     },
     "dierophant green#euw": {
@@ -19125,9 +19125,9 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
-        "lp": 46,
-        "wins": 190,
-        "losses": 176
+        "lp": 42,
+        "wins": 192,
+        "losses": 178
       },
       "flex": {
         "tier": "GOLD",
@@ -19142,19 +19142,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "flex": {
-        "tier": "PLATINUM",
-        "rank": "III",
-        "lp": 50,
-        "wins": 41,
-        "losses": 28
-      },
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
         "lp": 55,
         "wins": 42,
         "losses": 35
+      },
+      "flex": {
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 50,
+        "wins": 41,
+        "losses": 28
       }
     },
     "rdv canyon#rdv": {
@@ -19192,9 +19192,9 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
-        "lp": 46,
-        "wins": 84,
-        "losses": 82
+        "lp": 40,
+        "wins": 86,
+        "losses": 84
       }
     },
     "飛 べ#rdv": {
