@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797191385923,
+ "actualizado": 1797193107164,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -35,10 +35,10 @@
    "riot_id": "Mastersuftine#6535",
    "liga": "Diamante IV · 0 LP",
    "lp_hoy": 64,
-   "partidas": 142,
+   "partidas": 143,
    "victorias": 71,
-   "derrotas": 71,
-   "racha": -1
+   "derrotas": 72,
+   "racha": -2
   },
   {
    "puesto": 3,
