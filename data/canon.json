@@ -93,6 +93,10 @@
         {
           "fecha": "2026-12-11",
           "texto": "el Barón a fondo perdido"
+        },
+        {
+          "fecha": "2026-12-13",
+          "texto": "el Barón a cero"
         }
       ],
       "rasgos": [
@@ -273,6 +277,11 @@
           "tipo": "en pausa",
           "texto": "Cinco de cinco y una Miss Fortune 23/1/6 donde no puntúa; en la cuenta del reto pierde la única y Maestro se aleja a 771. La moneda elige dónde caer.",
           "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Prometió Maestro y se asoma a Platino en la cuenta que compite, mientras el discípulo que le rezaba lidera en Diamante.",
+          "fecha": "2026-12-13"
         }
       ]
     },
@@ -403,6 +412,10 @@
         {
           "fecha": "2026-12-12",
           "texto": "Talon: estrenado y perdido dos veces seguidas, cuarenta y nueve pings entre las dos"
+        },
+        {
+          "fecha": "2026-12-13",
+          "texto": "Talon: 0–3 en la hemeroteca; la tercera, de jungla a la una y media de la madrugada"
         }
       ],
       "rivales": [
@@ -734,6 +747,10 @@
         {
           "fecha": "2026-11-18",
           "texto": "Viego: 0–6 en la hemeroteca; cero de daño a objetivos ante un Xin Zhao 10/0/2"
+        },
+        {
+          "fecha": "2026-12-13",
+          "texto": "Vi: 1/6/5 en su estreno, tres muertes en nueve minutos ante una Bel'Veth 6/0/5"
         }
       ],
       "rivales": [],
@@ -927,6 +944,11 @@
           "tipo": "ascenso",
           "texto": "La Xayah vuelve: tres de tres muriendo treinta veces. El Fantasma ya no se esconde; se le ve morir.",
           "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "redención",
+          "texto": "Del domingo en bucle de catorce partidas al fin de semana de dos: invicto y a cuatro puntos de subir de división.",
+          "fecha": "2026-12-13"
         }
       ]
     },
@@ -1088,6 +1110,10 @@
         {
           "fecha": "2026-12-12",
           "texto": "el madrugador sin premio"
+        },
+        {
+          "fecha": "2026-12-13",
+          "texto": "el que pita en ascenso"
         }
       ],
       "rasgos": [
@@ -1431,6 +1457,11 @@
           "fecha": "2026-12-11",
           "campo": "estado",
           "texto": "Su expediente sobre las apuestas del director desapareció de su mesa y salió en la Gaceta a las doce y cuarto"
+        },
+        {
+          "fecha": "2026-12-13",
+          "campo": "estado",
+          "texto": "Encontró la cláusula del director ampliando su propia foto de la pizarra; la Gaceta la publicó antes que ella."
         }
       ]
     },
@@ -1616,6 +1647,11 @@
           "fecha": "2026-12-12",
           "campo": "estado",
           "texto": "Ha escrito «cuarta» en la pizarra de la Lonja y retira la calificación al carril central del Barón"
+        },
+        {
+          "fecha": "2026-12-13",
+          "campo": "estado",
+          "texto": "Sabiéndose intocable, ha subido el precio de la portada de mañana."
         }
       ]
     },
@@ -1870,6 +1906,11 @@
           "fecha": "2026-12-11",
           "campo": "estado",
           "texto": "Se sabe que apuesta cada portada en la Lonja de Barbanegra; no ha declarado porque estaba en la Lonja"
+        },
+        {
+          "fecha": "2026-12-13",
+          "campo": "estado",
+          "texto": "La Gaceta ha publicado la cláusula: si despide a Barbanegra, el periódico pasa al Contable. No ha hecho declaraciones."
         }
       ]
     },
@@ -2009,6 +2050,11 @@
           "fecha": "2026-12-12",
           "campo": "estado",
           "texto": "Sale al fondo de la foto que la fiscal Hexwick hizo a la pizarra de la Lonja, guardándose un resguardo en la túnica"
+        },
+        {
+          "fecha": "2026-12-13",
+          "campo": "estado",
+          "texto": "El papel que se guardaba era la cláusula del director; llegó tarde a la redacción el domingo, con la túnica mojada de lluvia de Noxus."
         }
       ]
     },
@@ -2040,7 +2086,8 @@
       "relacion": "Comparte despacho con la Larva del Vacío, que no le dirige la palabra",
       "rasgo": "Arma darkin que habla del jugador que la empuña como de un mal inquilino",
       "institucion": "La guadaña de Kayn",
-      "fecha": "2026-12-12"
+      "fecha": "2026-12-12",
+      "cambios": []
     }
   ],
   "hilos": [
@@ -3311,6 +3358,11 @@
           "fecha": "2026-12-12",
           "resumen": "La Gaceta presume de haber tenido el 0–5 de Giroroo antes de las ocho de la tarde del viernes y asegura tener el nombre de quien cobra los resguardos de las portadas.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "La Gaceta roba la exclusiva de la cláusula del director y, de paso, defiende al Barón: «no está a cero, está en Esmeralda». El becario Candil llega tarde y mojado de lluvia de Noxus.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -3384,6 +3436,10 @@
         },
         {
           "fecha": "2026-12-12",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-13",
           "estado": "escalando"
         }
       ]
@@ -3503,6 +3559,10 @@
         {
           "fecha": "2026-12-11",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-13",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3600,6 +3660,13 @@
           "resumen": "0–3 siendo el que mejor juega del grupo: dos Xayah con más del 30 % del daño perdidas y una Tristana que pierde su calle contra una Xayah rival. Sube al quinto del reto sin jugar.",
           "titulares": [
             "Tres derrotas con la mejor nota"
+          ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Domingo sin bucle: dos Lucian y dos victorias, una cobrando el 19,4 % del oro con el 11,2 % del daño. En el reto suma 68 y se queda a cuatro puntos de subir de división.",
+          "titulares": [
+            "Un domingo sin turno doble"
           ]
         }
       ]
@@ -4336,6 +4403,11 @@
           "titulares": [
             "El farolillo rojo enciende la cuenta, por fin"
           ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Día 43: Saiko entra en el podio y echa a Wôlf; Dierophant sigue líder en Diamante IV; grangalax, sexto con cero puntos y cuatro derrotas seguidas.",
+          "titulares": []
         }
       ]
     },
@@ -4387,11 +4459,13 @@
       "titulo": "El Sindicato cambia de bando",
       "abierto": "2026-11-03",
       "protagonistas": [
+        "dierophant",
         "fr4nux",
         "grangalax",
         "gsjoseador",
         "ipredatorz",
-        "rdv-canyon"
+        "rdv-canyon",
+        "wolf"
       ],
       "reparto": [],
       "resumen": "Los campeones denunciados aparecen en el equipo rival y cobran: Yasuo, que denunció a iPredatoRz el sábado, le hace 24 asesinatos a su Kalista (17/15/9); Diana, primera maldición del Barón, pierde la calle pero gana la partida.",
@@ -4510,6 +4584,13 @@
           "resumen": "RDV Canyon vuelve a sacar a Sylas de soporte: cuatro muertes en los primeros siete minutos, 0–4 en la hemeroteca. Sylas pide que le devuelvan las cadenas.",
           "titulares": [
             "Sylas pide una orden de alejamiento"
+          ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Talon pone un anuncio para cambiar de dueño tras su tercera derrota con Wôlf, esta vez de jungla a la una y media ante un Graves 12/3/9. Vi denuncia a Dierophant por su estreno 1/6/5.",
+          "titulares": [
+            "Se ofrece asesino. Abstenerse junglas"
           ]
         }
       ]
@@ -4940,6 +5021,13 @@
           "fecha": "2026-12-12",
           "resumen": "TheTrevur toca por fin la cuenta del reto: 1–1, veinte partidas, treinta por jugar en once días.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "TheTrevur juega cinco en el reto (3–2) y llega a veinticinco: le faltan otras veinticinco en diez días.",
+          "titulares": [
+            "Urgod hace cuentas"
+          ]
         }
       ]
     },
@@ -5200,6 +5288,10 @@
         {
           "fecha": "2026-12-12",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-13",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -5235,6 +5327,13 @@
           "titulares": [
             "La Lonja retira la calificación al carril central del Barón"
           ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Hexwick descubre en la foto de la pizarra que el papel de Tobías Candil era la cláusula: si el director despide a Barbanegra, se ejecuta el aval y el periódico pasa al Contable. La Gaceta lo publica a las seis, antes que el Rincón.",
+          "titulares": [
+            "La Gaceta tenía nuestra noticia, y la noticia éramos nosotros"
+          ]
         }
       ]
     },
@@ -5262,6 +5361,10 @@
         {
           "fecha": "2026-12-11",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-13",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5282,6 +5385,13 @@
           "resumen": "Wôlf pierde la única y cae a Esmeralda I con 2; GSJoseador sube al segundo sin jugar. Podio: Dierophant 62, GSJoseador 5, Wôlf 2, con doce días por delante.",
           "titulares": [
             "Subir sin jugar"
+          ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Wôlf gana con 8.086 de oro menos ante un Zed, pierde las cuatro siguientes (dos en dúo con Giroroo) y Saiko le quita el tercer puesto del reto. Podio: Dierophant, GSJoseador, Saiko.",
+          "titulares": [
+            "Con 8.086 de oro menos, la única que ganó"
           ]
         }
       ]
@@ -5342,6 +5452,10 @@
         {
           "fecha": "2026-12-12",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-13",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5350,6 +5464,39 @@
           "resumen": "Giroroo pasa del 4–0 del jueves al 0–5 del viernes: dos derrotas antes de las nueve de la mañana, treinta y cuatro muertes en cinco junglas y la cuenta del reto sin tocar.",
           "titulares": [
             "El segador de las siete madruga para perder"
+          ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Giroroo rompe el cero a las seis de la tarde con un Sion de estreno 4/1/14 y luego pierde seis de siete: 2–6, pings en ascenso hasta 112 en la última, a seis de su récord, y la cuenta que compite sin tocar.",
+          "titulares": [
+            "Cuanto más perdía, más pitaba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-baron-a-cero",
+      "titulo": "El Barón a cero",
+      "abierto": "2026-12-13",
+      "protagonistas": [
+        "dierophant",
+        "grangalax"
+      ],
+      "reparto": [],
+      "resumen": "Cuatro derrotas seguidas en el reto dejan la cuenta de grangalax en Esmeralda IV y cero puntos, a diez días del final y a ochocientos del Maestro prometido, mientras su discípulo Dierophant lidera en Diamante IV.",
+      "estados": [
+        {
+          "fecha": "2026-12-13",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-13",
+          "resumen": "Cuatro derrotas seguidas en el reto dejan la cuenta de grangalax en Esmeralda IV y cero puntos, a diez días del final y a ochocientos del Maestro prometido, mientras su discípulo Dierophant lidera en Diamante IV.",
+          "titulares": [
+            "El Barón ya no tiene puntos que perder"
           ]
         }
       ]
@@ -5511,6 +5658,10 @@
     {
       "fecha": "2026-12-12",
       "texto": "Los viernes por la mañana Giroroo abre la jungla antes de las ocho, y a las nueve ya lleva dos partidas perdidas."
+    },
+    {
+      "fecha": "2026-12-13",
+      "texto": "Los sábados sin Flex, Giroroo entra en la jungla a las seis de la tarde y no la suelta hasta pasadas las once: ocho partidas y los pings subiendo con cada derrota."
     }
   ],
   "chistes": [
@@ -5697,9 +5848,10 @@
     {
       "texto": "la luz de grangalax",
       "fechas": [
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-13"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "el Ezreal de acogida",
@@ -6213,6 +6365,18 @@
       "jugador": "gsjoseador",
       "motivo": "Heredada invicta del Barón y perdida a medianoche con doce muertes",
       "fecha": "2026-12-12"
+    },
+    {
+      "campeon": "Talon",
+      "jugador": "wolf",
+      "motivo": "Tercera derrota en tres salidas, esta vez de jungla a la una y media de la madrugada, con un guardián en veintiocho minutos",
+      "fecha": "2026-12-13"
+    },
+    {
+      "campeon": "Vi",
+      "jugador": "dierophant",
+      "motivo": "Estrenada tras cincuenta partidas y entregada con tres muertes en nueve minutos ante una Bel'Veth que no murió ninguna",
+      "fecha": "2026-12-13"
     }
   ]
 }
