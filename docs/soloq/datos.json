@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797271493540,
+ "actualizado": 1797272067070,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -45,12 +45,12 @@
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda I · 81 LP",
-   "lp_hoy": 6,
-   "partidas": 85,
+   "liga": "Esmeralda I · 69 LP",
+   "lp_hoy": -6,
+   "partidas": 86,
    "victorias": 48,
-   "derrotas": 37,
-   "racha": -1
+   "derrotas": 38,
+   "racha": -2
   },
   {
    "puesto": 4,
@@ -117,12 +117,12 @@
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
-   "liga": "Platino II · 61 LP",
-   "lp_hoy": 0,
-   "partidas": 55,
+   "liga": "Platino II · 51 LP",
+   "lp_hoy": -10,
+   "partidas": 56,
    "victorias": 30,
-   "derrotas": 25,
-   "racha": 1
+   "derrotas": 26,
+   "racha": -1
   },
   {
    "puesto": 10,
