@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797274896202,
+ "actualizado": 1797275462356,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,36 +21,36 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Diamante III · 58 LP",
-   "lp_hoy": 27,
-   "partidas": 103,
-   "victorias": 59,
+   "liga": "Diamante II · 12 LP",
+   "lp_hoy": 81,
+   "partidas": 104,
+   "victorias": 60,
    "derrotas": 44,
-   "racha": 1
+   "racha": 2
   },
   {
    "puesto": 2,
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
-   "liga": "Diamante IV · 18 LP",
-   "lp_hoy": 0,
-   "partidas": 151,
+   "liga": "Diamante IV · 0 LP",
+   "lp_hoy": -18,
+   "partidas": 152,
    "victorias": 75,
-   "derrotas": 76,
-   "racha": 1
+   "derrotas": 77,
+   "racha": -1
   },
   {
    "puesto": 3,
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda I · 69 LP",
-   "lp_hoy": -6,
-   "partidas": 87,
+   "liga": "Esmeralda I · 57 LP",
+   "lp_hoy": -18,
+   "partidas": 88,
    "victorias": 48,
-   "derrotas": 39,
-   "racha": -3
+   "derrotas": 40,
+   "racha": -4
   },
   {
    "puesto": 4,
@@ -102,6 +102,18 @@
   },
   {
    "puesto": 8,
+   "nombre": "RDV Canyon",
+   "apodo": "Minguez",
+   "riot_id": "FisityBard#3700",
+   "liga": "Platino II · 81 LP",
+   "lp_hoy": 20,
+   "partidas": 57,
+   "victorias": 31,
+   "derrotas": 26,
+   "racha": 1
+  },
+  {
+   "puesto": 9,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
@@ -113,24 +125,12 @@
    "racha": -3
   },
   {
-   "puesto": 9,
-   "nombre": "RDV Canyon",
-   "apodo": "Minguez",
-   "riot_id": "FisityBard#3700",
-   "liga": "Platino II · 51 LP",
-   "lp_hoy": -10,
-   "partidas": 56,
-   "victorias": 30,
-   "derrotas": 26,
-   "racha": -1
-  },
-  {
    "puesto": 10,
    "nombre": "TheTrevur",
    "apodo": "Urgod",
    "riot_id": "Grred#6577",
-   "liga": "Platino II · 5 LP",
-   "lp_hoy": 50,
+   "liga": "Platino III · 95 LP",
+   "lp_hoy": 40,
    "partidas": 42,
    "victorias": 25,
    "derrotas": 17,
