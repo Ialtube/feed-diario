@@ -282,6 +282,11 @@
           "tipo": "caída",
           "texto": "Prometió Maestro y se asoma a Platino en la cuenta que compite, mientras el discípulo que le rezaba lidera en Diamante.",
           "fecha": "2026-12-13"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Gana donde no cuenta y pierde donde sí: cinco derrotas seguidas en el reto, a cero de Esmeralda IV y séptimo.",
+          "fecha": "2026-12-14"
         }
       ]
     },
@@ -385,6 +390,10 @@
         {
           "fecha": "2026-12-12",
           "texto": "el que gana callado"
+        },
+        {
+          "fecha": "2026-12-14",
+          "texto": "el padre de acogida"
         }
       ],
       "rasgos": [
@@ -584,6 +593,11 @@
           "tipo": "caída",
           "texto": "A nueve puntos de su Esmeralda, pierde dos seguidas y se queda a cuarenta y uno.",
           "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Llega por fin a Esmeralda en el reto; ahora tiene que demostrar que el daño no se quedó en Platino.",
+          "fecha": "2026-12-14"
         }
       ]
     },
@@ -859,6 +873,10 @@
         {
           "fecha": "2026-11-20",
           "texto": "Ezreal: 0–4 en la hemeroteca"
+        },
+        {
+          "fecha": "2026-12-14",
+          "texto": "Xayah: 1/12/4 ante una Samira 23/4/3, con 9.379 de oro de diferencia"
         }
       ],
       "rivales": [],
@@ -1652,6 +1670,11 @@
           "fecha": "2026-12-13",
           "campo": "estado",
           "texto": "Sabiéndose intocable, ha subido el precio de la portada de mañana."
+        },
+        {
+          "fecha": "2026-12-14",
+          "campo": "estado",
+          "texto": "Trasladado por el director a Noxus como corresponsal de la Lonja; la Gaceta no le ha abierto la puerta"
         }
       ]
     },
@@ -1911,6 +1934,11 @@
           "fecha": "2026-12-13",
           "campo": "estado",
           "texto": "La Gaceta ha publicado la cláusula: si despide a Barbanegra, el periódico pasa al Contable. No ha hecho declaraciones."
+        },
+        {
+          "fecha": "2026-12-14",
+          "campo": "estado",
+          "texto": "Ha encontrado el agujero de la cláusula: no despide a Barbanegra, lo traslada"
         }
       ]
     },
@@ -1932,6 +1960,11 @@
           "fecha": "2026-12-08",
           "campo": "estado",
           "texto": "Defiende a Barbanegra porque nadie más quería; insiste en que iba ganando"
+        },
+        {
+          "fecha": "2026-12-14",
+          "campo": "estado",
+          "texto": "Por primera vez en su carrera, va ganando algo"
         }
       ]
     },
@@ -1988,6 +2021,11 @@
           "fecha": "2026-11-19",
           "campo": "estado",
           "texto": "Publicó a las seis la deuda del director del Rincón, con la firma del Hermano Venda"
+        },
+        {
+          "fecha": "2026-12-14",
+          "campo": "estado",
+          "texto": "Ha devuelto a Barbanegra a la puerta del Rincón: «esta casa no acepta devoluciones»"
         }
       ]
     },
@@ -2739,6 +2777,13 @@
           "titulares": [
             "A cinco, y luego a diez"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Fr4nux llega por fin a Esmeralda IV en el reto, su objetivo; sube a 36 y se deja 18. En su cuenta de siempre saca Katarina de tirador: 10,9 % del daño cobrando el 17,3 % del oro.",
+          "titulares": [
+            "Platino I de Fr4nux, descanse en paz"
+          ]
         }
       ]
     },
@@ -3363,6 +3408,13 @@
           "fecha": "2026-12-13",
           "resumen": "La Gaceta roba la exclusiva de la cláusula del director y, de paso, defiende al Barón: «no está a cero, está en Esmeralda». El becario Candil llega tarde y mojado de lluvia de Noxus.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "El director encuentra el agujero de la cláusula: no despide a Barbanegra, lo traslada a la Gaceta de Noxus como corresponsal. Valeria Puñoférreo no le abre la puerta.",
+          "titulares": [
+            "El director no despide a Barbanegra: lo traslada a Noxus"
+          ]
         }
       ],
       "estados": [
@@ -3440,6 +3492,10 @@
         },
         {
           "fecha": "2026-12-13",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-14",
           "estado": "escalando"
         }
       ]
@@ -4408,6 +4464,11 @@
           "fecha": "2026-12-13",
           "resumen": "Día 43: Saiko entra en el podio y echa a Wôlf; Dierophant sigue líder en Diamante IV; grangalax, sexto con cero puntos y cuatro derrotas seguidas.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Día 44: Saiko segundo tras diecinueve partidas en un día; GSJoseador baja al tercero; Fr4nux entra en Esmeralda y adelanta al Barón, séptimo; TheTrevur +220.",
+          "titulares": []
         }
       ]
     },
@@ -4592,6 +4653,11 @@
           "titulares": [
             "Se ofrece asesino. Abstenerse junglas"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Un Ezreal rival 20/4/10 deja el Yasuo de iPredatoRz en 5/11/4. Xayah denuncia a iPredatoRz tras un 1/12/4 ante una Samira, y Katarina a Fr4nux por sacarla de tirador.",
+          "titulares": []
         }
       ]
     },
@@ -5028,6 +5094,13 @@
           "titulares": [
             "Urgod hace cuentas"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "TheTrevur juega trece en el reto (8–5), sube 220 y pasa de Oro I a Platino III. Sigue farolillo: le faltan doce para el mínimo.",
+          "titulares": [
+            "Urgot cambia de liga sin pedir permiso"
+          ]
         }
       ]
     },
@@ -5214,7 +5287,8 @@
       "protagonistas": [
         "fr4nux",
         "grangalax",
-        "ipredatorz"
+        "ipredatorz",
+        "wolf"
       ],
       "reparto": [],
       "resumen": "Ezreal, maltratado por iPredatoRz (0–4) y Fr4nux, cae en manos del Barón, que lo estrena y le gana dos de tres.",
@@ -5229,6 +5303,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-14",
           "estado": "escalando"
         }
       ],
@@ -5252,6 +5330,13 @@
           "resumen": "Ezreal pasa a manos de Fr4nux: tres de visión en 31 minutos y derrota en el centro ante un Akshan 13/3/10. Tercera casa, tercera desgracia.",
           "titulares": [
             "Ezreal, a oscuras en su tercera casa"
+          ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Wôlf adopta a Ezreal: cuatro salidas en el centro y tres victorias, una en dúo con iPredatoRz. Esa noche, un Ezreal rival hace 20/4/10 contra el Yasuo de iPredatoRz, su primer dueño.",
+          "titulares": [
+            "Ezreal encuentra familia y vuelve de visita a casa de su antiguo dueño"
           ]
         }
       ]
@@ -5292,6 +5377,10 @@
         {
           "fecha": "2026-12-13",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-14",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5334,6 +5423,11 @@
           "titulares": [
             "La Gaceta tenía nuestra noticia, y la noticia éramos nosotros"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Se archiva: el director deja de apostar por la portada porque Barbanegra le ha subido el precio, y responde trasladándolo a Noxus con la cláusula en la mano.",
+          "titulares": []
         }
       ]
     },
@@ -5392,6 +5486,13 @@
           "resumen": "Wôlf gana con 8.086 de oro menos ante un Zed, pierde las cuatro siguientes (dos en dúo con Giroroo) y Saiko le quita el tercer puesto del reto. Podio: Dierophant, GSJoseador, Saiko.",
           "titulares": [
             "Con 8.086 de oro menos, la única que ganó"
+          ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Wôlf se pasa el domingo jugando Ezreal fuera del reto y sigue cuarto, Esmeralda I; Saiko sube al segundo y GSJoseador cae al tercero.",
+          "titulares": [
+            "Diez duelos y medio minuto a la sombra"
           ]
         }
       ]
@@ -5472,6 +5573,13 @@
           "titulares": [
             "Cuanto más perdía, más pitaba"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Giroroo, 3–2: gana con un Ornn que hace el 7,8 % del daño y pierde con Cho'Gath (0–3 en la hemeroteca) y noventa pings.",
+          "titulares": [
+            "Ornn aclara que él fabrica los objetos, no los usa"
+          ]
         }
       ]
     },
@@ -5489,6 +5597,10 @@
         {
           "fecha": "2026-12-13",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-14",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5497,6 +5609,13 @@
           "resumen": "Cuatro derrotas seguidas en el reto dejan la cuenta de grangalax en Esmeralda IV y cero puntos, a diez días del final y a ochocientos del Maestro prometido, mientras su discípulo Dierophant lidera en Diamante IV.",
           "titulares": [
             "El Barón ya no tiene puntos que perder"
+          ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "resumen": "Dos Ahri ganadas en la cuenta de siempre con veintiuna muertes y una derrota en la que compite: quinta seguida, sigue a cero, Esmeralda IV, y cae al séptimo. Ochocientos puntos en nueve días.",
+          "titulares": [
+            "Nueve días para hacer ochocientos puntos"
           ]
         }
       ]
@@ -5662,6 +5781,14 @@
     {
       "fecha": "2026-12-13",
       "texto": "Los sábados sin Flex, Giroroo entra en la jungla a las seis de la tarde y no la suelta hasta pasadas las once: ocho partidas y los pings subiendo con cada derrota."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "Los domingos, Wôlf e iPredatoRz abren la SoloQ en dúo a las once de la mañana."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "Los domingos sin Flex del grupo, GSJoseador se apunta a la Flex con desconocidos de seis a ocho de la tarde."
     }
   ],
   "chistes": [
@@ -5857,9 +5984,10 @@
       "texto": "el Ezreal de acogida",
       "fechas": [
         "2026-12-03",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
-      "usos": 2
+      "usos": 3
     },
     {
       "texto": "la cuenta que no compite",
@@ -5911,6 +6039,13 @@
       "texto": "los viernes no hay Flex",
       "fechas": [
         "2026-12-12"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "el Barón a cero",
+      "fechas": [
+        "2026-12-14"
       ],
       "usos": 1
     }
@@ -6377,6 +6512,18 @@
       "jugador": "dierophant",
       "motivo": "Estrenada tras cincuenta partidas y entregada con tres muertes en nueve minutos ante una Bel'Veth que no murió ninguna",
       "fecha": "2026-12-13"
+    },
+    {
+      "campeon": "Xayah",
+      "jugador": "ipredatorz",
+      "motivo": "1/12/4 a las seis menos veinte ante una Samira 23/4/3, con 9.379 de oro de diferencia",
+      "fecha": "2026-12-14"
+    },
+    {
+      "campeon": "Katarina",
+      "jugador": "fr4nux",
+      "motivo": "Sacada de tirador: diez muertes, tres en la misma baldosa, y el 10,9 % del daño cobrando el 17,3 % del oro",
+      "fecha": "2026-12-14"
     }
   ]
 }
