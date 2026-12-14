@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797280587388,
+ "actualizado": 1797282302205,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -105,12 +105,12 @@
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
-   "liga": "Platino I · 11 LP",
-   "lp_hoy": 50,
-   "partidas": 58,
-   "victorias": 32,
+   "liga": "Platino I · 41 LP",
+   "lp_hoy": 80,
+   "partidas": 59,
+   "victorias": 33,
    "derrotas": 26,
-   "racha": 2
+   "racha": 3
   },
   {
    "puesto": 9,
