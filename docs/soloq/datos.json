@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797268627821,
+ "actualizado": 1797269765025,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -45,12 +45,12 @@
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda I · 93 LP",
-   "lp_hoy": 18,
-   "partidas": 84,
+   "liga": "Esmeralda I · 81 LP",
+   "lp_hoy": 6,
+   "partidas": 85,
    "victorias": 48,
-   "derrotas": 36,
-   "racha": 1
+   "derrotas": 37,
+   "racha": -1
   },
   {
    "puesto": 4,
