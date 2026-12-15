@@ -19366,10 +19366,10 @@
       "principal": true,
       "solo": {
         "tier": "GOLD",
-        "rank": "II",
-        "lp": 83,
-        "wins": 299,
-        "losses": 288
+        "rank": "I",
+        "lp": 12,
+        "wins": 301,
+        "losses": 289
       },
       "flex": {
         "tier": "SILVER",
@@ -19414,7 +19414,7 @@
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
-        "lp": 91,
+        "lp": 86,
         "wins": 179,
         "losses": 180
       }
@@ -19434,9 +19434,9 @@
       "solo": {
         "tier": "PLATINUM",
         "rank": "IV",
-        "lp": 29,
+        "lp": 6,
         "wins": 301,
-        "losses": 293
+        "losses": 294
       }
     },
     "gsjoseador#2711": {
@@ -19504,19 +19504,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "flex": {
-        "tier": "PLATINUM",
-        "rank": "III",
-        "lp": 50,
-        "wins": 41,
-        "losses": 28
-      },
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
         "lp": 55,
         "wins": 42,
         "losses": 35
+      },
+      "flex": {
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 50,
+        "wins": 41,
+        "losses": 28
       }
     },
     "rdv canyon#rdv": {
@@ -19547,9 +19547,9 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
-        "lp": 57,
-        "wins": 88,
-        "losses": 85
+        "lp": 55,
+        "wins": 89,
+        "losses": 86
       },
       "flex": {
         "tier": "PLATINUM",
@@ -19604,19 +19604,19 @@
       "slug": "wolf",
       "alias": "Wôlf",
       "principal": false,
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "III",
+        "lp": 53,
+        "wins": 94,
+        "losses": 96
+      },
       "flex": {
         "tier": "SILVER",
         "rank": "III",
         "lp": 77,
         "wins": 18,
         "losses": 22
-      },
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "IV",
-        "lp": 72,
-        "wins": 88,
-        "losses": 93
       }
     },
     "호아킨#ovd": {
