@@ -97,6 +97,10 @@
         {
           "fecha": "2026-12-13",
           "texto": "el Barón a cero"
+        },
+        {
+          "fecha": "2026-12-15",
+          "texto": "el alumno de la Diana"
         }
       ],
       "rasgos": [
@@ -1132,6 +1136,10 @@
         {
           "fecha": "2026-12-13",
           "texto": "el que pita en ascenso"
+        },
+        {
+          "fecha": "2026-12-15",
+          "texto": "el dueño del Teemo"
         }
       ],
       "rasgos": [
@@ -1675,6 +1683,11 @@
           "fecha": "2026-12-14",
           "campo": "estado",
           "texto": "Trasladado por el director a Noxus como corresponsal de la Lonja; la Gaceta no le ha abierto la puerta"
+        },
+        {
+          "fecha": "2026-12-15",
+          "campo": "estado",
+          "texto": "Vive en la acera entre el Rincón y la Gaceta; acertó los tres mercados del lunes y nadie apostó"
         }
       ]
     },
@@ -2093,6 +2106,11 @@
           "fecha": "2026-12-13",
           "campo": "estado",
           "texto": "El papel que se guardaba era la cláusula del director; llegó tarde a la redacción el domingo, con la túnica mojada de lluvia de Noxus."
+        },
+        {
+          "fecha": "2026-12-15",
+          "campo": "estado",
+          "texto": "Un anuncio por palabras del Rincón busca becario que no llegue mojado de lluvia de Noxus; él ha dejado de llevar la túnica"
         }
       ]
     },
@@ -2105,7 +2123,13 @@
       "rasgo": "Es la mitad del castigo del farolillo del reto y lo lleva con orgullo",
       "institucion": "Exploradores de Bandle",
       "fecha": "2026-11-12",
-      "cambios": []
+      "cambios": [
+        {
+          "fecha": "2026-12-15",
+          "campo": "relacion",
+          "texto": "Ha cambiado la etiqueta de las setas: ya no espera a TheTrevur, espera a Giroroo"
+        }
+      ]
     },
     {
       "nombre": "Una Larva del Vacío",
@@ -2253,6 +2277,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
           "estado": "escalando"
         }
       ],
@@ -2477,6 +2505,13 @@
           "titulares": [
             "Ahri, invicta en los duelos y enterrada en la partida"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Una Diana le farmea sesenta súbditos más a su Aurora a las seis de la tarde; a la una menos trece la elige él y un Malzahar 11/4/13 le saca 65 súbditos y 4.629 de oro. Locke 9/2/4 en medio. 2–1.",
+          "titulares": [
+            "El Barón copia a la Diana que le dejó sin súbditos"
+          ]
         }
       ]
     },
@@ -2592,6 +2627,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
           "estado": "escalando"
         }
       ],
@@ -2783,6 +2822,13 @@
           "resumen": "Fr4nux llega por fin a Esmeralda IV en el reto, su objetivo; sube a 36 y se deja 18. En su cuenta de siempre saca Katarina de tirador: 10,9 % del daño cobrando el 17,3 % del oro.",
           "titulares": [
             "Platino I de Fr4nux, descanse en paz"
+          ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Kalista 6/9/6 ante un Smolder 22/3/8: primer asesinato regalado antes del minuto cuatro, 18,7 % del daño cobrando el 22,7 % del oro. No toca el reto.",
+          "titulares": [
+            "Kalista denuncia a su propio tirador"
           ]
         }
       ]
@@ -3415,6 +3461,13 @@
           "titulares": [
             "El director no despide a Barbanegra: lo traslada a Noxus"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Barbanegra, sin casa entre el Rincón y la Gaceta, acierta los tres mercados y nadie apuesta. La Gaceta publica sus aciertos antes que el Rincón; un anuncio insinúa que el filtrador es el becario Candil.",
+          "titulares": [
+            "Corredor sin domicilio, con tres aciertos"
+          ]
         }
       ],
       "estados": [
@@ -3496,6 +3549,10 @@
         },
         {
           "fecha": "2026-12-14",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
           "estado": "escalando"
         }
       ]
@@ -4287,6 +4344,10 @@
         {
           "fecha": "2026-12-10",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4469,6 +4530,13 @@
           "fecha": "2026-12-14",
           "resumen": "Día 44: Saiko segundo tras diecinueve partidas en un día; GSJoseador baja al tercero; Fr4nux entra en Esmeralda y adelanta al Barón, séptimo; TheTrevur +220.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Día 45: Giroroo juega cinco fuera del reto y cae a farolillo rojo; TheTrevur +150 y RDV Canyon +80 le adelantan. GSJoseador 1–6, cinco seguidas, aguanta tercero. Dierophant, Diamante II.",
+          "titulares": [
+            "El Teemo ya tiene dueño"
+          ]
         }
       ]
     },
@@ -5308,6 +5376,10 @@
         {
           "fecha": "2026-12-14",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -5337,6 +5409,13 @@
           "resumen": "Wôlf adopta a Ezreal: cuatro salidas en el centro y tres victorias, una en dúo con iPredatoRz. Esa noche, un Ezreal rival hace 20/4/10 contra el Yasuo de iPredatoRz, su primer dueño.",
           "titulares": [
             "Ezreal encuentra familia y vuelve de visita a casa de su antiguo dueño"
+          ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "El jurado vota devolver a Ezreal al centro de acogida; Wôlf lo saca cinco veces: dos victorias y luego tres derrotas seguidas, una con cuatro muertes en la misma baldosa.",
+          "titulares": [
+            "«Los sitios los visito una vez»"
           ]
         }
       ]
@@ -5459,6 +5538,10 @@
         {
           "fecha": "2026-12-13",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5493,6 +5576,13 @@
           "resumen": "Wôlf se pasa el domingo jugando Ezreal fuera del reto y sigue cuarto, Esmeralda I; Saiko sube al segundo y GSJoseador cae al tercero.",
           "titulares": [
             "Diez duelos y medio minuto a la sombra"
+          ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Wôlf gana seis de nueve y cinco seguidas, todo fuera del reto; la cuenta que compite sigue cuarta, Esmeralda I y dos puntos, a 498 del Aspirante. Saiko pierde el Diamante y sigue segunda.",
+          "titulares": [
+            "Cinco seguidas donde no puntúan"
           ]
         }
       ]
@@ -5601,6 +5691,10 @@
         {
           "fecha": "2026-12-14",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-15",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5617,6 +5711,11 @@
           "titulares": [
             "Nueve días para hacer ochocientos puntos"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "resumen": "Sexta derrota seguida en el reto; sigue a cero, séptimo, con el Maestro a 800 y ocho días.",
+          "titulares": []
         }
       ]
     }
@@ -5789,6 +5888,10 @@
     {
       "fecha": "2026-12-14",
       "texto": "Los domingos sin Flex del grupo, GSJoseador se apunta a la Flex con desconocidos de seis a ocho de la tarde."
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": "Los lunes Wôlf empieza a las seis de la tarde y no suelta el teclado hasta medianoche, fuera del reto."
     }
   ],
   "chistes": [
@@ -5929,9 +6032,10 @@
         "2026-11-10",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-15"
       ],
-      "usos": 4
+      "usos": 5
     },
     {
       "texto": "Locke en negativo",
@@ -5985,9 +6089,10 @@
       "fechas": [
         "2026-12-03",
         "2026-12-11",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-15"
       ],
-      "usos": 3
+      "usos": 4
     },
     {
       "texto": "la cuenta que no compite",
@@ -6024,9 +6129,10 @@
     {
       "texto": "el segador de las siete",
       "fechas": [
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-15"
       ],
-      "usos": 1
+      "usos": 2
     },
     {
       "texto": "el Locutor",
@@ -6046,6 +6152,13 @@
       "texto": "el Barón a cero",
       "fechas": [
         "2026-12-14"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "la cuenta que compite",
+      "fechas": [
+        "2026-12-15"
       ],
       "usos": 1
     }
@@ -6524,6 +6637,18 @@
       "jugador": "fr4nux",
       "motivo": "Sacada de tirador: diez muertes, tres en la misma baldosa, y el 10,9 % del daño cobrando el 17,3 % del oro",
       "fecha": "2026-12-14"
+    },
+    {
+      "campeon": "Kalista",
+      "jugador": "fr4nux",
+      "motivo": "Nueve muertes, tres en la misma baldosa, y el primer asesinato regalado antes del minuto cuatro ante un Smolder 22/3/8",
+      "fecha": "2026-12-15"
+    },
+    {
+      "campeon": "Ezreal",
+      "jugador": "wolf",
+      "motivo": "Sacado cinco veces en una noche pese al veredicto del jurado; las tres últimas, derrotas",
+      "fecha": "2026-12-15"
     }
   ]
 }
