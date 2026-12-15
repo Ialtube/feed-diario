@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797334066198,
+ "actualizado": 1797338053306,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -102,6 +102,18 @@
   },
   {
    "puesto": 8,
+   "nombre": "TheTrevur",
+   "apodo": "Urgod",
+   "riot_id": "Grred#6577",
+   "liga": "Platino I · 55 LP",
+   "lp_hoy": 50,
+   "partidas": 50,
+   "victorias": 31,
+   "derrotas": 19,
+   "racha": 2
+  },
+  {
+   "puesto": 9,
    "nombre": "RDV Canyon",
    "apodo": "Minguez",
    "riot_id": "FisityBard#3700",
@@ -111,18 +123,6 @@
    "victorias": 33,
    "derrotas": 26,
    "racha": 3
-  },
-  {
-   "puesto": 9,
-   "nombre": "TheTrevur",
-   "apodo": "Urgod",
-   "riot_id": "Grred#6577",
-   "liga": "Platino I · 25 LP",
-   "lp_hoy": 20,
-   "partidas": 49,
-   "victorias": 30,
-   "derrotas": 19,
-   "racha": 1
   },
   {
    "puesto": 10,
