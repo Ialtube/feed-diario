@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797357376713,
+ "actualizado": 1797357942410,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -90,6 +90,18 @@
   },
   {
    "puesto": 7,
+   "nombre": "RDV Canyon",
+   "apodo": "Minguez",
+   "riot_id": "FisityBard#3700",
+   "liga": "Esmeralda IV · 1 LP",
+   "lp_hoy": 60,
+   "partidas": 61,
+   "victorias": 35,
+   "derrotas": 26,
+   "racha": 5
+  },
+  {
+   "puesto": 8,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -99,18 +111,6 @@
    "victorias": 39,
    "derrotas": 49,
    "racha": -6
-  },
-  {
-   "puesto": 8,
-   "nombre": "RDV Canyon",
-   "apodo": "Minguez",
-   "riot_id": "FisityBard#3700",
-   "liga": "Platino I · 71 LP",
-   "lp_hoy": 30,
-   "partidas": 60,
-   "victorias": 34,
-   "derrotas": 26,
-   "racha": 4
   },
   {
    "puesto": 9,
