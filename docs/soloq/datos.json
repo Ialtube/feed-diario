@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797344291298,
+ "actualizado": 1797355680458,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -30,6 +30,18 @@
   },
   {
    "puesto": 2,
+   "nombre": "GSJoseador",
+   "apodo": "El Comodín de la Grieta",
+   "riot_id": "SantuJk#1510",
+   "liga": "Esmeralda I · 84 LP",
+   "lp_hoy": 27,
+   "partidas": 90,
+   "victorias": 49,
+   "derrotas": 41,
+   "racha": 1
+  },
+  {
+   "puesto": 3,
    "nombre": "Saiko",
    "apodo": "KOI Huerfano",
    "riot_id": "Mastersuftine#6535",
@@ -39,18 +51,6 @@
    "victorias": 76,
    "derrotas": 79,
    "racha": -2
-  },
-  {
-   "puesto": 3,
-   "nombre": "GSJoseador",
-   "apodo": "El Comodín de la Grieta",
-   "riot_id": "SantuJk#1510",
-   "liga": "Esmeralda I · 57 LP",
-   "lp_hoy": 0,
-   "partidas": 89,
-   "victorias": 48,
-   "derrotas": 41,
-   "racha": -5
   },
   {
    "puesto": 4,
@@ -102,6 +102,18 @@
   },
   {
    "puesto": 8,
+   "nombre": "RDV Canyon",
+   "apodo": "Minguez",
+   "riot_id": "FisityBard#3700",
+   "liga": "Platino I · 71 LP",
+   "lp_hoy": 30,
+   "partidas": 60,
+   "victorias": 34,
+   "derrotas": 26,
+   "racha": 4
+  },
+  {
+   "puesto": 9,
    "nombre": "TheTrevur",
    "apodo": "Urgod",
    "riot_id": "Grred#6577",
@@ -111,18 +123,6 @@
    "victorias": 31,
    "derrotas": 19,
    "racha": 2
-  },
-  {
-   "puesto": 9,
-   "nombre": "RDV Canyon",
-   "apodo": "Minguez",
-   "riot_id": "FisityBard#3700",
-   "liga": "Platino I · 41 LP",
-   "lp_hoy": 0,
-   "partidas": 59,
-   "victorias": 33,
-   "derrotas": 26,
-   "racha": 3
   },
   {
    "puesto": 10,
