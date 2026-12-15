@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797364230778,
+ "actualizado": 1797365383414,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -90,6 +90,18 @@
   },
   {
    "puesto": 7,
+   "nombre": "TheTrevur",
+   "apodo": "Urgod",
+   "riot_id": "Grred#6577",
+   "liga": "Esmeralda IV · 15 LP",
+   "lp_hoy": 110,
+   "partidas": 53,
+   "victorias": 33,
+   "derrotas": 20,
+   "racha": 2
+  },
+  {
+   "puesto": 8,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -101,7 +113,7 @@
    "racha": -1
   },
   {
-   "puesto": 8,
+   "puesto": 9,
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
@@ -111,18 +123,6 @@
    "victorias": 45,
    "derrotas": 50,
    "racha": -3
-  },
-  {
-   "puesto": 9,
-   "nombre": "TheTrevur",
-   "apodo": "Urgod",
-   "riot_id": "Grred#6577",
-   "liga": "Platino I · 85 LP",
-   "lp_hoy": 80,
-   "partidas": 52,
-   "victorias": 32,
-   "derrotas": 20,
-   "racha": 1
   },
   {
    "puesto": 10,
