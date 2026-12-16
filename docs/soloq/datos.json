@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797447901478,
+ "actualizado": 1797450189185,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -105,24 +105,24 @@
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
-   "liga": "Esmeralda IV · 4 LP",
-   "lp_hoy": 4,
-   "partidas": 97,
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": 0,
+   "partidas": 98,
    "victorias": 46,
-   "derrotas": 51,
-   "racha": -1
+   "derrotas": 52,
+   "racha": -2
   },
   {
    "puesto": 9,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
-   "liga": "Platino I · 50 LP",
-   "lp_hoy": -69,
-   "partidas": 97,
-   "victorias": 42,
+   "liga": "Platino I · 69 LP",
+   "lp_hoy": -50,
+   "partidas": 98,
+   "victorias": 43,
    "derrotas": 55,
-   "racha": -2
+   "racha": 1
   },
   {
    "puesto": 10,
