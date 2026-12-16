@@ -19729,9 +19729,9 @@
       "solo": {
         "tier": "GOLD",
         "rank": "I",
-        "lp": 12,
-        "wins": 301,
-        "losses": 289
+        "lp": 23,
+        "wins": 303,
+        "losses": 291
       },
       "flex": {
         "tier": "SILVER",
@@ -19866,19 +19866,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": false,
-      "solo": {
-        "tier": "PLATINUM",
-        "rank": "II",
-        "lp": 55,
-        "wins": 42,
-        "losses": 35
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "III",
         "lp": 50,
         "wins": 41,
         "losses": 28
+      },
+      "solo": {
+        "tier": "PLATINUM",
+        "rank": "II",
+        "lp": 55,
+        "wins": 42,
+        "losses": 35
       }
     },
     "rdv canyon#rdv": {
@@ -19906,19 +19906,19 @@
       "slug": "giroroo",
       "alias": "Giroroo",
       "principal": true,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 29,
-        "wins": 89,
-        "losses": 87
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "I",
         "lp": 53,
         "wins": 31,
         "losses": 37
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 0,
+        "wins": 93,
+        "losses": 92
       }
     },
     "飛 べ#rdv": {
@@ -19956,8 +19956,8 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "IV",
-        "lp": 28,
-        "wins": 194,
+        "lp": 47,
+        "wins": 195,
         "losses": 195
       }
     },
@@ -19968,10 +19968,10 @@
       "principal": false,
       "solo": {
         "tier": "PLATINUM",
-        "rank": "III",
-        "lp": 53,
-        "wins": 94,
-        "losses": 96
+        "rank": "II",
+        "lp": 10,
+        "wins": 97,
+        "losses": 97
       },
       "flex": {
         "tier": "SILVER",
