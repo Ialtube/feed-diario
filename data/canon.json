@@ -348,6 +348,10 @@
         {
           "fecha": "2026-11-12",
           "texto": "Farolillo Rojo del Reto"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "Cumplidor del reto"
         }
       ],
       "arcos": [
@@ -370,6 +374,11 @@
           "tipo": "caída",
           "texto": "Del trono del reto al último puesto sin jugar en él; el castigo es una partida de soporte con Teemo.",
           "fecha": "2026-11-12"
+        },
+        {
+          "tipo": "redención",
+          "texto": "Del farolillo a Esmeralda con el mínimo cumplido; ahora le toca no tirarlo.",
+          "fecha": "2026-12-16"
         }
       ]
     },
@@ -398,6 +407,10 @@
         {
           "fecha": "2026-12-14",
           "texto": "el padre de acogida"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "el tercero por ausencia"
         }
       ],
       "rasgos": [
@@ -1140,6 +1153,10 @@
         {
           "fecha": "2026-12-15",
           "texto": "el dueño del Teemo"
+        },
+        {
+          "fecha": "2026-12-16",
+          "texto": "el de las catorce horas"
         }
       ],
       "rasgos": [
@@ -1177,6 +1194,11 @@
           "tipo": "caída",
           "texto": "Del invicto de las siete larvas al 0–5 del viernes: la jungla también madruga, y él no ha tocado la cuenta del reto mientras se hunde en la otra.",
           "fecha": "2026-12-12"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Juega más que nadie en todas partes menos en la cuenta del reto, y el farolillo se le está quedando pegado.",
+          "fecha": "2026-12-16"
         }
       ]
     },
@@ -1342,6 +1364,11 @@
           "tipo": "caída",
           "texto": "Diez partidas en un día, 3–7, y del primer puesto del reto al tercero.",
           "fecha": "2026-12-09"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Fuera del podio a siete días del final, con 160 partidas y el Aspirante a quinientos puntos.",
+          "fecha": "2026-12-16"
         }
       ]
     }
@@ -1488,6 +1515,11 @@
           "fecha": "2026-12-13",
           "campo": "estado",
           "texto": "Encontró la cláusula del director ampliando su propia foto de la pizarra; la Gaceta la publicó antes que ella."
+        },
+        {
+          "fecha": "2026-12-16",
+          "campo": "estado",
+          "texto": "Encontró el acta fundacional del Rincón en el registro de la Lonja; la Gaceta la publicó antes que ella, otra vez"
         }
       ]
     },
@@ -1688,6 +1720,11 @@
           "fecha": "2026-12-15",
           "campo": "estado",
           "texto": "Vive en la acera entre el Rincón y la Gaceta; acertó los tres mercados del lunes y nadie apostó"
+        },
+        {
+          "fecha": "2026-12-16",
+          "campo": "estado",
+          "texto": "Gana su apuesta fundacional cada mañana que sale el periódico; sigue durmiendo en la acera"
         }
       ]
     },
@@ -1952,6 +1989,11 @@
           "fecha": "2026-12-14",
           "campo": "estado",
           "texto": "Ha encontrado el agujero de la cláusula: no despide a Barbanegra, lo traslada"
+        },
+        {
+          "fecha": "2026-12-16",
+          "campo": "estado",
+          "texto": "Todo Runeterra sabe ya que el periódico nació de una apuesta suya contra Barbanegra, y que la va perdiendo"
         }
       ]
     },
@@ -2111,6 +2153,11 @@
           "fecha": "2026-12-15",
           "campo": "estado",
           "texto": "Un anuncio por palabras del Rincón busca becario que no llegue mojado de lluvia de Noxus; él ha dejado de llevar la túnica"
+        },
+        {
+          "fecha": "2026-12-16",
+          "campo": "estado",
+          "texto": "Llegó seco a la redacción el día que la Gaceta publicó el acta; nadie le ha preguntado nada todavía"
         }
       ]
     },
@@ -2128,6 +2175,11 @@
           "fecha": "2026-12-15",
           "campo": "relacion",
           "texto": "Ha cambiado la etiqueta de las setas: ya no espera a TheTrevur, espera a Giroroo"
+        },
+        {
+          "fecha": "2026-12-16",
+          "campo": "estado",
+          "texto": "Ha escrito el nombre de Giroroo en las setas"
         }
       ]
     },
@@ -2281,6 +2333,10 @@
         },
         {
           "fecha": "2026-12-15",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
           "estado": "escalando"
         }
       ],
@@ -2511,6 +2567,13 @@
           "resumen": "Una Diana le farmea sesenta súbditos más a su Aurora a las seis de la tarde; a la una menos trece la elige él y un Malzahar 11/4/13 le saca 65 súbditos y 4.629 de oro. Locke 9/2/4 en medio. 2–1.",
           "titulares": [
             "El Barón copia a la Diana que le dejó sin súbditos"
+          ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "El Barón estrena a Kassadin tras 246 partidas y lo pierde 4/10/7 ante un Locke 13/4/6. Entre sus dos cuentas, ocho partidas y cuatro victorias.",
+          "titulares": [
+            "Kassadin vino del Vacío para esto"
           ]
         }
       ]
@@ -3468,6 +3531,13 @@
           "titulares": [
             "Corredor sin domicilio, con tres aciertos"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "La fiscal Hexwick encuentra el acta fundacional: el Rincón nació de una apuesta entre Barbanegra (una portada al día) y Plumanegra (que no). La Gaceta la publica a las seis de la mañana; Candil llega seco a las ocho.",
+          "titulares": [
+            "La Gaceta encuentra el acta fundacional del Rincón antes que el Rincón"
+          ]
         }
       ],
       "estados": [
@@ -3553,6 +3623,10 @@
         },
         {
           "fecha": "2026-12-15",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
           "estado": "escalando"
         }
       ]
@@ -4153,6 +4227,13 @@
           "titulares": [
             "Alta médica con nueve muertes"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "GSJoseador gana con Malphite, su maldición, en el reto, y con un Zaahen que da la primera sangre y muere tres veces antes del minuto diez en el mismo punto.",
+          "titulares": [
+            "Primera sangre a los dos minutos y tres recaídas antes del diez"
+          ]
         }
       ]
     },
@@ -4537,6 +4618,13 @@
           "titulares": [
             "El Teemo ya tiene dueño"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "Día 46: Saiko cae al cuarto; GSJoseador segundo, Wôlf tercero sin jugar; TheTrevur cumple mínimo y objetivo; Fr4nux cae al noveno a cero; Giroroo sigue farolillo sin abrir la cuenta.",
+          "titulares": [
+            "Se cruzaron en la puerta"
+          ]
         }
       ]
     },
@@ -4726,6 +4814,13 @@
           "fecha": "2026-12-14",
           "resumen": "Un Ezreal rival 20/4/10 deja el Yasuo de iPredatoRz en 5/11/4. Xayah denuncia a iPredatoRz tras un 1/12/4 ante una Samira, y Katarina a Fr4nux por sacarla de tirador.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "Talon demanda a Wôlf: once muertes en 45 minutos pese a tres larvas y tres dragones. Leguleyo alega los objetivos; visto para sentencia.",
+          "titulares": [
+            "Seis objetivos grandes como atenuante"
+          ]
         }
       ]
     },
@@ -5078,6 +5173,10 @@
         {
           "fecha": "2026-12-11",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5169,6 +5268,11 @@
           "titulares": [
             "Urgot cambia de liga sin pedir permiso"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "TheTrevur va 5–2 con Urgot, sube 140, llega a Esmeralda (su objetivo) y a 54 partidas, cuatro por encima del mínimo. Del farolillo al sexto puesto.",
+          "titulares": []
         }
       ]
     },
@@ -5380,6 +5484,10 @@
         {
           "fecha": "2026-12-15",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-16",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5416,6 +5524,13 @@
           "resumen": "El jurado vota devolver a Ezreal al centro de acogida; Wôlf lo saca cinco veces: dos victorias y luego tres derrotas seguidas, una con cuatro muertes en la misma baldosa.",
           "titulares": [
             "«Los sitios los visito una vez»"
+          ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "Contra el veredicto del jurado, Wôlf saca dos veces a Ezreal y gana las dos (22/9/17 con once duelos y 13/6/9): Ezreal se queda en su casa.",
+          "titulares": [
+            "Ezreal no vuelve al centro"
           ]
         }
       ]
@@ -5542,6 +5657,10 @@
         {
           "fecha": "2026-12-15",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -5583,6 +5702,13 @@
           "resumen": "Wôlf gana seis de nueve y cinco seguidas, todo fuera del reto; la cuenta que compite sigue cuarta, Esmeralda I y dos puntos, a 498 del Aspirante. Saiko pierde el Diamante y sigue segunda.",
           "titulares": [
             "Cinco seguidas donde no puntúan"
+          ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "Saiko 1–4, −75, se queda con cero puntos y cae del segundo al cuarto. GSJoseador gana con Malphite y vuelve a ser segundo; Wôlf sube al tercero sin jugar en el reto. Siete días.",
+          "titulares": [
+            "Saiko baja del podio y aterriza en el cero exacto"
           ]
         }
       ]
@@ -5647,6 +5773,10 @@
         {
           "fecha": "2026-12-13",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5669,6 +5799,13 @@
           "resumen": "Giroroo, 3–2: gana con un Ornn que hace el 7,8 % del daño y pierde con Cho'Gath (0–3 en la hemeroteca) y noventa pings.",
           "titulares": [
             "Ornn aclara que él fabrica los objetos, no los usa"
+          ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "Giroroo juega diez de 07:46 a casi las diez de la noche (4–6): tres Kayn ganados a mediodía y luego un Gangplank 15/3/7 le saca 10.120 de oro a su Ornn. Pierde 45 puntos y una división en la principal; la del reto, sin abrir.",
+          "titulares": [
+            "Catorce horas de turno y el pirata se lleva la paga"
           ]
         }
       ]
@@ -5695,6 +5832,10 @@
         {
           "fecha": "2026-12-15",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-16",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5716,6 +5857,13 @@
           "fecha": "2026-12-15",
           "resumen": "Sexta derrota seguida en el reto; sigue a cero, séptimo, con el Maestro a 800 y ocho días.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-16",
+          "resumen": "El Barón rompe la racha a la primera con un Ekko a las 20:05, vuelve a cero tras dos derrotas y una Ahri a las 00:49 le deja en 19. El periódico rectifica: ya no está a cero.",
+          "titulares": [
+            "El Barón tiene puntos y esta casa rectifica"
+          ]
         }
       ]
     }
@@ -5892,6 +6040,10 @@
     {
       "fecha": "2026-12-15",
       "texto": "Los lunes Wôlf empieza a las seis de la tarde y no suelta el teclado hasta medianoche, fuera del reto."
+    },
+    {
+      "fecha": "2026-12-16",
+      "texto": "Los martes Giroroo abre la SoloQ antes de las ocho de la mañana y no la cierra hasta casi las diez de la noche."
     }
   ],
   "chistes": [
@@ -6043,9 +6195,10 @@
         "2026-11-14",
         "2026-11-17",
         "2026-11-18",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-16"
       ],
-      "usos": 4
+      "usos": 5
     },
     {
       "texto": "el turno de catorce",
@@ -6159,6 +6312,13 @@
       "texto": "la cuenta que compite",
       "fechas": [
         "2026-12-15"
+      ],
+      "usos": 1
+    },
+    {
+      "texto": "el farolillo del reto",
+      "fechas": [
+        "2026-12-16"
       ],
       "usos": 1
     }
@@ -6649,6 +6809,24 @@
       "jugador": "wolf",
       "motivo": "Sacado cinco veces en una noche pese al veredicto del jurado; las tres últimas, derrotas",
       "fecha": "2026-12-15"
+    },
+    {
+      "campeon": "Talon",
+      "jugador": "wolf",
+      "motivo": "Once muertes en 45 minutos, diez después del minuto veinte, pese a llevarse tres larvas y tres dragones",
+      "fecha": "2026-12-16"
+    },
+    {
+      "campeon": "Kassadin",
+      "jugador": "grangalax",
+      "motivo": "Estrenado tras 246 partidas de espera y perdido 4/10/7 ante un Locke 13/4/6",
+      "fecha": "2026-12-16"
+    },
+    {
+      "campeon": "Ornn",
+      "jugador": "giroroo",
+      "motivo": "Puesto a forjar para un Gangplank 15/3/7 que acabó con 10.120 de oro más",
+      "fecha": "2026-12-16"
     }
   ]
 }
