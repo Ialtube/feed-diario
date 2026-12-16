@@ -20091,9 +20091,9 @@
       "solo": {
         "tier": "GOLD",
         "rank": "I",
-        "lp": 23,
+        "lp": 5,
         "wins": 303,
-        "losses": 291
+        "losses": 292
       },
       "flex": {
         "tier": "SILVER",
@@ -20108,19 +20108,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": true,
-      "flex": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 1,
-        "wins": 79,
-        "losses": 65
-      },
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 23,
         "wins": 74,
         "losses": 71
+      },
+      "flex": {
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 1,
+        "wins": 79,
+        "losses": 65
       }
     },
     "wôlf172#1075": {
@@ -20270,10 +20270,10 @@
       "principal": true,
       "solo": {
         "tier": "EMERALD",
-        "rank": "II",
-        "lp": 55,
-        "wins": 94,
-        "losses": 95
+        "rank": "I",
+        "lp": 10,
+        "wins": 98,
+        "losses": 96
       },
       "flex": {
         "tier": "PLATINUM",
@@ -20331,9 +20331,9 @@
       "solo": {
         "tier": "PLATINUM",
         "rank": "II",
-        "lp": 10,
-        "wins": 97,
-        "losses": 97
+        "lp": 8,
+        "wins": 98,
+        "losses": 98
       },
       "flex": {
         "tier": "SILVER",
