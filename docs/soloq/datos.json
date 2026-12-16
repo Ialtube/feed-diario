@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797379021212,
+ "actualizado": 1797423309124,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -66,6 +66,18 @@
   },
   {
    "puesto": 5,
+   "nombre": "TheTrevur",
+   "apodo": "Urgod",
+   "riot_id": "Grred#6577",
+   "liga": "Esmeralda IV · 75 LP",
+   "lp_hoy": 30,
+   "partidas": 55,
+   "victorias": 35,
+   "derrotas": 20,
+   "racha": 4
+  },
+  {
+   "puesto": 6,
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
@@ -75,18 +87,6 @@
    "victorias": 41,
    "derrotas": 46,
    "racha": -2
-  },
-  {
-   "puesto": 6,
-   "nombre": "TheTrevur",
-   "apodo": "Urgod",
-   "riot_id": "Grred#6577",
-   "liga": "Esmeralda IV · 45 LP",
-   "lp_hoy": 0,
-   "partidas": 54,
-   "victorias": 34,
-   "derrotas": 20,
-   "racha": 3
   },
   {
    "puesto": 7,
