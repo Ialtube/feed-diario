@@ -20632,9 +20632,9 @@
       "principal": true,
       "solo": {
         "tier": "EMERALD",
-        "rank": "II",
-        "lp": 64,
-        "wins": 100,
+        "rank": "I",
+        "lp": 2,
+        "wins": 102,
         "losses": 100
       },
       "flex": {
