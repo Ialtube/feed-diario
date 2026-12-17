@@ -1,0 +1,177 @@
+{
+  "piezas": [
+    {
+      "angulo": "a1", "peso": "grande", "portada": true, "formato": "crónica", "hilo": "la-moneda",
+      "seccion": "SOLOQ CHALLENGE", "player": "grangalax",
+      "headline": "La luz de Dierophant se funde en Platino",
+      "subtitulo": "Siete partidas en la cuenta nueva, dos victorias y adiós a Esmeralda. Maestro queda a 852 puntos y seis días.",
+      "body": "Dierophant se apuntó al SoloQ Challenge con un grito de guerra que entonces parecía una broma: «Que la luz de grangalax me guíe». Hoy Dierophant manda desde Diamante II. La luz ha pasado la tarde buscando el interruptor en Platino.\n\nEl Barón de la Moneda abrió la cuenta nueva a las tres de la tarde y no la soltó hasta las diez menos diez de la noche. Siete partidas, dos victorias. Por el camino probó un Viktor de tirador, dos Ekko, una Zoe que murió trece veces y un Hwei que murió nueve. En algún momento entre la merienda y la cena, Esmeralda IV le devolvió a Platino con la misma ceremonia con la que un portero devuelve a la calle a un menor: sin mirarle a la cara.\n\nSe apuntó prometiendo Maestro. Le quedan seis días y 852 puntos, que es como ganar de golpe todo lo que no ha ganado en cuarenta y siete. El tablón ya le ha colgado el cartel de Donante de LP: gana el 43 % de lo que juega en el reto. El resto lo dona.\n\nPor la mañana, en la cuenta de siempre, había perdido un Fizz 9/9/3 contra una Aurora que acabó 12/4/11. Era el calentamiento.\n\nDierophant, de momento, no ha cambiado de grito.",
+      "meme": {"plantilla": "pigeon", "lineas": ["Showmanco", "Platino I con 48 puntos", "¿Esto es el camino a Maestro?"]},
+      "pie": "En Targon lo llaman ascensión. En Platino, mudanza."
+    },
+    {
+      "angulo": "a4", "peso": "grande", "formato": "reportaje", "hilo": "la-resaca-del-segador",
+      "seccion": "SOCIEDAD",
+      "headline": "Siete horas en la Grieta y la llave en el bolsillo",
+      "subtitulo": "Giroroo juega trece partidas en su cuenta de siempre, pierde una división y deja la del challenge como estaba: cerrada y última.",
+      "body": "A las siete y media de la mañana, con el resto del grupo dormido, Giroroo ya estaba en la calle de arriba con un Ornn al que un Smolder le sacó 6.544 de oro. A las ocho menos cuatro de la tarde seguía allí, con otro Ornn. Entre medias, trece partidas, siete horas largas y un 6–7 que la Comisaría de Piltover ha archivado como «empate con daños».\n\nLo que no hubo, otra vez, fue una sola partida en la cuenta nueva. La del challenge está quieta desde un remake del día 14: Platino II, farolillo rojo, a 132 puntos de la Esmeralda que juró. En la quedada, el Teemo sigue afilando las setas que llevan su nombre.\n\nMientras tanto, la principal pagó la factura: de Esmeralda I a Esmeralda II, 46 puntos menos. Por el camino estrenó Garen, encadenó tres derrotas seguidas entre las seis y las ocho de la tarde y pasó 37 minutos mirando la pantalla gris. Ganó la última. Por costumbre, no por necesidad.\n\nHay quien entrena para un examen. Giroroo entrena para no presentarse.",
+      "campeon": "Ornn",
+      "pie": "Ornn forja en la montaña. Giroroo, en la cuenta equivocada."
+    },
+    {
+      "angulo": "a20", "peso": "mediana", "formato": "noticia", "hilo": "cinco-puntos-y-catorce-dias",
+      "seccion": "VAR", "player": "gsjoseador",
+      "headline": "Diamante sin mancharse las manos",
+      "subtitulo": "GSJoseador gana sus dos partidas del día sin un solo asesinato y entra en Diamante IV.",
+      "body": "El Observatorio del Monte Targon ha revisado la grabación dos veces. GSJoseador ganó con una Lissandra 0/4/16 y después con un Ornn 0/2/7: ni un asesinato en cincuenta y cinco minutos, cincuenta y cuatro puntos más y la puerta de Diamante IV abierta de par en par.\n\nSe apuntó al reto gritando «Top damage del equipo». Ha llegado a Diamante como un notario: firmando lo que matan otros.\n\nEs segundo, a dos divisiones de Dierophant. Le quedan seis días para descubrir para qué sirve el botón de atacar.",
+      "meme": {"plantilla": "success", "lineas": ["Cero asesinatos en dos partidas", "Ascenso a Diamante"]},
+      "pie": "El Observatorio de Targon no encuentra el arma del crimen."
+    },
+    {
+      "angulo": "a3", "peso": "mediana", "formato": "crónica deportiva", "seccion": "DEPORTES",
+      "headline": "Le robaron la calle y volvió a por ella con otra cara",
+      "subtitulo": "Wôlf cae en el centro con Akshan ante un Zed y se resarce con un Ezreal de seis duelos ganados.",
+      "body": "La primera fue un atraco a plena luz. Wôlf se puso Akshan a las cuatro menos cuarto y un Zed le pasó por encima: 11/6/7 el ninja, 2/10/10 el lobo y 6.834 de oro de diferencia en treinta y ocho minutos. Una muerte cada cuatro minutos, con la puntualidad de un tren de Piltover.\n\nSiete minutos después volvía al centro con Ezreal, el campeón que el jurado le mandó recuperar, y salió otro jugador: seis duelos ganados en solitario, el 30,7 % del daño del equipo y una Lissandra rival que acabó 5/10/13. También murió diez veces, eso sí. Wôlf cambia de campeón, no de costumbres.\n\nVeinte muertes en dos partidas. El robot le ha dado el cartel de peor del día; esta casa le da la crónica deportiva, que es peor.\n\nAquí sale la hora."
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "entrevista", "seccion": "CULTURA",
+      "player": "grangalax", "hilo": "el-sindicato-cambia-de-bando", "entrevistado": "Zoe", "campeon": "Zoe",
+      "headline": "Zoe pide que le devuelvan las trece vidas",
+      "body": "La Biblioteca de Shurima ha localizado a Zoe, Aspecto del Crepúsculo, en la ventanilla de reclamaciones. Viene de morir trece veces en treinta y cuatro minutos en manos del Barón de la Moneda, a las cinco de la tarde y en la cuenta nueva.\n\n—¿Cómo se encuentra?\n\n—Mareada. Yo abro portales para escapar, no para entregarme. Él los cruzaba todos hacia el mismo lado.\n\n—Seis asesinatos tampoco está tan mal.\n\n—Seis asesinatos y trece muertes. En mi plano eso se llama donación.\n\n—¿Qué le diría?\n\n—Que la burbuja se lanza al enemigo, no al hueco entre dos enemigos.\n\n—¿Volvería con él?\n\n—Ya he firmado la denuncia. Me han dicho que hay cola: un Kassadin, una Diana… Por lo visto el Barón no estrena campeones. Los consume."
+    },
+    {
+      "angulo": null, "peso": "mediana", "formato": "editorial", "seccion": "OPINIÓN",
+      "hilo": "la-clausula-de-la-corona",
+      "headline": "Este director no le debe nada a nadie",
+      "body": "Esta casa no va a entrar en el juego de quienes buscan en un acta vieja una deuda que no existe. Ayer, la fiscal Lucrecia Hexwick pidió en el registro de la Lonja la segunda página del acta fundacional del Rincón. Se la dieron. Esta dirección lamenta que la Lonja no tenga nada mejor que hacer.\n\nPara que conste: no hay ninguna cláusula que obligue a este director a pagar una corona a Barbanegra por cada edición que sale a la calle. Y si la hubiera, este periódico va por el número 67, una cantidad perfectamente asumible para un director con nómina. Que este director no tenga nómina es otro asunto.\n\nBarbanegra seguirá en su puesto porque es un profesional. Que duerma en la acera es una decisión de estilo.\n\nEsta casa saldrá mañana, como siempre. Por desgracia para algunos bolsillos."
+    },
+    {
+      "angulo": "a12", "peso": "mediana", "formato": "perfil", "seccion": "EL FARO DE LA ESPERANZA",
+      "headline": "El mejor del día es el último del reto",
+      "body": "El Faro de la Esperanza tiene que alumbrar al mejor del día, y hoy la normativa escuece: es Giroroo, farolillo rojo del challenge. De los tres que jugaron, nadie terminó mejor. Eso dice poco de Giroroo y mucho de los otros dos.\n\nEl becario Tobías Candil, que firma el Faro a la luz de las velas, rescata un Malphite de mediodía: veintidós minutos, cinco asesinatos, cero muertes y cuatro duelos ganados ante una Ahri que terminó 1/6/0. Una roca que no se movió de su sitio, y no hizo falta.\n\nY un Wukong de las siete y veinte, 9/3/7, metido en el 57,1 % de las peleas: la mejor partida del día dentro de una derrota.\n\nCandil la ha enmarcado. Tiene buena mano para encontrar cosas que nadie le ha pedido.",
+      "campeon": "Malphite"
+    },
+    {
+      "angulo": null, "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE",
+      "player": "thetrevur", "hilo": "el-reto-de-las-cuentas-nuevas",
+      "headline": "Urgod adelanta y se acuesta en blanco",
+      "body": "TheTrevur jugó cinco Urgot en el reto, ganó dos, sumó 30 puntos y adelantó a iPredatoRz hasta el quinto puesto. Cerró pasadas las doce de la noche con un 0/6/0 en veintidós minutos. Ni la tenaza se llevó a nadie."
+    },
+    {
+      "angulo": null, "peso": "breve", "formato": "telegrama", "seccion": "SOLOQ CHALLENGE",
+      "player": "fr4nux", "hilo": "carry-not-found",
+      "headline": "Esmeralda IV, cero puntos, un pie fuera",
+      "body": "FR4NUX JUEGA TRES EN EL RETO Y GANA UNA. STOP. EL TABLÓN LO DEJA EN ESMERALDA IV CON CERO PUNTOS. STOP. ABAJO, EN PLATINO, EL BARÓN YA LE HA GUARDADO SITIO. STOP. HEXTECH SIGUE BUSCANDO EL DAÑO; AHORA TAMBIÉN LOS PUNTOS. STOP."
+    },
+    {
+      "angulo": null, "peso": "breve", "formato": "breve", "seccion": "ECONOMÍA",
+      "headline": "Nadie juega y el bote engorda",
+      "body": "El Sorteo de la Grieta se queda sin boletos y el bote sigue en 6.000. La combinación ganadora salió de las muertes del día: 54 de Giroroo, 20 de Wôlf y 9 de grangalax, que por una vez se queda con el número pequeño."
+    },
+    {
+      "angulo": "a7", "peso": "breve", "formato": "parte meteorológico", "seccion": "EL TIEMPO",
+      "headline": "Niebla espesa sobre la calle de arriba",
+      "body": "Madame Niebla informa: Giroroo pasó 37 minutos en la pantalla gris, el 8,7 % de su jornada. Visibilidad nula desde las siete y media de la mañana y sequía total sobre la cuenta del challenge, donde no cae una partida desde el día 14."
+    },
+    {
+      "angulo": "a18", "peso": "breve", "formato": "breve", "seccion": "CULTURA",
+      "headline": "Demacia no se rinde, solo tarda",
+      "body": "Tras cien partidas registradas sin tocarlo, Giroroo estrenó Garen: ocho muertes, cuarenta y cuatro minutos y victoria. Demacia nunca se rinde. A veces solo necesita tres cuartos de hora para acordarse de ganar."
+    },
+    {
+      "angulo": "a31", "peso": "breve", "formato": "hace una semana", "seccion": "CULTURA", "player": "grangalax",
+      "headline": "El jueves pasado, el Barón invicto",
+      "body": "Hace una semana, la portada era «Radio Zaun emite en dos frecuencias y en una de ellas se muere», y grangalax cerraba el día 1–0. Este jueves cerró 2–5 en la cuenta nueva y 0–1 en la de siempre. La hemeroteca no se burla. Solo espera."
+    }
+  ],
+  "tiempo": [
+    {"jugador": "wolf", "texto": "Tormenta en el centro: diez muertes con Akshan y otras diez con Ezreal. La niebla no distingue entre la derrota y la victoria."},
+    {"jugador": "grangalax", "texto": "Bajada brusca de presión de Esmeralda a Platino. Se esperan rachas de Ekko con visibilidad reducida hasta el final del reto."},
+    {"jugador": "giroroo", "texto": "Treinta y siete minutos de gris repartidos en trece partidas. Llovizna persistente en la principal; sequía absoluta en la cuenta nueva."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "El Barón juega siete en la cuenta nueva (2–5, −71) y pierde Esmeralda IV y se queda en Platino I con 48; Maestro a 852 y seis días. Por la mañana, Fizz 9/9/3 ante una Aurora 12/4/11.", "protagonistas": ["grangalax"]},
+      {"id": "la-resaca-del-segador", "accion": "avanzar", "resumen": "Trece partidas en la principal (6–7, siete horas largas): pierde Esmeralda I, estrena Garen y ni toca la cuenta del challenge, quieta desde el remake del 14. Mejor del día y farolillo rojo a la vez."},
+      {"id": "cinco-puntos-y-catorce-dias", "accion": "avanzar", "estado": "desenlace", "resumen": "GSJoseador gana dos sin un asesinato, +54, entra en Diamante IV con 38 y sigue segundo a dos divisiones de Dierophant. Wôlf y Saiko no juegan el reto. Seis días."},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "resumen": "Día 47: TheTrevur 2–3 y +30, sube al quinto adelantando a iPredatoRz; Fr4nux 1–2, en Esmeralda IV con cero; grangalax, en Platino I, cae al noveno."},
+      {"id": "carry-not-found", "accion": "avanzar", "resumen": "Fr4nux juega tres en el reto, gana una y se queda en Esmeralda IV con cero puntos, al borde de perder el objetivo que ya había cumplido."},
+      {"id": "el-sindicato-cambia-de-bando", "accion": "avanzar", "resumen": "Zoe denuncia al Barón tras trece muertes en treinta y cuatro minutos; Akshan, a Wôlf, por un Zed que le sacó 6.834 de oro."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "resumen": "La Gaceta publica la segunda página del acta, con la corona por edición, antes que el Rincón; sus fuentes «llegan secas» a la redacción."},
+      {"id": "la-clausula-de-la-corona", "accion": "abrir", "titulo": "La cláusula de la corona", "reparto": ["Fiscal Lucrecia Hexwick", "Don Evaristo Plumanegra"], "resumen": "Hexwick saca del registro de la Lonja la segunda página del acta fundacional: el director pagaría a Barbanegra una corona por edición publicada. Plumanegra lo niega en un editorial que lo confirma."}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "la luz fundida", "arco": {"tipo": "caída", "texto": "Fuera de Esmeralda en el reto en el que prometió Maestro: seis días para no terminarlo en Platino."}},
+      "gsjoseador": {"apodo": "el notario de Diamante"}
+    },
+    "elenco": [
+      {"nombre": "Fiscal Lucrecia Hexwick", "estado": "Tiene la segunda página del acta fundacional; la Gaceta, una copia"},
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Ha firmado un editorial negando una deuda de una corona por edición, y nadie le había preguntado"},
+      {"nombre": "Tobías Candil", "estado": "Enmarca partidas que nadie le pide; la Gaceta cita fuentes que llegan secas"}
+    ],
+    "costumbres": ["Los miércoles sin Flex, Giroroo abre la cuenta de siempre a las siete y media de la mañana y no la suelta hasta las ocho de la tarde; la del reto, ni la mira."],
+    "chistes": ["la luz de grangalax"],
+    "sindicato": [
+      {"campeon": "Zoe", "jugador": "grangalax", "motivo": "Trece muertes en treinta y cuatro minutos en la cuenta nueva, la tarde en que el Barón cayó a Platino"},
+      {"campeon": "Akshan", "jugador": "wolf", "motivo": "2/10/10 en el centro ante un Zed 11/6/7 que le sacó 6.834 de oro"}
+    ]
+  },
+  "gaceta": {
+    "titular": "¡EL RINCÓN DEBE 67 CORONAS Y LA GACETA TIENE EL RECIBO!",
+    "cuerpo": "Mientras Plumanegra escribe editoriales para negar una deuda por la que NADIE le había preguntado, LA GACETA publica lo que el Rincón esconde: la segunda página del acta, con su firma y su cláusula, ¡UNA CORONA POR EDICIÓN! Fuentes de toda solvencia, que llegaron secas a nuestra redacción, nos la trajeron antes del amanecer.\n\nY ya puestos: el Rincón se ríe del Barón por bajar a Platino. ¡DOS VICTORIAS EN UN SOLO DÍA! Más de las que ese periódico le ha ganado a esta casa en todo el mes.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 47: 94)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 94", "Mínimo de 50"], "filas": [
+       ["Saiko", "160", "+66", "Cumplido"],
+       ["Wôlf", "104", "+10", "Cumplido"],
+       ["Dierophant", "104", "+10", "Cumplido"],
+       ["grangalax", "99", "+5", "Cumplido"],
+       ["Fr4nux", "98", "+4", "Cumplido"],
+       ["GSJoseador", "92", "−2", "Cumplido"],
+       ["Giroroo", "89", "−5", "Cumplido"],
+       ["iPredatoRz", "87", "−7", "Cumplido"],
+       ["RDV Canyon", "63", "−31", "Cumplido"],
+       ["TheTrevur", "59", "−35", "Cumplido"]
+     ]},
+     "pie": "grangalax se adelanta cinco partidas al calendario y las gasta en bajar a Platino. Giroroo va con cinco de retraso y ni se ha enterado."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Dónde termina Showmanco el SoloQ Challenge?", "opciones": ["Vuelve a Esmeralda", "Se queda en Platino I", "Sigue bajando"], "juicio": false},
+  "manana": [
+    {"texto": "¿Vuelve grangalax a Esmeralda antes de que Dierophant cambie de grito?"},
+    {"texto": "¿Mata GSJoseador a alguien en Diamante?"},
+    {"texto": "¿Aguanta Fr4nux en Esmeralda IV con cero puntos?"}
+  ],
+  "promesas": [
+    {"n": 1, "texto": "No. Giroroo jugó trece partidas, todas en la cuenta de siempre. La del reto sigue con un remake del día 14 como última noticia, y el Teemo ya ni la vigila: la da por suya."},
+    {"n": 2, "texto": "Ni una cosa ni otra: Saiko no jugó. Sigue cuarta, en Esmeralda I con cero puntos, que es la manera más tranquila de no recuperar nada."},
+    {"n": 3, "texto": "No. Wôlf jugó dos partidas, un Akshan y un Ezreal, y las dos en su cuenta de siempre. El tercer puesto le sigue cayendo del cielo, y él sigue sin mirar arriba."}
+  ],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Pasarás siete horas en tu calle. La que puntúa seguirá con la puerta cerrada y un Teemo en el felpudo."},
+    {"signo": "Jungla", "texto": "Harás 63.047 de daño a objetivos y casi cien pings en la misma partida. Los objetivos no contestan. Tu equipo, tampoco."},
+    {"signo": "Mid", "texto": "Un Zed te cobrará casi siete mil de oro de peaje. Pagarás con Akshan y volverás con Ezreal, que sale más barato."},
+    {"signo": "Tirador", "texto": "Cero puntos en Esmeralda IV. Cada derrota es una puerta, y detrás está Platino con el Barón poniendo la mesa."},
+    {"signo": "Soporte", "texto": "Seguirás cuarta sin jugar. Hay soportes que ayudan más cuando no se conectan."}
+  ],
+  "columna": {
+    "titulo": "Treinta y ocho minutos de jubilación",
+    "autor": "Un Súbdito Anónimo",
+    "cuerpo": [
+      "Soy un súbdito de la calle central. Ayer, a las cuatro menos cuarto, tuve un golpe de suerte: me tocó delante del Akshan de Wôlf.",
+      "Normalmente un súbdito vive treinta segundos. Llegas, te pegan, te mueres y alguien cobra por ti. Ayer no. El Akshan que nos tocaba se pasó la tarde en otra parte: cruzaba hacia el Zed, se moría, volvía, nos miraba de reojo y volvía a cruzar. Diez veces.",
+      "Se llevó a ciento noventa y uno de los nuestros en treinta y ocho minutos. El Zed de enfrente se llevó sesenta y nueve más, y con más cariño. Allí la oleada no se jubila: se cobra como un alquiler.",
+      "Algunos de los míos llegamos a la torre enemiga sin un rasguño y nos miramos sin saber qué hacer, como quien encuentra una cartera en el suelo y nadie la reclama.",
+      "Gracias, Wôlf. Vuelve cuando quieras. Pero vuelve con Akshan."
+    ]
+  },
+  "especial": null,
+  "frase": "El que reza a una luz debería comprobar antes en qué liga está la bombilla.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}

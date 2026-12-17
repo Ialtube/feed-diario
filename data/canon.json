@@ -101,6 +101,10 @@
         {
           "fecha": "2026-12-15",
           "texto": "el alumno de la Diana"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "la luz fundida"
         }
       ],
       "rasgos": [
@@ -291,6 +295,11 @@
           "tipo": "caída",
           "texto": "Gana donde no cuenta y pierde donde sí: cinco derrotas seguidas en el reto, a cero de Esmeralda IV y séptimo.",
           "fecha": "2026-12-14"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Fuera de Esmeralda en el reto en el que prometió Maestro: seis días para no terminarlo en Platino.",
+          "fecha": "2026-12-17"
         }
       ]
     },
@@ -650,6 +659,10 @@
         {
           "fecha": "2026-11-18",
           "texto": "el de las dos vidas"
+        },
+        {
+          "fecha": "2026-12-17",
+          "texto": "el notario de Diamante"
         }
       ],
       "rasgos": [
@@ -1520,6 +1533,11 @@
           "fecha": "2026-12-16",
           "campo": "estado",
           "texto": "Encontró el acta fundacional del Rincón en el registro de la Lonja; la Gaceta la publicó antes que ella, otra vez"
+        },
+        {
+          "fecha": "2026-12-17",
+          "campo": "estado",
+          "texto": "Tiene la segunda página del acta fundacional; la Gaceta, una copia"
         }
       ]
     },
@@ -1994,6 +2012,11 @@
           "fecha": "2026-12-16",
           "campo": "estado",
           "texto": "Todo Runeterra sabe ya que el periódico nació de una apuesta suya contra Barbanegra, y que la va perdiendo"
+        },
+        {
+          "fecha": "2026-12-17",
+          "campo": "estado",
+          "texto": "Ha firmado un editorial negando una deuda de una corona por edición, y nadie le había preguntado"
         }
       ]
     },
@@ -2158,6 +2181,11 @@
           "fecha": "2026-12-16",
           "campo": "estado",
           "texto": "Llegó seco a la redacción el día que la Gaceta publicó el acta; nadie le ha preguntado nada todavía"
+        },
+        {
+          "fecha": "2026-12-17",
+          "campo": "estado",
+          "texto": "Enmarca partidas que nadie le pide; la Gaceta cita fuentes que llegan secas"
         }
       ]
     },
@@ -2337,6 +2365,10 @@
         },
         {
           "fecha": "2026-12-16",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-17",
           "estado": "escalando"
         }
       ],
@@ -2574,6 +2606,13 @@
           "resumen": "El Barón estrena a Kassadin tras 246 partidas y lo pierde 4/10/7 ante un Locke 13/4/6. Entre sus dos cuentas, ocho partidas y cuatro victorias.",
           "titulares": [
             "Kassadin vino del Vacío para esto"
+          ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "El Barón juega siete en la cuenta nueva (2–5, −71) y pierde Esmeralda IV y se queda en Platino I con 48; Maestro a 852 y seis días. Por la mañana, Fizz 9/9/3 ante una Aurora 12/4/11.",
+          "titulares": [
+            "La luz de Dierophant se funde en Platino"
           ]
         }
       ]
@@ -2892,6 +2931,13 @@
           "resumen": "Kalista 6/9/6 ante un Smolder 22/3/8: primer asesinato regalado antes del minuto cuatro, 18,7 % del daño cobrando el 22,7 % del oro. No toca el reto.",
           "titulares": [
             "Kalista denuncia a su propio tirador"
+          ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "Fr4nux juega tres en el reto, gana una y se queda en Esmeralda IV con cero puntos, al borde de perder el objetivo que ya había cumplido.",
+          "titulares": [
+            "Esmeralda IV, cero puntos, un pie fuera"
           ]
         }
       ]
@@ -3538,6 +3584,11 @@
           "titulares": [
             "La Gaceta encuentra el acta fundacional del Rincón antes que el Rincón"
           ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "La Gaceta publica la segunda página del acta, con la corona por edición, antes que el Rincón; sus fuentes «llegan secas» a la redacción.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -4625,6 +4676,13 @@
           "titulares": [
             "Se cruzaron en la puerta"
           ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "Día 47: TheTrevur 2–3 y +30, sube al quinto adelantando a iPredatoRz; Fr4nux 1–2, en Esmeralda IV con cero; grangalax, en Platino I, cae al noveno.",
+          "titulares": [
+            "Urgod adelanta y se acuesta en blanco"
+          ]
         }
       ]
     },
@@ -4820,6 +4878,13 @@
           "resumen": "Talon demanda a Wôlf: once muertes en 45 minutos pese a tres larvas y tres dragones. Leguleyo alega los objetivos; visto para sentencia.",
           "titulares": [
             "Seis objetivos grandes como atenuante"
+          ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "Zoe denuncia al Barón tras trece muertes en treinta y cuatro minutos; Akshan, a Wôlf, por un Zed que le sacó 6.834 de oro.",
+          "titulares": [
+            "Zoe pide que le devuelvan las trece vidas"
           ]
         }
       ]
@@ -5661,6 +5726,10 @@
         {
           "fecha": "2026-12-16",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-17",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -5709,6 +5778,13 @@
           "resumen": "Saiko 1–4, −75, se queda con cero puntos y cae del segundo al cuarto. GSJoseador gana con Malphite y vuelve a ser segundo; Wôlf sube al tercero sin jugar en el reto. Siete días.",
           "titulares": [
             "Saiko baja del podio y aterriza en el cero exacto"
+          ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "GSJoseador gana dos sin un asesinato, +54, entra en Diamante IV con 38 y sigue segundo a dos divisiones de Dierophant. Wôlf y Saiko no juegan el reto. Seis días.",
+          "titulares": [
+            "Diamante sin mancharse las manos"
           ]
         }
       ]
@@ -5807,6 +5883,13 @@
           "titulares": [
             "Catorce horas de turno y el pirata se lleva la paga"
           ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "resumen": "Trece partidas en la principal (6–7, siete horas largas): pierde Esmeralda I, estrena Garen y ni toca la cuenta del challenge, quieta desde el remake del 14. Mejor del día y farolillo rojo a la vez.",
+          "titulares": [
+            "Siete horas en la Grieta y la llave en el bolsillo"
+          ]
         }
       ]
     },
@@ -5863,6 +5946,32 @@
           "resumen": "El Barón rompe la racha a la primera con un Ekko a las 20:05, vuelve a cero tras dos derrotas y una Ahri a las 00:49 le deja en 19. El periódico rectifica: ya no está a cero.",
           "titulares": [
             "El Barón tiene puntos y esta casa rectifica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-clausula-de-la-corona",
+      "titulo": "La cláusula de la corona",
+      "abierto": "2026-12-17",
+      "protagonistas": [],
+      "reparto": [
+        "Fiscal Lucrecia Hexwick",
+        "Don Evaristo Plumanegra"
+      ],
+      "resumen": "Hexwick saca del registro de la Lonja la segunda página del acta fundacional: el director pagaría a Barbanegra una corona por edición publicada. Plumanegra lo niega en un editorial que lo confirma.",
+      "estados": [
+        {
+          "fecha": "2026-12-17",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-17",
+          "resumen": "Hexwick saca del registro de la Lonja la segunda página del acta fundacional: el director pagaría a Barbanegra una corona por edición publicada. Plumanegra lo niega en un editorial que lo confirma.",
+          "titulares": [
+            "Este director no le debe nada a nadie"
           ]
         }
       ]
@@ -6044,6 +6153,10 @@
     {
       "fecha": "2026-12-16",
       "texto": "Los martes Giroroo abre la SoloQ antes de las ocho de la mañana y no la cierra hasta casi las diez de la noche."
+    },
+    {
+      "fecha": "2026-12-17",
+      "texto": "Los miércoles sin Flex, Giroroo abre la cuenta de siempre a las siete y media de la mañana y no la suelta hasta las ocho de la tarde; la del reto, ni la mira."
     }
   ],
   "chistes": [
@@ -6233,9 +6346,10 @@
       "texto": "la luz de grangalax",
       "fechas": [
         "2026-12-03",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-17"
       ],
-      "usos": 2
+      "usos": 3
     },
     {
       "texto": "el Ezreal de acogida",
@@ -6827,6 +6941,18 @@
       "jugador": "giroroo",
       "motivo": "Puesto a forjar para un Gangplank 15/3/7 que acabó con 10.120 de oro más",
       "fecha": "2026-12-16"
+    },
+    {
+      "campeon": "Zoe",
+      "jugador": "grangalax",
+      "motivo": "Trece muertes en treinta y cuatro minutos en la cuenta nueva, la tarde en que el Barón cayó a Platino",
+      "fecha": "2026-12-17"
+    },
+    {
+      "campeon": "Akshan",
+      "jugador": "wolf",
+      "motivo": "2/10/10 en el centro ante un Zed 11/6/7 que le sacó 6.834 de oro",
+      "fecha": "2026-12-17"
     }
   ]
 }
