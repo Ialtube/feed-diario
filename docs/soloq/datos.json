@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797604218213,
+ "actualizado": 1797605941162,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -69,12 +69,12 @@
    "nombre": "TheTrevur",
    "apodo": "Urgod",
    "riot_id": "Grred#6577",
-   "liga": "Esmeralda II · 15 LP",
-   "lp_hoy": 50,
-   "partidas": 69,
+   "liga": "Esmeralda II · 5 LP",
+   "lp_hoy": 40,
+   "partidas": 70,
    "victorias": 42,
-   "derrotas": 27,
-   "racha": 2
+   "derrotas": 28,
+   "racha": -1
   },
   {
    "puesto": 6,
