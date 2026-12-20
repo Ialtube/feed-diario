@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797780049385,
+ "actualizado": 1797792599469,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -114,6 +114,18 @@
   },
   {
    "puesto": 9,
+   "nombre": "Giroroo",
+   "apodo": "La Guadaña de la Mon",
+   "riot_id": "Xillie#8107",
+   "liga": "Platino I · 22 LP",
+   "lp_hoy": 50,
+   "partidas": 96,
+   "victorias": 43,
+   "derrotas": 53,
+   "racha": 3
+  },
+  {
+   "puesto": 10,
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
@@ -123,18 +135,6 @@
    "victorias": 44,
    "derrotas": 59,
    "racha": -2
-  },
-  {
-   "puesto": 10,
-   "nombre": "Giroroo",
-   "apodo": "La Guadaña de la Mon",
-   "riot_id": "Xillie#8107",
-   "liga": "Platino II · 97 LP",
-   "lp_hoy": 25,
-   "partidas": 95,
-   "victorias": 42,
-   "derrotas": 53,
-   "racha": 2
   }
  ]
 }
