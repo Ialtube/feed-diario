@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797874930934,
+ "actualizado": 1797876691462,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,18 +42,6 @@
   },
   {
    "puesto": 3,
-   "nombre": "TheTrevur",
-   "apodo": "Urgod",
-   "riot_id": "Grred#6577",
-   "liga": "Esmeralda I · 5 LP",
-   "lp_hoy": 50,
-   "partidas": 80,
-   "victorias": 47,
-   "derrotas": 33,
-   "racha": 2
-  },
-  {
-   "puesto": 4,
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
@@ -63,6 +51,18 @@
    "victorias": 54,
    "derrotas": 50,
    "racha": 1
+  },
+  {
+   "puesto": 4,
+   "nombre": "TheTrevur",
+   "apodo": "Urgod",
+   "riot_id": "Grred#6577",
+   "liga": "Esmeralda II · 95 LP",
+   "lp_hoy": 40,
+   "partidas": 81,
+   "victorias": 47,
+   "derrotas": 34,
+   "racha": -1
   },
   {
    "puesto": 5,
@@ -102,18 +102,6 @@
   },
   {
    "puesto": 8,
-   "nombre": "Giroroo",
-   "apodo": "La Guadaña de la Mon",
-   "riot_id": "Xillie#8107",
-   "liga": "Esmeralda IV · 4 LP",
-   "lp_hoy": 57,
-   "partidas": 101,
-   "victorias": 47,
-   "derrotas": 54,
-   "racha": 2
-  },
-  {
-   "puesto": 9,
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
@@ -123,6 +111,18 @@
    "victorias": 47,
    "derrotas": 54,
    "racha": -2
+  },
+  {
+   "puesto": 9,
+   "nombre": "Giroroo",
+   "apodo": "La Guadaña de la Mon",
+   "riot_id": "Xillie#8107",
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": 53,
+   "partidas": 102,
+   "victorias": 47,
+   "derrotas": 55,
+   "racha": -1
   },
   {
    "puesto": 10,
