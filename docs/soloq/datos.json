@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797964273301,
+ "actualizado": 1797964848091,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -102,18 +102,6 @@
   },
   {
    "puesto": 8,
-   "nombre": "Fr4nux",
-   "apodo": "Fr4nux",
-   "riot_id": "ReavendeMan#2719",
-   "liga": "Esmeralda IV · 19 LP",
-   "lp_hoy": 18,
-   "partidas": 104,
-   "victorias": 48,
-   "derrotas": 56,
-   "racha": 1
-  },
-  {
-   "puesto": 9,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
@@ -122,6 +110,18 @@
    "partidas": 104,
    "victorias": 48,
    "derrotas": 56,
+   "racha": -1
+  },
+  {
+   "puesto": 9,
+   "nombre": "Fr4nux",
+   "apodo": "Fr4nux",
+   "riot_id": "ReavendeMan#2719",
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": -1,
+   "partidas": 105,
+   "victorias": 48,
+   "derrotas": 57,
    "racha": -1
   },
   {
