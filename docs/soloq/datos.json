@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797938753346,
+ "actualizado": 1797940471760,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -117,12 +117,12 @@
    "nombre": "Fr4nux",
    "apodo": "Fr4nux",
    "riot_id": "ReavendeMan#2719",
-   "liga": "Esmeralda IV · 1 LP",
-   "lp_hoy": 0,
-   "partidas": 101,
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": -1,
+   "partidas": 102,
    "victorias": 47,
-   "derrotas": 54,
-   "racha": -2
+   "derrotas": 55,
+   "racha": -3
   },
   {
    "puesto": 10,
