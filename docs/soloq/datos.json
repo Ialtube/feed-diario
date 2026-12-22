@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797973063665,
+ "actualizado": 1797973641747,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -93,27 +93,15 @@
    "nombre": "iPredatoRz",
    "apodo": "el depredador depredado",
    "riot_id": "Jungledetter#1065",
-   "liga": "Esmeralda III · 25 LP",
-   "lp_hoy": 23,
-   "partidas": 95,
-   "victorias": 46,
+   "liga": "Esmeralda III · 48 LP",
+   "lp_hoy": 46,
+   "partidas": 96,
+   "victorias": 47,
    "derrotas": 49,
-   "racha": 1
+   "racha": 2
   },
   {
    "puesto": 8,
-   "nombre": "Fr4nux",
-   "apodo": "Fr4nux",
-   "riot_id": "ReavendeMan#2719",
-   "liga": "Esmeralda IV · 19 LP",
-   "lp_hoy": 18,
-   "partidas": 106,
-   "victorias": 49,
-   "derrotas": 57,
-   "racha": 1
-  },
-  {
-   "puesto": 9,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
@@ -122,6 +110,18 @@
    "partidas": 104,
    "victorias": 48,
    "derrotas": 56,
+   "racha": -1
+  },
+  {
+   "puesto": 9,
+   "nombre": "Fr4nux",
+   "apodo": "Fr4nux",
+   "riot_id": "ReavendeMan#2719",
+   "liga": "Esmeralda IV · 0 LP",
+   "lp_hoy": -1,
+   "partidas": 107,
+   "victorias": 49,
+   "derrotas": 58,
    "racha": -1
   },
   {
