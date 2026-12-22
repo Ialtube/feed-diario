@@ -471,7 +471,7 @@ def _revisar(date_str, captura=True):
     for x in warnings:
         print("AVISO", x)
     if captura and png.exists():
-        print(f"Captura de móvil: {png.relative_to(ROOT)}")
+        print(f"Captura de móvil: {png.relative_to(ROOT)} (sin conexión con los lectores: jurado y comentarios salen vacíos)")
     print("REVISIÓN: " + ("hay que corregir" if errors else "se puede publicar"))
     return not errors
 

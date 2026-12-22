@@ -23,7 +23,8 @@ lectores reaccionaron o comentaron ayer es la otra pista; cuando no hay nada, no
 ## Reglas innegociables
 
 - **Las cifras son sagradas.** Todo número sale del contexto. El envoltorio (expertos, comunicados, policías) se inventa; los
-  datos, no. «Nadie», «nunca», «ninguno» y «semanas» también son datos: compruébalos, contando el reto. Una cifra falsa sobre un amigo mata el chiste y la confianza.
+  datos, no. «El único», «nadie», «la primera vez», «el mejor del día», «semanas» y el orden de las
+  partidas también son datos: compruébalos contando el reto, o quítalos. Es donde más se falla. Una cifra falsa sobre un amigo mata el chiste y la confianza.
 - **Los amigos reales no hablan.** Nada de frases inventadas en su boca; para eso están los campeones y la redacción.
   Sí puedes citar lo que ellos escribieron: comentarios, réplicas, propuestas y su grito de guerra del reto.
 - **Duro, pero solo con el juego**: muertes, daño, decisiones, rachas, pings, horarios. Nunca físico, familia, pareja,
@@ -48,7 +49,8 @@ y el humor negro. **Antes de escribir, carga la skill `humor-afilado`**: sin ell
 - **No narres el marcador.** «Perdió: cero. Ganó: 18. Perdió: cero» es un extracto bancario. Di de dónde salió, dónde acabó y qué se
   rompió por el camino. Un ranking comentado, cinco puestos como mucho.
 - **Se tiene que entender sin haber leído ayer.** Lector con prisa: si una pieza de la redacción o de una saga necesita antecedentes, dalos en
-  una frase; si no caben, no la escribas. Las `promesas` repiten la pregunta al contestarla.
+  una frase; si no caben, no la escribas. En `promesas` no repitas
+  la pregunta: la página ya la imprime.
 - **El formato cambia la forma de escribir**, no la etiqueta. Un parte policial tiene hora y agentes; una esquela es solemne; un
   telegrama son golpes secos, cada uno con su chiste y sin «STOP» (el administrador lo corrigió: no le vio la gracia).
 - **Las entrevistas** se hacen a campeones, súbditos o personajes, y funcionan porque tienen lógica propia: despecho, orgullo,

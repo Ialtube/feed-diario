@@ -22,6 +22,8 @@ FORMULA = re.compile(r"f[óo]rmula[^.\n]{0,60}(General|vergüenza)|(General|verg
                      r"(cambi|firm|aprob)\w*[^.\n]{0,25}f[óo]rmula|f[óo]rmula (nueva|equivocada|antigua)", re.I)
 LOOSE_END = re.compile(r"(?:[,;(—-]|\b(?:de|del|la|el|los|las|un|y|o|que|con|por|para|a|al|se|su|sus|sin))$", re.I)
 NO_STOP = {"telegrama", "anuncio por palabras", "ranking", "esquela"}
+ABSOLUTE = re.compile(r"[^.;!?\n]*\b(?:(?:el|la) únic[oa]|nadie|ningún|ninguno|nunca|(?:la )?primera vez|más que nadie|"
+                      r"(?:la|el) (?:mejor|peor) \w+ (?:del|en todo el) día|semanas)\b[^.;!?\n]*", re.I)
 REPEAT_WORDS = 6
 # words that make a run of six common without making it a joke told twice
 COMMON = set("""a al ante con contra de del desde el en entre es esta este esto fue ha hasta la las le lo los más me mi muy ni no
@@ -103,6 +105,12 @@ def cortados(e):
 def formula(e):
     return [f"{w}: habla de la fórmula de la General («…{m.group(0)[:60]}…»): el editor no quiere que se comente"
             for w, _, t in textos(e) for m in [FORMULA.search(t)] if m]
+
+
+def absolutos(e, aliases):
+    """«El único», «nunca», «la primera vez» about a friend: where the newsroom gets its facts wrong most often."""
+    return [f"{where}: comprueba el dato: «{m.group(0).strip()[:140]}»" for where, _, t in textos(e) for m in ABSOLUTE.finditer(t)
+            if any(a in m.group(0) for a in aliases)]
 
 
 def _grams(text, n=REPEAT_WORDS):
@@ -189,7 +197,7 @@ def movil(page, png):
 def revisar(e, previous, aliases, allowed=(), docs=None, png=None):
     """(errors, warnings) of an edition. With `docs`, also its page and its phone picture."""
     errors = nombres(e, aliases, allowed) + cortados(e) + formula(e)
-    warnings = minusculas(e, aliases) + repetidos(e, previous)
+    warnings = absolutos(e, aliases) + minusculas(e, aliases) + repetidos(e, previous)
     page = Path(docs or ROOT / "docs") / "ediciones" / f"{e['date']}.html"
     if docs and page.exists():
         errors += imagenes(page, docs)

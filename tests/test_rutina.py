@@ -129,6 +129,11 @@ class RevisionTest(unittest.TestCase):
         self.assertEqual(errors, [])
         self.assertEqual(len(warnings), 3)          # the phrase, the columnist and the opening
 
+    def test_absolute_claims_about_a_friend_are_pointed_out(self):
+        say = lambda body: [w for w in revision.revisar(edition(body), [], self.AL)[1] if "comprueba" in w]
+        self.assertEqual(len(say("Giroroo fue el único que no perdió. Nadie se queja.")), 1)
+        self.assertEqual(say("Giroroo perdió."), [])
+
     def test_pictures(self):
         with tempfile.TemporaryDirectory() as tmp:
             page = Path(tmp) / "p.html"

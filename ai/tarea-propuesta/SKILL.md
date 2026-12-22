@@ -24,7 +24,8 @@ Trabaja en `C:\Users\Inigo\Documents\Aautenticas gilipolleces\feed-diario`.
    Carga la skill `humor-afilado`.
 4. Escribe `ai/edicion-<fecha>.json`.
 5. `python -X utf8 -m roast apply-ai ai/edicion-<fecha>.json`. Si da error, corrige el archivo y repite.
-6. `python -X utf8 -m roast ai-revisar`. Corrige todos los `ERROR`; lee los `AVISO` y cambia los que sean el mismo chiste. Mira la captura
+6. `python -X utf8 -m roast ai-revisar`. Corrige todos los `ERROR`; lee los `AVISO` y cambia los que sean el mismo chiste o
+   un dato que no puedas comprobar. Mira la captura
    de móvil. Si cambias algo, vuelve al paso 5.
 7. `python -X utf8 -m roast ai-publicar` (con `--con-codigo` si programaste una sugerencia). Discord se avisa solo.
 8. Resume en pocas líneas: titular de portada, especial si la hubo, qué se hizo con lo que mandaron los lectores y el buzón, cualquier

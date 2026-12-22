@@ -71,6 +71,7 @@ def _lines(title, rows, note=""):
     return ["", f"## {title}" + (f" — {note}" if note else "")] + ["- " + r for r in rows]
 
 
+DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
 ROLES = {"TOP": "top", "JUNGLE": "jungla", "MIDDLE": "mid", "BOTTOM": "tirador", "UTILITY": "soporte"}
 
 
@@ -93,6 +94,8 @@ def resumen(ctx):
     sug, reto = ctx["soloq_sugerencias"], ctx.get("soloq_challenge")
     jugaron = {r["slug"] for r in ctx["clasificacion_hoy"]}
     out = [f'# Edición nº {ctx["numero"]} · {ctx["dia_semana"]} {ctx["fecha"]} · {", ".join(ctx["tipo_edicion"])}',
+           f'Se jugó el {DIAS[(date.fromisoformat(ctx["fecha"]) - timedelta(days=1)).weekday()]} (de 07:00 a 07:00). '
+           f'{ctx["dia_semana"].capitalize()} es hoy, el día de la edición.',
            "Lo que no aparece es cero, «no» o no lo hubo."]
     out += _lines("Pautas de estilo (mandan sobre la guía)", [p["texto"] for p in est["pautas"]])
     out += _lines("Correcciones nuevas del administrador", est["correcciones_nuevas"], "obliga a escribir pautas_nuevas")
@@ -119,7 +122,7 @@ def resumen(ctx):
     out += _lines("Juicio del mes", [ctx["juicio_del_mes"]] if ctx.get("juicio_del_mes") else [])
     out += _lines("Dossier de ángulos", [dict(_pick(a, "id", "tipo", "tema", "jugador", "titulo", "puntuacion", "novedad", "campeon"),
                                               datos=_full(a["datos"])) for a in d["angulos"]])
-    out += _lines("Partidas del día", [_full(g) for g in ctx["partidas_detalle"]])
+    out += _lines("Partidas del día", [_full(g) for g in ctx["partidas_detalle"]], "por jugador; mira la hora antes de contar el orden")
     out += _lines("Dúos y derbis", [_full(x) for x in (ctx.get("duos") or []) + (ctx.get("derbis") or [])])
     out += _lines("Totales y ausentes", [{"totales": _full(ctx["totales"]), "ausentes": ctx["ausentes"]}])
     if reto:
