@@ -1,7 +1,7 @@
 ---
 name: feed-diario-edicion-ia
 description: Publica una vez al día la edición IA de El Rincón del Feeder (sobre las 09:25; si el ordenador estaba apagado, al abrir la app)
-model: claude-opus-5-5
+model: claude-opus-5-6
 effort: high
 ---
 
@@ -11,6 +11,7 @@ Legends. Se publica una sola al día. No hay nadie delante: decide tú.
 Trabaja en `C:\Users\Inigo\Documents\Aautenticas gilipolleces\feed-diario`.
 
 1. `python -X utf8 -m roast ai-preparar`: pone el repositorio al día y dice qué toca.
+   - Si el comando no existe todavía: `git pull --ff-only origin main` y repite. Si el pull falla, termina contando qué dice.
    - `NADA_QUE_HACER`: ya está publicada. Termina con una línea.
    - `SIN_EDICION`: el robot de GitHub aún no ha pasado. Lánzalo con
      `gh workflow run "Edición diaria" -R Ialtube/feed-diario --ref main`, busca su ID con
