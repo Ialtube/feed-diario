@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 from datetime import date, timedelta
 from pathlib import Path
 
-from .analyze import REMAKE_SECONDS, build_facts, game_rows
+from .analyze import REMAKE_SECONDS, ROLE_NAMES, build_facts, champ_name, game_rows
 from .rangos import COLAS, market
 from . import soloq
 from .site import general_leaderboard
@@ -585,6 +585,15 @@ def _inside(store, r, puuid):
             "objetivos_que_se_llevo": j.get("objetivos", [])}
 
 
+def _cast(match, r):
+    """The other nine: a rival or a teammate with a story is worth more than another percentage."""
+    me = next(p for p in match["parts"] if (champ_name(p["champ"]), p["k"], p["d"], p["a"]) == (r["champ"], r["k"], r["d"], r["a"]))
+    say = lambda p: f'{champ_name(p["champ"])} {ROLE_NAMES.get(p["pos"], "")} {p["k"]}/{p["d"]}/{p["a"]}'.replace("  ", " ")
+    return {"companeros": ", ".join(say(p) for p in match["parts"] if p["team"] == me["team"] and p is not me),
+            "rivales": ", ".join(say(p) for p in match["parts"] if p["team"] != me["team"]),
+            "rendicion": bool(me.get("surr"))}
+
+
 def detailed_games(cfg, store, friends, edition):
     """Every friend's game in the edition window with all the stored stats, for the editor."""
     start, end = edition["window"]
@@ -609,5 +618,6 @@ def detailed_games(cfg, store, friends, edition):
                 "rival_de_calle": r["opp_champ"], "oro_vs_rival": r["gold_diff"], "farmeo_vs_rival": r["cs_diff"],
                 "kda_rival": r["opp_kda"], "aliados_del_grupo": r["allies"], "rivales_del_grupo": r["rivals"],
                 "dentro_de_la_partida": _inside(store, r, puuid_of.get(r["slug"])),
+                **_cast(store.matches()[r["match"]], r),
             })
     return out

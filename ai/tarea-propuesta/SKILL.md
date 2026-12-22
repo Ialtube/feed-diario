@@ -21,6 +21,7 @@ Trabaja en `C:\Users\Inigo\Documents\Aautenticas gilipolleces\feed-diario`.
    - `PENDIENTE` u `OBSOLETA`: sigue.
 2. `python -X utf8 -m roast ai-context`.
 3. Lee `ai/GUIA.md`, `ai/FORMATO.md` y `ai/contexto-<fecha>/resumen.md`. Si hay sugerencias en el buzón, también `ai/BUZON.md`.
+   Carga la skill `humor-afilado`.
 4. Escribe `ai/edicion-<fecha>.json`.
 5. `python -X utf8 -m roast apply-ai ai/edicion-<fecha>.json`. Si da error, corrige el archivo y repite.
 6. `python -X utf8 -m roast ai-revisar`. Corrige todos los `ERROR`; lee los `AVISO` y cambia los que sean el mismo chiste. Mira la captura

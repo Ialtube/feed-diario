@@ -14,6 +14,7 @@ import json
 import argparse
 from collections import Counter
 import os
+import re
 import shutil
 import sys
 import time
@@ -476,7 +477,8 @@ def _revisar(date_str, captura=True):
 
 
 def cmd_ai_revisar(args):
-    if not _revisar(args.date or _today(load_config())):
+    named = re.search(r"\d{4}-\d{2}-\d{2}", args.archivo or "")
+    if not _revisar(args.date or (named and named.group(0)) or _today(load_config())):
         sys.exit(1)
 
 
@@ -540,6 +542,7 @@ def main(argv=None):
     pp.add_argument("--date")
     pp.set_defaults(fn=cmd_ai_preparar)
     rv = sub.add_parser("ai-revisar", help="última mirada a la edición aplicada: nombres, cortes, imágenes, repeticiones y móvil")
+    rv.add_argument("archivo", nargs="?", help="ai/edicion-FECHA.json; también vale --date")
     rv.add_argument("--date")
     rv.set_defaults(fn=cmd_ai_revisar)
     pb = sub.add_parser("ai-publicar", help="revisa, guarda solo los archivos de la edición y los sube a main")

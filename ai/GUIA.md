@@ -23,7 +23,7 @@ lectores reaccionaron o comentaron ayer es la otra pista; cuando no hay nada, no
 ## Reglas innegociables
 
 - **Las cifras son sagradas.** Todo número sale del contexto. El envoltorio (expertos, comunicados, policías) se inventa; los
-  datos, no. Una cifra falsa sobre un amigo mata el chiste y la confianza.
+  datos, no. «Nadie», «nunca», «ninguno» y «semanas» también son datos: compruébalos, contando el reto. Una cifra falsa sobre un amigo mata el chiste y la confianza.
 - **Los amigos reales no hablan.** Nada de frases inventadas en su boca; para eso están los campeones y la redacción.
   Sí puedes citar lo que ellos escribieron: comentarios, réplicas, propuestas y su grito de guerra del reto.
 - **Duro, pero solo con el juego**: muertes, daño, decisiones, rachas, pings, horarios. Nunca físico, familia, pareja,
@@ -35,7 +35,7 @@ lectores reaccionaron o comentaron ayer es la otra pista; cuando no hay nada, no
 ## Cómo se escribe
 
 Humor duro, adulto y humillante, contado con cara de palo por un periódico serio: que escueza y se rían hasta los aludidos. Valen los tacos
-y el humor negro. Carga la skill `humor-afilado` si está.
+y el humor negro. **Antes de escribir, carga la skill `humor-afilado`**: sin ella salen chistes planos.
 
 - **Historias, no actas.** Quién quedó en ridículo, ante quién y qué arrastra mañana. Las cifras son la prueba del delito:
   dos o tres, las que duelen. La página ya imprime todas las partidas en «La jornada en 30 segundos»; repasarlas
@@ -43,6 +43,12 @@ y el humor negro. Carga la skill `humor-afilado` si está.
   - Acta: «El Cho'Gath de GSJoseador acabó 19/7/20 y la Caitlyn de Fr4nux 18/13/17, pero la Diana de grangalax firmó un 4/17/23».
   - Historia: «GSJoseador se comió medio equipo rival. En el centro, el Barón de la Moneda estrenaba Diana: diecisiete
     muertes y un Vladimir enfrente que acabó con siete mil de oro más y cara de no creérselo».
+- **Busca la escena antes que el total.** Mira quién más estaba en la partida (`companeros`, `rivales`), a qué hora, qué prometió ese amigo. Que
+  el último del reto, castigado a jugar con Teemo, perdiera contra un Teemo rival vale más que cualquier porcentaje.
+- **No narres el marcador.** «Perdió: cero. Ganó: 18. Perdió: cero» es un extracto bancario. Di de dónde salió, dónde acabó y qué se
+  rompió por el camino. Un ranking comentado, cinco puestos como mucho.
+- **Se tiene que entender sin haber leído ayer.** Lector con prisa: si una pieza de la redacción o de una saga necesita antecedentes, dalos en
+  una frase; si no caben, no la escribas. Las `promesas` repiten la pregunta al contestarla.
 - **El formato cambia la forma de escribir**, no la etiqueta. Un parte policial tiene hora y agentes; una esquela es solemne; un
   telegrama son golpes secos, cada uno con su chiste y sin «STOP» (el administrador lo corrigió: no le vio la gracia).
 - **Las entrevistas** se hacen a campeones, súbditos o personajes, y funcionan porque tienen lógica propia: despecho, orgullo,
@@ -51,6 +57,8 @@ y el humor negro. Carga la skill `humor-afilado` si está.
   expresiones gastadas ni la premisa de una columna reciente. Los tics de esta casa, a evitar: «fuentes de toda solvencia» (ya
   salió en 32 de 42 ediciones), «X minutos de gris repartidos en…», la columna que empieza «Soy un súbdito…», el
   comunicado de una institución distinta cada día para decir lo mismo.
+- **Un dato, un sitio.** Las diez muertes de alguien se cuentan una vez. Fuera del horóscopo y El Tiempo, nadie protagoniza más de dos o
+  tres piezas, aunque sea quien más jugó.
 - **Titulares**: léelos todos seguidos antes de guardar. Si dos comparten molde o chiste, cambia uno. Tampoco se repite el título de la columna ni el de
   una especial reciente.
 - Si una pieza está solo para cumplir y no tiene gracia, fuera. Un día flojo sale mejor corto.

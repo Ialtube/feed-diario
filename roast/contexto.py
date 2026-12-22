@@ -7,6 +7,7 @@
 """
 import json
 import re
+from datetime import date, timedelta
 
 from . import canon as canon_mod
 from .util import save_json
@@ -70,6 +71,23 @@ def _lines(title, rows, note=""):
     return ["", f"## {title}" + (f" — {note}" if note else "")] + ["- " + r for r in rows]
 
 
+ROLES = {"TOP": "top", "JUNGLE": "jungla", "MIDDLE": "mid", "BOTTOM": "tirador", "UTILITY": "soporte"}
+
+
+def _reto_ayer(datos, fecha):
+    """The race's games of the edition's day (07:00 to 07:00), with role and LP: who played, where and what it cost."""
+    since, until = f"{date.fromisoformat(fecha) - timedelta(days=1)} 07:00", f"{fecha} 07:00"
+    out = []
+    for p in datos or []:
+        games = [f'{g["fin"][11:]} {g["campeon"]} {ROLES.get(g.get("posicion"), "")} {g["k"]}/{g["d"]}/{g["a"]} '
+                 f'{"victoria" if g["victoria"] else "derrota"} {g["minutos"]} min' for g in p.get("partidas") or [] if since <= g["fin"] < until]
+        if games:
+            before = [liga for t, liga in p.get("historial_liga") or [] if t < since][-1:]
+            steps = [f"{t[11:]} {liga}" for t, liga in p.get("historial_liga") or [] if since <= t < until]
+            out.append(f'{p["nombre"]}: ' + "; ".join(games) + (f'. Liga: {" → ".join([*before, *steps])}' if steps else ""))
+    return out
+
+
 def resumen(ctx):
     c, est, mem = ctx["canon"], ctx["estilo"], ctx["memes"]
     sug, reto = ctx["soloq_sugerencias"], ctx.get("soloq_challenge")
@@ -109,6 +127,8 @@ def resumen(ctx):
         rows = [{k: v for k, v in _full(r).items() if k not in ("riot_id", "nivel", "winrate_reto", "empezo_en", "veredicto_web")}
                 for r in reto.get("clasificacion") or []]
         out += _lines("SoloQ Challenge", [_full(head)] + rows)
+        out += _lines("SoloQ Challenge: partidas de ayer", _reto_ayer(sug.get("datos_del_reto"), ctx["fecha"]),
+                      "la hora es la del final; quien no sale aquí no jugó el reto")
     bolsa = [dict(_pick(f, "alias", "cuenta"), principal=bool(f.get("principal")),
                   **{q: _full(f[q]) for q in ("solo", "flex") if (f.get(q) or {}).get("delta") or (f.get(q) or {}).get("partidas")})
              for f in (ctx.get("bolsa_lp") or {}).get("filas", [])]

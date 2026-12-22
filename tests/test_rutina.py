@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from roast import contexto, revision, rutina  # noqa: E402
+from roast import contexto, dossier, revision, rutina  # noqa: E402
 
 DAY = "2026-12-17"
 QUIET = {"log": lambda *_: None}
@@ -143,6 +143,21 @@ class ContextoTest(unittest.TestCase):
                  "costumbres": [{"fecha": DAY, "texto": "La fórmula de la General"}, {"fecha": DAY, "texto": "Juegan tarde"}]}
         self.assertEqual(contexto.sin_formula(canon), {"elenco": [{"nombre": "El director", "deseo": "Vender"}],
                                                        "costumbres": [{"fecha": DAY, "texto": "Juegan tarde"}]})
+
+    def test_the_race_day_goes_from_seven_to_seven_with_roles(self):
+        def g(fin, champ):
+            return {"fin": fin, "campeon": champ, "victoria": False, "k": 1, "d": 2, "a": 3, "minutos": 30, "posicion": "BOTTOM"}
+        datos = [{"nombre": "Fr4nux", "partidas": [g("2026-12-16 06:59", "Lux"), g("2026-12-16 12:00", "Caitlyn"), g("2026-12-17 07:00", "Zed")],
+                  "historial_liga": [["2026-12-15 20:00", "Oro I · 5 LP"], ["2026-12-16 12:05", "Oro II · 80 LP"]]},
+                 {"nombre": "Saiko", "partidas": [g("2026-12-10 12:00", "Sona")]}]
+        self.assertEqual(contexto._reto_ayer(datos, DAY),
+                         ["Fr4nux: 12:00 Caitlyn tirador 1/2/3 derrota 30 min. Liga: Oro I · 5 LP → 12:05 Oro II · 80 LP"])
+
+    def test_the_other_nine_of_a_game(self):
+        def p(champ, team, k):
+            return {"champ": champ, "pos": "TOP", "team": team, "k": k, "d": 1, "a": 0, "surr": False}
+        cast = dossier._cast({"parts": [p("Ornn", 100, 3), p("Vi", 100, 1), p("Teemo", 200, 8)]}, {"champ": "Ornn", "k": 3, "d": 1, "a": 0})
+        self.assertEqual((cast["companeros"], cast["rivales"]), ("Vi top 1/1/0", "Teemo top 8/1/0"))
 
 
 if __name__ == "__main__":
