@@ -8,461 +8,398 @@
   ],
   "items": [
     {
-      "id": 0,
-      "kind": "portada",
-      "section": "PORTADA",
-      "desk": "",
-      "player": "thetrevur",
-      "alias": "TheTrevur",
-      "headline": "TheTrevur, peor jugador del día: 0–2 y 19 muertes en 2 partidas",
-      "body": "Con un KDA de 1,00 y el 16,8 % del daño de su equipo, TheTrevur se corona hoy como lastre oficial del grupo. Fuentes cercanas confirman que ya está en cola para la siguiente.",
-      "stat": "0–2",
-      "stat_label": "victorias–derrotas",
-      "severity": 100,
-      "facts": {
-        "alias": "TheTrevur",
-        "games": 2,
-        "wl": "0–2",
-        "d": 19,
-        "kda": "1,00",
-        "dmg_txt": "el 16,8 % del daño de su equipo",
-        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
-        "champ": "Urgot",
-        "champs": "Urgot y Mel",
-        "hours": "1,1"
-      }
-    },
-    {
       "id": 1,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "La Lonja de Aguasturbias congela los fondos de Giroroo: 26,5 % del oro, 14,8 % del daño",
-      "body": "Con Wukong cobró 11,7 puntos más de oro que de daño. En Aguasturbias han colgado a gente por estafas más pequeñas.",
-      "stat": "−11,7",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 7.68,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 7,
-        "wl": "5–2",
-        "d": 23,
-        "kda": "3,52",
-        "dmg_txt": "el 13,4 % del daño de su equipo",
-        "dmg_txt_cap": "El 13,4 % del daño de su equipo de media",
-        "champ": "Wukong",
-        "champs": "Wukong, Ornn y Galio",
-        "hours": "3,0",
-        "gold": "26,5 %",
-        "share": "14,8 %",
-        "gap": "11,7"
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "crónica",
+      "clave": "soloq_promesa:grangalax:nandaris#6071",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Siete partidas en la víspera del final, y ninguna en el reto",
+      "subtitulo": "El farolillo rojo prometió Maestro, amanece en Platino y pasó la tarde en otra cuenta.",
+      "body": "El SoloQ Challenge se cierra esta noche a las doce. grangalax, inscrito como Showmanco, juró que llegaría a Maestro y amanece en Platino I con cuatro puntos, décimo de diez y con el farolillo rojo colgado del cuello. Le faltan 896 puntos y le queda un día. El lunes tenía la tarde entera para empezar a recortarlos.\n\nLa usó. Tres horas y media en la Grieta, siete partidas, tres victorias. Ni una en la cuenta del reto. El Barón de la Moneda se encerró en su cuenta de siempre, ganó con Naafiri, ganó con un Ekko que se llevó ocho duelos en solitario, y a las siete de la tarde decidió que aquello iba demasiado bien y eligió Irelia. Tres veces. Perdió las tres.\n\nEn el reto, mientras tanto, nadie le esperaba. Giroroo, que llevaba días cargando con el farolillo, se levantó a las siete y veinte, sumó sesenta puntos antes de comer y se lo dejó en la mesa. Fr4nux, noveno, aguanta en Esmeralda IV con un punto. Un punto es toda la distancia que hay entre el Barón y no pagar.\n\nEl castigo ya está impreso: la primera ronda en la próxima quedada y una partida entera de soporte con Teemo. El Teemo de Guardia ha raspado esta mañana el nombre de Giroroo de sus setas. No ha necesitado pintura: el de grangalax ya estaba escrito debajo.\n\nPrometió Maestro. Le van a dar un Teemo.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-22-1.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "Casa de la Moneda de Piltover: el Barón, en el momento de elegir cuenta.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 1000,
+      "facts": {},
+      "hilo": "la-moneda",
+      "replica": null,
+      "meme": {
+        "plantilla": "drake",
+        "lineas": [
+          "Jugar en la cuenta del reto el último día",
+          "Tres Irelias en la otra"
+        ]
+      },
+      "saga": {
+        "id": "la-moneda",
+        "titulo": "La moneda de grangalax",
+        "capitulo": 35,
+        "estado": "escalando"
       }
     },
     {
       "id": 2,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "grangalax",
-      "alias": "grangalax",
-      "headline": "Detenido grangalax por alimentar al enemigo: 13 muertes con Irelia",
-      "body": "Los hechos ocurrieron en una Ranked Solo/Dúo de 33 minutos. Resultado: 9/13/3. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
-      "stat": "13",
-      "stat_label": "muertes en una partida",
-      "severity": 6.2,
-      "facts": {
-        "alias": "grangalax",
-        "games": 7,
-        "wl": "3–4",
-        "d": 13,
-        "kda": "1,68",
-        "dmg_txt": "el 20,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 20,0 % del daño de su equipo de media",
-        "champ": "Irelia",
-        "champs": "Irelia, Naafiri y Ekko",
-        "hours": "3,5",
-        "kdas": "9/13/3",
-        "queue": "Ranked Solo/Dúo",
-        "mins": 33,
-        "every": "2:35",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
-      }
-    },
-    {
-      "id": 3,
-      "kind": "pleno",
-      "section": "DEPORTES",
-      "desk": "Arena de Noxus",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "Fr4nux completa un pleno perfecto: 0–3",
-      "body": "3 partidas, 3 derrotas. Ni una. La estadística también es un deporte y Fr4nux lo domina.",
-      "stat": "0–3",
-      "stat_label": "victorias–derrotas",
-      "severity": 6.0,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 3,
-        "wl": "0–3",
-        "d": 23,
-        "kda": "1,43",
-        "dmg_txt": "el 22,2 % del daño de su equipo",
-        "dmg_txt_cap": "El 22,2 % del daño de su equipo de media",
-        "champ": "Zeri",
-        "champs": "Zeri, Ziggs y Vel'Koz",
-        "hours": "1,4"
-      }
-    },
-    {
-      "id": 4,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "thetrevur",
-      "alias": "TheTrevur",
-      "headline": "Récord de TheTrevur: 12 muertes en 37 minutos",
-      "body": "Con Urgot murió cada 3:05 de media. Derrota, claro. El contador de muertes pidió una pausa.",
-      "stat": "12",
-      "stat_label": "muertes en una partida",
-      "severity": 5.8,
-      "facts": {
-        "alias": "TheTrevur",
-        "games": 2,
-        "wl": "0–2",
-        "d": 12,
-        "kda": "1,00",
-        "dmg_txt": "el 16,8 % del daño de su equipo",
-        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
-        "champ": "Urgot",
-        "champs": "Urgot y Mel",
-        "hours": "1,1",
-        "kdas": "9/12/5",
-        "queue": "Ranked Solo/Dúo",
-        "mins": 37,
-        "every": "3:05",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
-      }
-    },
-    {
-      "id": 5,
-      "kind": "maldito",
-      "section": "CULTURA",
-      "desk": "Biblioteca de Shurima",
-      "player": "grangalax",
-      "alias": "grangalax",
-      "headline": "grangalax insiste con Irelia: 3 partidas, 3 derrotas",
-      "body": "La definición de locura es repetir lo mismo esperando otro resultado. grangalax lo repitió 3 veces.",
-      "stat": "0–3",
-      "stat_label": "con Irelia",
-      "severity": 5.5,
-      "facts": {
-        "alias": "grangalax",
-        "games": 7,
-        "wl": "3–4",
-        "d": 56,
-        "kda": "1,68",
-        "dmg_txt": "el 20,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 20,0 % del daño de su equipo de media",
-        "champ": "Irelia",
-        "champs": "Irelia, Naafiri y Ekko",
-        "hours": "3,5",
-        "n": 3
-      }
-    },
-    {
-      "id": 6,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "iPredatoRz, el fichaje más caro y el que menos rinde: 23,9 % del oro, 18,4 % del daño",
-      "body": "Partida con Nilah: 5,5 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
-      "stat": "−5,5",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 5.2,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 1,
-        "wl": "0–1",
-        "d": 7,
-        "kda": "2,14",
-        "dmg_txt": "el 18,4 % del daño de su equipo",
-        "dmg_txt_cap": "El 18,4 % del daño de su equipo de media",
-        "champ": "Nilah",
-        "champs": "Nilah",
-        "hours": "0,7",
-        "gold": "23,9 %",
-        "share": "18,4 %",
-        "gap": "5,5"
-      }
-    },
-    {
-      "id": 7,
-      "kind": "duo",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": null,
-      "alias": null,
-      "headline": "Sociedad limitada: Fr4nux + grangalax se van 0–2",
-      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
-      "stat": "0–2",
-      "stat_label": "juntos",
-      "severity": 5,
-      "facts": {
-        "a": "Fr4nux",
-        "b": "grangalax",
-        "w": 0,
-        "l": 2
-      }
-    },
-    {
-      "id": 8,
-      "kind": "rendicion",
-      "section": "POLÍTICA",
-      "desk": "Corte de Demacia",
-      "player": null,
-      "alias": null,
-      "headline": "Demacia no se rinde, pero grangalax, iPredatoRz y Giroroo sí: 3 veces",
-      "body": "Garen ha pedido que no se mencione su tierra en esta noticia. Votar sí antes de tiempo también es una forma de jugar; no la más honorable.",
-      "stat": "3",
-      "stat_label": "partidas rendidas",
-      "severity": 5,
-      "facts": {
-        "names": "grangalax, iPredatoRz y Giroroo",
-        "verb": "se rindieron",
-        "n_txt": "3 veces"
-      }
-    },
-    {
-      "id": 9,
-      "kind": "dano",
-      "section": "DAÑO",
-      "desk": "Instituto Hextech de Piltover",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "Giroroo dispara con balas de fogueo: 2 partidas como el que menos daño de su equipo",
-      "body": "Su obra cumbre: Ornn, 11.088 de daño, el 8,7 % del total. Los súbditos enemigos sufrieron más que los campeones.",
-      "stat": "2/7",
-      "stat_label": "partidas como el que menos daño de su equipo",
-      "severity": 4.86,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 7,
-        "wl": "5–2",
-        "d": 23,
-        "kda": "3,52",
-        "dmg_txt": "el 13,4 % del daño de su equipo",
-        "dmg_txt_cap": "El 13,4 % del daño de su equipo de media",
-        "champ": "Ornn",
-        "champs": "Wukong, Ornn y Galio",
-        "hours": "3,0",
-        "n": 2,
-        "g": 7,
-        "kdas": "3/3/2",
-        "dmg": "11.088",
-        "share": "8,7 %"
-      }
-    },
-    {
-      "id": 10,
-      "kind": "duo",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": null,
-      "alias": null,
-      "headline": "Fr4nux y TheTrevur, dúo del desastre: 0–1 juntos",
-      "body": "Juntos suman más derrotas que victorias. Por separado, al menos, pierden en partidas distintas.",
-      "stat": "0–1",
-      "stat_label": "juntos",
-      "severity": 4,
-      "facts": {
-        "a": "Fr4nux",
-        "b": "TheTrevur",
-        "w": 0,
-        "l": 1
-      }
-    },
-    {
-      "id": 11,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "gsjoseador",
-      "alias": "GSJoseador",
-      "headline": "Previsión para GSJoseador: gris durante 14 minutos",
-      "body": "Hoy pasó 14 minutos muerto, el 7,3 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
-      "stat": "14 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.92,
-      "facts": {
-        "alias": "GSJoseador",
-        "games": 6,
-        "wl": "4–2",
-        "d": 23,
-        "kda": "4,57",
-        "dmg_txt": "el 17,2 % del daño de su equipo",
-        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
-        "champ": "Vex",
-        "champs": "Malphite, Vex y Mordekaiser",
-        "hours": "3,2",
-        "dead_mins": 14,
-        "dead_pct": "7,3 %"
-      }
-    },
-    {
-      "id": 12,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "Previsión para Fr4nux: Niebla Negra durante 11 minutos",
-      "body": "Las Islas de la Sombra reclamaron a Fr4nux durante 11 minutos, el 14,0 % de su tiempo en partida. Se esperan claros mañana, pero nadie lo garantiza.",
-      "stat": "11 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.67,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 3,
-        "wl": "0–3",
-        "d": 23,
-        "kda": "1,43",
-        "dmg_txt": "el 22,2 % del daño de su equipo",
-        "dmg_txt_cap": "El 22,2 % del daño de su equipo de media",
-        "champ": "Zeri",
-        "champs": "Zeri, Ziggs y Vel'Koz",
-        "hours": "1,4",
-        "dead_mins": 11,
-        "dead_pct": "14,0 %"
-      }
-    },
-    {
-      "id": 13,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "thetrevur",
-      "alias": "TheTrevur",
-      "headline": "TheTrevur se pasa 10 minutos en la pantalla gris",
-      "body": "El 15,1 % de su día en la Grieta lo pasó mirando el contador de reaparición. Ya se sabe de memoria el mapa en blanco y negro.",
-      "stat": "10 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.51,
-      "facts": {
-        "alias": "TheTrevur",
-        "games": 2,
-        "wl": "0–2",
-        "d": 19,
-        "kda": "1,00",
-        "dmg_txt": "el 16,8 % del daño de su equipo",
-        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
-        "champ": "Urgot",
-        "champs": "Urgot y Mel",
-        "hours": "1,1",
-        "dead_mins": 10,
-        "dead_pct": "15,1 %"
-      }
-    },
-    {
-      "id": 14,
-      "kind": "pings",
-      "section": "COMUNICACIÓN",
-      "desk": "Radio Zaun",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "iPredatoRz hace 45 pings en una sola partida",
-      "body": "Sus aliados confirman que ninguno sirvió para nada. Riot estudia ponerle un límite diario solo a él.",
-      "stat": "45",
-      "stat_label": "pings en una partida",
-      "severity": 3.12,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 1,
-        "wl": "0–1",
-        "d": 7,
-        "kda": "2,14",
-        "dmg_txt": "el 18,4 % del daño de su equipo",
-        "dmg_txt_cap": "El 18,4 % del daño de su equipo de media",
-        "champ": "Nilah",
-        "champs": "Nilah",
-        "hours": "0,7",
-        "pings": 45
-      }
-    },
-    {
-      "id": 15,
-      "kind": "farmeo",
-      "section": "AGRICULTURA",
-      "desk": "Cosechas de Demacia",
-      "player": "gsjoseador",
-      "alias": "GSJoseador",
-      "headline": "GSJoseador y su relación pacífica con los súbditos: 5,4 por minuto",
-      "body": "Les deja vivir. Les deja pasar. Los súbditos lo consideran un aliado.",
-      "stat": "5,4",
-      "stat_label": "súbditos por minuto",
-      "severity": 2.11,
-      "facts": {
-        "alias": "GSJoseador",
-        "games": 6,
-        "wl": "4–2",
-        "d": 23,
-        "kda": "4,57",
-        "dmg_txt": "el 17,2 % del daño de su equipo",
-        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
-        "champ": "Vex",
-        "champs": "Malphite, Vex y Mordekaiser",
-        "hours": "3,2",
-        "cspm": "5,4"
-      }
-    },
-    {
-      "id": 16,
-      "kind": "mencion",
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "análisis",
+      "clave": "faro:gsjoseador",
       "section": "EL FARO DE LA ESPERANZA",
       "desk": "Centinelas de la Luz",
       "player": "gsjoseador",
       "alias": "GSJoseador",
-      "headline": "El Faro de la Esperanza ilumina hoy a GSJoseador: 4–2",
-      "body": "Mientras la Niebla Negra cubría al resto del grupo, GSJoseador aguantó con un KDA de 4,57. Los Centinelas de la Luz no van a reclutarle, pero hoy al menos no se ha perdido en la Ruina.",
-      "stat": "4–2",
-      "stat_label": "victorias–derrotas",
-      "severity": 0.5,
-      "facts": {
-        "alias": "GSJoseador",
-        "games": 6,
-        "wl": "4–2",
-        "d": 23,
-        "kda": "4,57",
-        "dmg_txt": "el 17,2 % del daño de su equipo",
-        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
-        "champ": "Vex",
-        "champs": "Malphite, Vex y Mordekaiser",
-        "hours": "3,2"
+      "headline": "Ni una muerte con Ornn, y aun así hay letra pequeña",
+      "subtitulo": "GSJoseador firma el mejor día del grupo; una Illaoi firma dos veces el mejor día contra él.",
+      "body": "Los Centinelas de la Luz llevaban días sin aceite para la lámpara. GSJoseador se lo pagó el lunes: seis partidas, cuatro victorias y, a las once menos cuarto de la noche, un Ornn que salió de la Grieta 8/0/13. Cero muertes. El doctor Humoverde, que cobra por autopsia, ha pedido la tarde libre por ansiedad.\n\nEl resto del día viene con factura. Dos veces se puso Malphite contra Illaoi y dos veces salió con casi cinco mil de oro menos que ella; la primera la perdió, la segunda la ganó su equipo mientras él estudiaba los tentáculos de cerca. Con Vex, una Taliyah le hizo veinte asesinatos y le dejó a casi seis mil. El Mordekaiser ganó, pero tardó cuarenta y siete minutos, que en Noxus ya se considera un asedio.\n\nQueda el reto. Hoy es el último día y GSJoseador es segundo, en Diamante IV con 58 puntos, a dos divisiones de Dierophant, que ni siquiera jugó. Para alcanzarle necesita la noche que no ha tenido en cincuenta y dos días.\n\nTobías Candil ha enmarcado el Ornn. El Malphite lo ha guardado en un cajón, boca abajo.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Ornn",
+      "entrevistado": null,
+      "pie": "Forja del Fréljord: la única pieza del lunes que salió sin una sola grieta.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 599,
+      "facts": {},
+      "hilo": "cinco-puntos-y-catorce-dias",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "cinco-puntos-y-catorce-dias",
+        "titulo": "Cinco puntos y catorce días",
+        "capitulo": 9,
+        "estado": "desenlace"
       }
     },
     {
-      "id": 17,
-      "kind": "ausentes",
-      "section": "AUSENTES",
-      "desk": "Perdidos en el Vacío",
+      "id": 3,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "parte policial",
+      "clave": "mismo_sitio:fr4nux:EUW1_8083837502",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "La Zeri que siempre caía en la misma esquina",
+      "subtitulo": "Tres atestados en una noche contra el mismo tirador, con tres campeones distintos.",
+      "body": "Hechos. A las 21:27 del lunes, Fr4nux entra en Solo/Dúo con Zeri y TheTrevur al lado. Al minuto dos hace la primera sangre. Es lo último que le sale: entre el minuto nueve y el veintiocho muere nueve veces, cuatro en el mismo punto del mapa. La Vayne rival se lleva 4.308 de oro de ventaja. Lo curioso es que hizo el 25,9 % del daño de su equipo: el Instituto Hextech encontró por fin el daño, y al jugador, tumbado.\n\nReincidencia. A las 22:56, Ziggs contra un Draven: cuarenta súbditos menos y tres muertes en la misma baldosa. A las 23:28, Vel'Koz de tirador, estreno absoluto tras 172 partidas en la hemeroteca: nueve muertes, otras tres repetidas en un sitio, y cuatro de visión.\n\nEl comisario Cobretuerca ha pedido más cinta. Tres derrotas, sesenta y ocho puntos menos y Platino IV con cinco. Caso abierto.",
+      "stat": "10",
+      "stat_label": "muertes repetidas en el mismo sitio",
+      "imagen": null,
+      "campeon": "Zeri",
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 398,
+      "facts": {},
+      "hilo": "carry-not-found",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "carry-not-found",
+        "titulo": "En busca del daño perdido de Fr4nux",
+        "capitulo": 30,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "entrevista",
+      "clave": "calle:grangalax",
+      "section": "CULTURA",
+      "desk": "Ecos de Jonia",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "«Ganaba con todo menos conmigo, y volvía»",
+      "subtitulo": "",
+      "body": "La Capitana de las Hojas se presenta en la sede del Sindicato de Campeones Maltratados con una denuncia contra el Barón de la Moneda.\n\n—Cuéntenos qué pasó. —Me eligió a las siete de la tarde contra una Ahri. Trece muertes. La Ahri acabó con dieciséis asesinatos y él con tres mil de oro menos. Pensé que no volvería a llamarme. —¿Y volvió? —A las once menos cuatro, contra un Sylas. Y a las once y media, contra una Vex. Con el tirador de su dúo al lado, muriéndose en la esquina de siempre. —Entre medias ganó con Locke. —Y con Naafiri, y con Ekko. Ganaba con todo lo que no fuera yo, y en cuanto ganaba volvía a buscarme. —¿Qué pide el Sindicato? —Una orden de alejamiento. Treinta y cuatro muertes en tres partidas. En Jonia a eso lo llamamos guerra. Él lo llama mid. —¿Algo más? —Que el reto acaba hoy y allí no me eligió ni una vez. Hasta para hundirse se equivoca de cuenta.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-22-4.jpg",
+      "campeon": "Irelia",
+      "entrevistado": "Irelia",
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 397,
+      "facts": {},
+      "hilo": "el-sindicato-cambia-de-bando",
+      "replica": null,
+      "meme": {
+        "campeon": "Irelia",
+        "aspecto": 18,
+        "lineas": [
+          "Tres veces me eligió",
+          "Tres veces me dejó sola"
+        ]
+      },
+      "saga": {
+        "id": "el-sindicato-cambia-de-bando",
+        "titulo": "El Sindicato cambia de bando",
+        "capitulo": 18,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 5,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "noticia",
+      "clave": "soloq_escalada:giroroo:Xillie#8107",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "El segador cumple antes de que los demás se despierten",
+      "subtitulo": "Giroroo abre por fin la cuenta del reto, recupera Esmeralda y suelta el farolillo.",
+      "body": "Durante semanas, Giroroo jugó en todas partes menos donde contaba, y el farolillo rojo del reto se le quedó pegado como una etiqueta. El lunes abrió la cuenta buena a las siete y veinte de la mañana.\n\nCuatro victorias, tres derrotas, sesenta puntos y de vuelta a Esmeralda IV, que es exactamente lo que prometió al inscribirse. Objetivo cumplido con un día de margen y sube al octavo. En la misma mañana ganó con un Ornn que hizo el 8,7 % del daño de su equipo: el herrero no forjó nada, pero cobró.\n\nAntes del mediodía ya había terminado. El farolillo se quedó encima de la mesa y lo recogió el siguiente en pasar.\n\nQue este sea su mejor día dice mucho de los otros cincuenta y uno.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 396,
+      "facts": {},
+      "hilo": "la-resaca-del-segador",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-resaca-del-segador",
+        "titulo": "La resaca del segador",
+        "capitulo": 6,
+        "estado": "cerrado"
+      }
+    },
+    {
+      "id": 6,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "noticia",
+      "clave": null,
+      "section": "POLÍTICA",
+      "desk": "Tribunal de Piltover",
       "player": null,
       "alias": null,
-      "headline": "Ausentes hoy: Dierophant, Wôlf, Saiko y RDV Canyon",
-      "body": "Sus equipos habituales lo celebran. Mañana volverán, como siempre.",
-      "stat": "4",
-      "stat_label": "no jugaron",
-      "severity": 0.2,
-      "facts": {
-        "names": "Dierophant, Wôlf, Saiko y RDV Canyon"
+      "headline": "La tercera página",
+      "subtitulo": "La fiscal Hexwick encuentra por qué el director no puede tocar a Barbanegra.",
+      "body": "La fiscal Hexwick volvió al registro de la Lonja con una vela y sin orden judicial, y salió con la tercera página del acta fundacional del Rincón. Las dos primeras ya eran conocidas: la apuesta de una portada diaria y la corona por edición que el director jura no deber.\n\nLa tercera explica todo lo demás. Una cláusula de cuatro líneas, firmada por Don Evaristo Plumanegra con su pluma buena: si el director despide a Barbanegra, la cabecera, la imprenta y la mesa del becario pasan a ser de Barbanegra.\n\nPor eso Barbanegra duerme en la acera de la redacción y no en otra: la acera es de la casa. Por eso el director le protege. No es lealtad. Es una hipoteca.\n\nPlumanegra no ha publicado ningún editorial desmintiéndolo. Es la primera vez en semanas que calla cuando sí le preguntan.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 395,
+      "facts": {},
+      "hilo": "la-clausula-de-la-corona",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-clausula-de-la-corona",
+        "titulo": "La cláusula de la corona",
+        "capitulo": 2,
+        "estado": "escalando"
       }
+    },
+    {
+      "id": 7,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "fe de erratas",
+      "clave": "ascenso:gsjoseador:soloGSJoseador#2711",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "Donde dijimos «notario de Diamante»",
+      "subtitulo": "",
+      "body": "En la edición del jueves, este periódico bautizó a GSJoseador como el notario de Diamante. Rectificamos: su cuenta principal ha pasado de Diamante I con 75 puntos a Maestro con uno. Ya no es notario de nada. Es Maestro por un punto, que es como ser millonario con un euro de margen.\n\nLamentamos el retraso. La noticia la dio primero La Gaceta de Noxus, a las seis de la mañana, con la palabra EXCLUSIVA en un cuerpo de letra que no usaban desde la última guerra. Tobías Candil llegó con la nota a las ocho. Seca, como siempre.\n\nLa dirección ha abierto una investigación interna para averiguar cómo se entera la Gaceta de nuestras noticias antes que nosotros. La coordinará Tobías Candil.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 394,
+      "facts": {},
+      "hilo": "la-guerra-de-los-periodicos",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-guerra-de-los-periodicos",
+        "titulo": "La guerra de los periódicos",
+        "capitulo": 40,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 8,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "soloq_ascenso:thetrevur:Grred#6577Esmeralda I · 5 LP",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "Esmeralda I, alquilada por horas",
+      "subtitulo": "",
+      "body": "TheTrevur subió el lunes a Esmeralda I en el reto. Le duró lo que tardó en empezar la siguiente: derrota, Esmeralda II con 95 y cuarto puesto. Cerró el día con cuarenta puntos más que al levantarse, que en su caso es un ascenso con fianza.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 193,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 9,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "anuncio por palabras",
+      "clave": "estreno:thetrevur:Mel",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "Se traspasa Mel",
+      "subtitulo": "",
+      "body": "SE TRASPASA Mel, estrenada el lunes a las nueve y media por un one-trick de Urgot tras 67 partidas sin mirar a otro lado. Siete muertes, tres mil de oro por debajo de un Ekko. Por la tarde, el Urgot ya había muerto doce veces: el dueño buscaba consuelo y no lo encontró. Razón: vuelve al cangrejo. Abstenerse curiosos.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 192,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 10,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "multikill:ipredatorz",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Triple, y a casa",
+      "subtitulo": "",
+      "body": "iPredatoRz jugó una, con Nilah, durante cuarenta y un minutos. Firmó un triple asesinato y se quedó con casi una cuarta parte del oro de su equipo. La perdió igual. En el Vacío, hasta los destellos acaban en derrota.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 191,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 11,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "esquela",
+      "clave": "duo:Fr4nux+grangalax",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "El dúo, dos veces",
+      "subtitulo": "",
+      "body": "El dúo Fr4nux–grangalax falleció dos veces la noche del lunes, a las once menos cuatro y a las once y media, entre un Vel'Koz de tirador y dos Irelias. Sus allegados lo vieron venir desde octubre. No se admiten coronas. Se admiten puntos.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 190,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 12,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "soloq_racha:saiko:Mastersuftine#6535",
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "saiko",
+      "alias": null,
+      "headline": "Saiko baja sin moverse",
+      "subtitulo": "",
+      "body": "Saiko, El Adicto del muro con 162 partidas en el reto, no jugó el lunes y bajó igual: del cuarto al quinto, porque TheTrevur le adelantó sin pedir permiso. Prometió Aspirante. Le faltan 544 puntos y un día. Ni jugando de más le llega.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 189,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     }
   ],
-  "frase": "No es feed si lo haces con convicción.",
+  "frase": "Prometer Maestro sale gratis. Lo caro es la primera ronda.",
   "ranking": [
     {
       "slug": "thetrevur",
@@ -2351,5 +2288,834 @@
     "acertantes": [],
     "votos": {},
     "estado": "ok"
-  }
+  },
+  "items_plantilla": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "TheTrevur, peor jugador del día: 0–2 y 19 muertes en 2 partidas",
+      "body": "Con un KDA de 1,00 y el 16,8 % del daño de su equipo, TheTrevur se corona hoy como lastre oficial del grupo. Fuentes cercanas confirman que ya está en cola para la siguiente.",
+      "stat": "0–2",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "TheTrevur",
+        "games": 2,
+        "wl": "0–2",
+        "d": 19,
+        "kda": "1,00",
+        "dmg_txt": "el 16,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
+        "champ": "Urgot",
+        "champs": "Urgot y Mel",
+        "hours": "1,1"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "La Lonja de Aguasturbias congela los fondos de Giroroo: 26,5 % del oro, 14,8 % del daño",
+      "body": "Con Wukong cobró 11,7 puntos más de oro que de daño. En Aguasturbias han colgado a gente por estafas más pequeñas.",
+      "stat": "−11,7",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 7.68,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 7,
+        "wl": "5–2",
+        "d": 23,
+        "kda": "3,52",
+        "dmg_txt": "el 13,4 % del daño de su equipo",
+        "dmg_txt_cap": "El 13,4 % del daño de su equipo de media",
+        "champ": "Wukong",
+        "champs": "Wukong, Ornn y Galio",
+        "hours": "3,0",
+        "gold": "26,5 %",
+        "share": "14,8 %",
+        "gap": "11,7"
+      }
+    },
+    {
+      "id": 2,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Detenido grangalax por alimentar al enemigo: 13 muertes con Irelia",
+      "body": "Los hechos ocurrieron en una Ranked Solo/Dúo de 33 minutos. Resultado: 9/13/3. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
+      "stat": "13",
+      "stat_label": "muertes en una partida",
+      "severity": 6.2,
+      "facts": {
+        "alias": "grangalax",
+        "games": 7,
+        "wl": "3–4",
+        "d": 13,
+        "kda": "1,68",
+        "dmg_txt": "el 20,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 20,0 % del daño de su equipo de media",
+        "champ": "Irelia",
+        "champs": "Irelia, Naafiri y Ekko",
+        "hours": "3,5",
+        "kdas": "9/13/3",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 33,
+        "every": "2:35",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 3,
+      "kind": "pleno",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Fr4nux completa un pleno perfecto: 0–3",
+      "body": "3 partidas, 3 derrotas. Ni una. La estadística también es un deporte y Fr4nux lo domina.",
+      "stat": "0–3",
+      "stat_label": "victorias–derrotas",
+      "severity": 6.0,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 3,
+        "wl": "0–3",
+        "d": 23,
+        "kda": "1,43",
+        "dmg_txt": "el 22,2 % del daño de su equipo",
+        "dmg_txt_cap": "El 22,2 % del daño de su equipo de media",
+        "champ": "Zeri",
+        "champs": "Zeri, Ziggs y Vel'Koz",
+        "hours": "1,4"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "Récord de TheTrevur: 12 muertes en 37 minutos",
+      "body": "Con Urgot murió cada 3:05 de media. Derrota, claro. El contador de muertes pidió una pausa.",
+      "stat": "12",
+      "stat_label": "muertes en una partida",
+      "severity": 5.8,
+      "facts": {
+        "alias": "TheTrevur",
+        "games": 2,
+        "wl": "0–2",
+        "d": 12,
+        "kda": "1,00",
+        "dmg_txt": "el 16,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
+        "champ": "Urgot",
+        "champs": "Urgot y Mel",
+        "hours": "1,1",
+        "kdas": "9/12/5",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 37,
+        "every": "3:05",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 5,
+      "kind": "maldito",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "grangalax insiste con Irelia: 3 partidas, 3 derrotas",
+      "body": "La definición de locura es repetir lo mismo esperando otro resultado. grangalax lo repitió 3 veces.",
+      "stat": "0–3",
+      "stat_label": "con Irelia",
+      "severity": 5.5,
+      "facts": {
+        "alias": "grangalax",
+        "games": 7,
+        "wl": "3–4",
+        "d": 56,
+        "kda": "1,68",
+        "dmg_txt": "el 20,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 20,0 % del daño de su equipo de media",
+        "champ": "Irelia",
+        "champs": "Irelia, Naafiri y Ekko",
+        "hours": "3,5",
+        "n": 3
+      }
+    },
+    {
+      "id": 6,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "iPredatoRz, el fichaje más caro y el que menos rinde: 23,9 % del oro, 18,4 % del daño",
+      "body": "Partida con Nilah: 5,5 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
+      "stat": "−5,5",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 5.2,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 1,
+        "wl": "0–1",
+        "d": 7,
+        "kda": "2,14",
+        "dmg_txt": "el 18,4 % del daño de su equipo",
+        "dmg_txt_cap": "El 18,4 % del daño de su equipo de media",
+        "champ": "Nilah",
+        "champs": "Nilah",
+        "hours": "0,7",
+        "gold": "23,9 %",
+        "share": "18,4 %",
+        "gap": "5,5"
+      }
+    },
+    {
+      "id": 7,
+      "kind": "duo",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "Sociedad limitada: Fr4nux + grangalax se van 0–2",
+      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
+      "stat": "0–2",
+      "stat_label": "juntos",
+      "severity": 5,
+      "facts": {
+        "a": "Fr4nux",
+        "b": "grangalax",
+        "w": 0,
+        "l": 2
+      }
+    },
+    {
+      "id": 8,
+      "kind": "rendicion",
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": null,
+      "alias": null,
+      "headline": "Demacia no se rinde, pero grangalax, iPredatoRz y Giroroo sí: 3 veces",
+      "body": "Garen ha pedido que no se mencione su tierra en esta noticia. Votar sí antes de tiempo también es una forma de jugar; no la más honorable.",
+      "stat": "3",
+      "stat_label": "partidas rendidas",
+      "severity": 5,
+      "facts": {
+        "names": "grangalax, iPredatoRz y Giroroo",
+        "verb": "se rindieron",
+        "n_txt": "3 veces"
+      }
+    },
+    {
+      "id": 9,
+      "kind": "dano",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo dispara con balas de fogueo: 2 partidas como el que menos daño de su equipo",
+      "body": "Su obra cumbre: Ornn, 11.088 de daño, el 8,7 % del total. Los súbditos enemigos sufrieron más que los campeones.",
+      "stat": "2/7",
+      "stat_label": "partidas como el que menos daño de su equipo",
+      "severity": 4.86,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 7,
+        "wl": "5–2",
+        "d": 23,
+        "kda": "3,52",
+        "dmg_txt": "el 13,4 % del daño de su equipo",
+        "dmg_txt_cap": "El 13,4 % del daño de su equipo de media",
+        "champ": "Ornn",
+        "champs": "Wukong, Ornn y Galio",
+        "hours": "3,0",
+        "n": 2,
+        "g": 7,
+        "kdas": "3/3/2",
+        "dmg": "11.088",
+        "share": "8,7 %"
+      }
+    },
+    {
+      "id": 10,
+      "kind": "duo",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "Fr4nux y TheTrevur, dúo del desastre: 0–1 juntos",
+      "body": "Juntos suman más derrotas que victorias. Por separado, al menos, pierden en partidas distintas.",
+      "stat": "0–1",
+      "stat_label": "juntos",
+      "severity": 4,
+      "facts": {
+        "a": "Fr4nux",
+        "b": "TheTrevur",
+        "w": 0,
+        "l": 1
+      }
+    },
+    {
+      "id": 11,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "Previsión para GSJoseador: gris durante 14 minutos",
+      "body": "Hoy pasó 14 minutos muerto, el 7,3 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
+      "stat": "14 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.92,
+      "facts": {
+        "alias": "GSJoseador",
+        "games": 6,
+        "wl": "4–2",
+        "d": 23,
+        "kda": "4,57",
+        "dmg_txt": "el 17,2 % del daño de su equipo",
+        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
+        "champ": "Vex",
+        "champs": "Malphite, Vex y Mordekaiser",
+        "hours": "3,2",
+        "dead_mins": 14,
+        "dead_pct": "7,3 %"
+      }
+    },
+    {
+      "id": 12,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Previsión para Fr4nux: Niebla Negra durante 11 minutos",
+      "body": "Las Islas de la Sombra reclamaron a Fr4nux durante 11 minutos, el 14,0 % de su tiempo en partida. Se esperan claros mañana, pero nadie lo garantiza.",
+      "stat": "11 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.67,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 3,
+        "wl": "0–3",
+        "d": 23,
+        "kda": "1,43",
+        "dmg_txt": "el 22,2 % del daño de su equipo",
+        "dmg_txt_cap": "El 22,2 % del daño de su equipo de media",
+        "champ": "Zeri",
+        "champs": "Zeri, Ziggs y Vel'Koz",
+        "hours": "1,4",
+        "dead_mins": 11,
+        "dead_pct": "14,0 %"
+      }
+    },
+    {
+      "id": 13,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "TheTrevur se pasa 10 minutos en la pantalla gris",
+      "body": "El 15,1 % de su día en la Grieta lo pasó mirando el contador de reaparición. Ya se sabe de memoria el mapa en blanco y negro.",
+      "stat": "10 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.51,
+      "facts": {
+        "alias": "TheTrevur",
+        "games": 2,
+        "wl": "0–2",
+        "d": 19,
+        "kda": "1,00",
+        "dmg_txt": "el 16,8 % del daño de su equipo",
+        "dmg_txt_cap": "El 16,8 % del daño de su equipo de media",
+        "champ": "Urgot",
+        "champs": "Urgot y Mel",
+        "hours": "1,1",
+        "dead_mins": 10,
+        "dead_pct": "15,1 %"
+      }
+    },
+    {
+      "id": 14,
+      "kind": "pings",
+      "section": "COMUNICACIÓN",
+      "desk": "Radio Zaun",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "iPredatoRz hace 45 pings en una sola partida",
+      "body": "Sus aliados confirman que ninguno sirvió para nada. Riot estudia ponerle un límite diario solo a él.",
+      "stat": "45",
+      "stat_label": "pings en una partida",
+      "severity": 3.12,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 1,
+        "wl": "0–1",
+        "d": 7,
+        "kda": "2,14",
+        "dmg_txt": "el 18,4 % del daño de su equipo",
+        "dmg_txt_cap": "El 18,4 % del daño de su equipo de media",
+        "champ": "Nilah",
+        "champs": "Nilah",
+        "hours": "0,7",
+        "pings": 45
+      }
+    },
+    {
+      "id": 15,
+      "kind": "farmeo",
+      "section": "AGRICULTURA",
+      "desk": "Cosechas de Demacia",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "GSJoseador y su relación pacífica con los súbditos: 5,4 por minuto",
+      "body": "Les deja vivir. Les deja pasar. Los súbditos lo consideran un aliado.",
+      "stat": "5,4",
+      "stat_label": "súbditos por minuto",
+      "severity": 2.11,
+      "facts": {
+        "alias": "GSJoseador",
+        "games": 6,
+        "wl": "4–2",
+        "d": 23,
+        "kda": "4,57",
+        "dmg_txt": "el 17,2 % del daño de su equipo",
+        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
+        "champ": "Vex",
+        "champs": "Malphite, Vex y Mordekaiser",
+        "hours": "3,2",
+        "cspm": "5,4"
+      }
+    },
+    {
+      "id": 16,
+      "kind": "mencion",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "gsjoseador",
+      "alias": "GSJoseador",
+      "headline": "El Faro de la Esperanza ilumina hoy a GSJoseador: 4–2",
+      "body": "Mientras la Niebla Negra cubría al resto del grupo, GSJoseador aguantó con un KDA de 4,57. Los Centinelas de la Luz no van a reclutarle, pero hoy al menos no se ha perdido en la Ruina.",
+      "stat": "4–2",
+      "stat_label": "victorias–derrotas",
+      "severity": 0.5,
+      "facts": {
+        "alias": "GSJoseador",
+        "games": 6,
+        "wl": "4–2",
+        "d": 23,
+        "kda": "4,57",
+        "dmg_txt": "el 17,2 % del daño de su equipo",
+        "dmg_txt_cap": "El 17,2 % del daño de su equipo de media",
+        "champ": "Vex",
+        "champs": "Malphite, Vex y Mordekaiser",
+        "hours": "3,2"
+      }
+    },
+    {
+      "id": 17,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Ausentes hoy: Dierophant, Wôlf, Saiko y RDV Canyon",
+      "body": "Sus equipos habituales lo celebran. Mañana volverán, como siempre.",
+      "stat": "4",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "Dierophant, Wôlf, Saiko y RDV Canyon"
+      }
+    }
+  ],
+  "canon_cambios": {
+    "hilos": [
+      {
+        "id": "la-moneda",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "En la víspera del final del reto, el farolillo rojo juega siete partidas (3–4) en su cuenta de siempre y ninguna en la del reto: gana con Naafiri, Ekko y Locke y pierde tres Irelias.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "el-reto-de-las-cuentas-nuevas",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "desenlace",
+        "resumen": "Día 52, último: Giroroo vuelve a Esmeralda y suelta el farolillo, que hereda grangalax en Platino I; Fr4nux, noveno, a un punto de Platino; TheTrevur sube y baja de Esmeralda I y pasa al cuarto; Saiko cae al quinto sin jugar.",
+        "protagonistas": [
+          "grangalax",
+          "giroroo",
+          "fr4nux",
+          "thetrevur",
+          "saiko"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "cinco-puntos-y-catorce-dias",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "desenlace",
+        "resumen": "GSJoseador llega a Maestro en su cuenta principal y firma el mejor día (Ornn 8/0/13), pero en el reto sigue segundo en Diamante IV con 58, a dos divisiones de Dierophant, con un día por delante.",
+        "protagonistas": [
+          "gsjoseador",
+          "dierophant"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "carry-not-found",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "Fr4nux hace el 25,9 % del daño con Zeri y muere cuatro veces en el mismo sitio; 0–3 con Zeri, Ziggs y un Vel'Koz de tirador estrenado. Pierde 68 puntos y cae a Platino IV en la principal.",
+        "protagonistas": [
+          "fr4nux"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "el-sindicato-cambia-de-bando",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": null,
+        "resumen": "Irelia denuncia al Barón: tres veces elegida, tres derrotas y treinta y cuatro muertes; pide una orden de alejamiento.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "la-resaca-del-segador",
+        "accion": "cerrar",
+        "titulo": null,
+        "estado": "cerrado",
+        "resumen": "Giroroo abre por fin la cuenta del reto a las siete y veinte, 4–3 y +60, vuelve a Esmeralda IV (su objetivo) y suelta el farolillo rojo.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "la-clausula-de-la-corona",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Hexwick encuentra la tercera página del acta: si el director despide a Barbanegra, el periódico pasa a Barbanegra. Por eso le protege. Plumanegra, por primera vez, calla.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "la-guerra-de-los-periodicos",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "La Gaceta le roba al Rincón la exclusiva del Maestro de GSJoseador; el Rincón publica una fe de erratas y encarga la investigación interna a Tobías Candil, el que filtra.",
+        "protagonistas": [],
+        "reparto": []
+      }
+    ],
+    "personajes": {
+      "grangalax": {
+        "apodo": "el farolillo de la otra cuenta",
+        "arco": {
+          "tipo": "caída",
+          "texto": "Farolillo rojo en la víspera del final y se pasa la tarde en otra cuenta: el reto de Maestro acaba en un Teemo."
+        }
+      },
+      "gsjoseador": {
+        "titulo": "Maestro por un punto",
+        "arco": {
+          "tipo": "ascenso",
+          "texto": "Maestro en la cuenta principal y segundo del reto a dos divisiones del líder, con una noche para intentarlo."
+        }
+      },
+      "giroroo": {
+        "arco": {
+          "tipo": "redención",
+          "texto": "Abre por fin la cuenta del reto, cumple el objetivo de Esmeralda con un día de margen y se quita el farolillo."
+        }
+      },
+      "fr4nux": {
+        "maldicion": "Vel'Koz de tirador: 4/9/9 en su estreno, con cuatro de visión",
+        "arco": {
+          "tipo": "caída",
+          "texto": "Encuentra el daño y pierde la vida en la misma esquina; en el reto, a un punto de volver a Platino."
+        }
+      }
+    },
+    "elenco": [
+      {
+        "nombre": "Don Evaristo Plumanegra",
+        "actualizar": true,
+        "estado": "Su secreto ya está en el registro: si despide a Barbanegra, pierde el periódico. Ha dejado de escribir editoriales"
+      },
+      {
+        "nombre": "Fiscal Lucrecia Hexwick",
+        "actualizar": true,
+        "estado": "Tiene la tercera página del acta fundacional, la de la cláusula"
+      },
+      {
+        "nombre": "Barbanegra el Contable",
+        "actualizar": true,
+        "estado": "Sigue durmiendo en la acera de la redacción, que según la cláusula podría ser suya"
+      },
+      {
+        "nombre": "Tobías Candil",
+        "actualizar": true,
+        "estado": "Encargado de la investigación interna sobre las filtraciones a la Gaceta"
+      },
+      {
+        "nombre": "Un Teemo de Guardia",
+        "actualizar": true,
+        "relacion": "Ha raspado el nombre de Giroroo de las setas; debajo ya ponía grangalax",
+        "estado": "Tiene pintura para dos nombres: grangalax y Fr4nux"
+      }
+    ],
+    "costumbres": [
+      "Los lunes Giroroo abre la SoloQ a las siete y veinte de la mañana y antes del mediodía ya ha terminado."
+    ],
+    "chistes": [
+      "el farolillo del reto",
+      "el notario de Diamante"
+    ],
+    "sindicato": [
+      {
+        "campeon": "Irelia",
+        "jugador": "grangalax",
+        "motivo": "Tres veces elegida en una noche, tres derrotas y treinta y cuatro muertes, ganando entre medias con todo lo demás"
+      },
+      {
+        "campeon": "Vel'Koz",
+        "jugador": "fr4nux",
+        "motivo": "Estrenado de tirador tras 172 partidas: 4/9/9, tres muertes en el mismo sitio y cuatro de visión"
+      }
+    ]
+  },
+  "tiempo": [
+    {
+      "jugador": "thetrevur",
+      "texto": "Diez minutos en gris, el 15 % de su tarde. Claros en el reto; Niebla Negra cerrada sobre cualquier campeón que no sea un cangrejo."
+    },
+    {
+      "jugador": "grangalax",
+      "texto": "Veintiséis minutos en gris. Frente frío estacionado sobre el carril central cada vez que asoma una Irelia; ni una gota en la cuenta del reto."
+    },
+    {
+      "jugador": "fr4nux",
+      "texto": "Once minutos de pantalla gris, el 14 % de su noche. Chubascos persistentes en la misma esquina del mapa: se recomienda no volver a ella."
+    },
+    {
+      "jugador": "ipredatorz",
+      "texto": "Cuatro minutos en gris en cuarenta y uno de partida. Claros de triple asesinato y derrota al caer la tarde."
+    },
+    {
+      "jugador": "giroroo",
+      "texto": "Doce minutos en gris, casi todos antes del desayuno. Cielo despejado desde el mediodía: dejó de jugar."
+    },
+    {
+      "jugador": "gsjoseador",
+      "texto": "Catorce minutos en gris, ninguno con Ornn. Bruma de cinco mil de oro sobre el top cada vez que aparece una Illaoi."
+    }
+  ],
+  "angulos_usados": [
+    "soloq_promesa:grangalax:nandaris#6071",
+    "faro:gsjoseador",
+    "mismo_sitio:fr4nux:EUW1_8083837502",
+    "calle:grangalax",
+    "soloq_escalada:giroroo:Xillie#8107",
+    "ascenso:gsjoseador:soloGSJoseador#2711",
+    "soloq_ascenso:thetrevur:Grred#6577Esmeralda I · 5 LP",
+    "estreno:thetrevur:Mel",
+    "multikill:ipredatorz",
+    "duo:Fr4nux+grangalax",
+    "soloq_racha:saiko:Mastersuftine#6535"
+  ],
+  "horoscopo": [
+    {
+      "signo": "Top",
+      "texto": "Saldrás de tu calle con cinco mil de oro menos que una Illaoi y ganarás igual. No lo confundas con talento: es tu equipo."
+    },
+    {
+      "signo": "Jungla",
+      "texto": "Lo que no ganes antes del mediodía no lo vas a ganar. Por la tarde apaga el ordenador y disfruta de no ser el farolillo."
+    },
+    {
+      "signo": "Mid",
+      "texto": "Cualquier campeón menos Irelia. Si la eliges igual, que sea en la cuenta que cuenta: al menos que duela donde puntúa."
+    },
+    {
+      "signo": "Tirador",
+      "texto": "Harás la primera sangre al minuto dos. Disfrútala: es lo último que te va a salir. Evita las esquinas. Todas."
+    },
+    {
+      "signo": "Soporte",
+      "texto": "Un Teemo te espera con las setas ya rotuladas. No preguntes para quién son: lee el nombre."
+    }
+  ],
+  "template_frase": "No es feed si lo haces con convicción.",
+  "columna": {
+    "titulo": "Pintura para dos nombres",
+    "autor": "Un Teemo de Guardia",
+    "cuerpo": [
+      "Llevo desde el uno de noviembre en la quedada con las setas puestas. Primero ponían TheTrevur. Luego Giroroo. Esta mañana he tenido que rascar otra vez.",
+      "No me quejo. El reglamento dice que el farolillo rojo juega conmigo una partida entera de soporte. Una partida entera. Yo, explorador de Bandle, convertido en el castigo de un señor que prometió Maestro desde Platino.",
+      "Al Barón le he preparado lo mejor: setas en su calle, en su jungla y en la puerta de la cuenta del reto, por si se le ocurre entrar en ella el último día. No lo hizo el lunes. Tengo fe.",
+      "Ojo, que el de al lado va con un punto. Tengo pintura para los dos. Me da igual quién me juegue. Lo que no aguanto es que me juegue alguien que pierde con Irelia."
+    ]
+  },
+  "especial": null,
+  "gaceta": {
+    "titular": "¡EXCLUSIVA! GSJOSEADOR, MAESTRO… Y EL RINCÓN, DURMIENDO",
+    "cuerpo": "Lo contamos nosotros primero, como siempre. Mientras el Rincón seguía llamándole «notario», GSJoseador entraba en Maestro con su cuenta principal. Fuentes de toda solvencia nos lo confirmaron a las seis de la mañana. Al Rincón le llegó a las ocho. Seco.\n\nY otra cosa que Plumanegra no os contará: su «peor jugador del día», TheTrevur, terminó el lunes con cuarenta puntos más en el reto que al levantarse y pasó del quinto al cuarto. ¿Desde cuándo subir es hundirse? Desde que lo decide un director que no puede despedir ni a su contable.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "jurado": {
+    "pregunta": "¿Quién paga la primera ronda?",
+    "opciones": [
+      "grangalax, como estaba escrito",
+      "Fr4nux, por un punto",
+      "Ninguno: se suspende la quedada"
+    ],
+    "juicio": false
+  },
+  "jurado_veredicto": null,
+  "manana": [
+    {
+      "texto": "¿Abrirá grangalax la cuenta del reto antes de que cierre a medianoche?"
+    },
+    {
+      "texto": "¿Conservará Fr4nux su punto en Esmeralda IV?"
+    },
+    {
+      "texto": "¿Recortará GSJoseador las dos divisiones que le separan de Dierophant?"
+    }
+  ],
+  "promesas": [],
+  "tablon": [],
+  "sugerencias_tablon": [],
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia",
+      "tipo": "tabla",
+      "titulo": "¿Quién va al día?",
+      "datos": {
+        "columnas": [
+          "Jugador",
+          "Jugadas",
+          "Frente a 104",
+          "Mínimo de 50"
+        ],
+        "filas": [
+          [
+            "Saiko",
+            "162",
+            "+58",
+            "Cumplido"
+          ],
+          [
+            "Dierophant",
+            "104",
+            "0",
+            "Cumplido"
+          ],
+          [
+            "Wôlf",
+            "104",
+            "0",
+            "Cumplido"
+          ],
+          [
+            "Giroroo",
+            "104",
+            "0",
+            "Cumplido"
+          ],
+          [
+            "grangalax",
+            "103",
+            "−1",
+            "Cumplido"
+          ],
+          [
+            "Fr4nux",
+            "101",
+            "−3",
+            "Cumplido"
+          ],
+          [
+            "GSJoseador",
+            "98",
+            "−6",
+            "Cumplido"
+          ],
+          [
+            "iPredatoRz",
+            "94",
+            "−10",
+            "Cumplido"
+          ],
+          [
+            "TheTrevur",
+            "81",
+            "−23",
+            "Cumplido"
+          ],
+          [
+            "RDV Canyon",
+            "67",
+            "−37",
+            "Cumplido"
+          ]
+        ]
+      },
+      "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 52: 104)",
+      "pie": "grangalax iba cinco partidas por delante y el último lunes las jugó en otra cuenta. Giroroo llegó justo.",
+      "sugerencia": 4
+    }
+  ],
+  "ai": {
+    "version": 1,
+    "updated_at": 1797929523830,
+    "firma": "Claude",
+    "stale": false,
+    "formato": 2
+  },
+  "written_by": "Claude",
+  "lectores_ayer": {
+    "edicion": "2026-12-21",
+    "mas_reaccionadas": [],
+    "comentarios": []
+  },
+  "jurado_ayer": null,
+  "quien_fue_ayer": {
+    "edicion": "2026-12-21",
+    "solucion": "iPredatoRz",
+    "campeon": "Nilah",
+    "jugaron": 0,
+    "acertaron": [],
+    "fallaron": 0,
+    "estado": "ok"
+  },
+  "cotillas": []
 }

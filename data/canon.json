@@ -105,6 +105,10 @@
         {
           "fecha": "2026-12-17",
           "texto": "la luz fundida"
+        },
+        {
+          "fecha": "2026-12-22",
+          "texto": "el farolillo de la otra cuenta"
         }
       ],
       "rasgos": [
@@ -300,6 +304,11 @@
           "tipo": "caída",
           "texto": "Fuera de Esmeralda en el reto en el que prometió Maestro: seis días para no terminarlo en Platino.",
           "fecha": "2026-12-17"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Farolillo rojo en la víspera del final y se pasa la tarde en otra cuenta: el reto de Maestro acaba en un Teemo.",
+          "fecha": "2026-12-22"
         }
       ]
     },
@@ -522,6 +531,10 @@
         {
           "fecha": "2026-11-20",
           "texto": "Corki: 0–6 en la hemeroteca, con casi un tercio del daño en las dos últimas"
+        },
+        {
+          "fecha": "2026-12-22",
+          "texto": "Vel'Koz de tirador: 4/9/9 en su estreno, con cuatro de visión"
         }
       ],
       "rivales": [
@@ -624,6 +637,11 @@
           "tipo": "ascenso",
           "texto": "Llega por fin a Esmeralda en el reto; ahora tiene que demostrar que el daño no se quedó en Platino.",
           "fecha": "2026-12-14"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Encuentra el daño y pierde la vida en la misma esquina; en el reto, a un punto de volver a Platino.",
+          "fecha": "2026-12-22"
         }
       ]
     },
@@ -700,6 +718,10 @@
         {
           "fecha": "2026-12-03",
           "texto": "Promesa Cumplida"
+        },
+        {
+          "fecha": "2026-12-22",
+          "texto": "Maestro por un punto"
         }
       ],
       "arcos": [
@@ -762,6 +784,11 @@
           "tipo": "ascenso",
           "texto": "Tercero del reto en Esmeralda III, pero el título de verdugo de Darius queda en entredicho.",
           "fecha": "2026-12-07"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Maestro en la cuenta principal y segundo del reto a dos divisiones del líder, con una noche para intentarlo.",
+          "fecha": "2026-12-22"
         }
       ]
     },
@@ -1212,6 +1239,11 @@
           "tipo": "caída",
           "texto": "Juega más que nadie en todas partes menos en la cuenta del reto, y el farolillo se le está quedando pegado.",
           "fecha": "2026-12-16"
+        },
+        {
+          "tipo": "redención",
+          "texto": "Abre por fin la cuenta del reto, cumple el objetivo de Esmeralda con un día de margen y se quita el farolillo.",
+          "fecha": "2026-12-22"
         }
       ]
     },
@@ -1538,6 +1570,11 @@
           "fecha": "2026-12-17",
           "campo": "estado",
           "texto": "Tiene la segunda página del acta fundacional; la Gaceta, una copia"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "estado",
+          "texto": "Tiene la tercera página del acta fundacional, la de la cláusula"
         }
       ]
     },
@@ -1743,6 +1780,11 @@
           "fecha": "2026-12-16",
           "campo": "estado",
           "texto": "Gana su apuesta fundacional cada mañana que sale el periódico; sigue durmiendo en la acera"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "estado",
+          "texto": "Sigue durmiendo en la acera de la redacción, que según la cláusula podría ser suya"
         }
       ]
     },
@@ -2017,6 +2059,11 @@
           "fecha": "2026-12-17",
           "campo": "estado",
           "texto": "Ha firmado un editorial negando una deuda de una corona por edición, y nadie le había preguntado"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "estado",
+          "texto": "Su secreto ya está en el registro: si despide a Barbanegra, pierde el periódico. Ha dejado de escribir editoriales"
         }
       ]
     },
@@ -2186,6 +2233,11 @@
           "fecha": "2026-12-17",
           "campo": "estado",
           "texto": "Enmarca partidas que nadie le pide; la Gaceta cita fuentes que llegan secas"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "estado",
+          "texto": "Encargado de la investigación interna sobre las filtraciones a la Gaceta"
         }
       ]
     },
@@ -2208,6 +2260,16 @@
           "fecha": "2026-12-16",
           "campo": "estado",
           "texto": "Ha escrito el nombre de Giroroo en las setas"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "relacion",
+          "texto": "Ha raspado el nombre de Giroroo de las setas; debajo ya ponía grangalax"
+        },
+        {
+          "fecha": "2026-12-22",
+          "campo": "estado",
+          "texto": "Tiene pintura para dos nombres: grangalax y Fr4nux"
         }
       ]
     },
@@ -2369,6 +2431,10 @@
         },
         {
           "fecha": "2026-12-17",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-22",
           "estado": "escalando"
         }
       ],
@@ -2613,6 +2679,13 @@
           "resumen": "El Barón juega siete en la cuenta nueva (2–5, −71) y pierde Esmeralda IV y se queda en Platino I con 48; Maestro a 852 y seis días. Por la mañana, Fizz 9/9/3 ante una Aurora 12/4/11.",
           "titulares": [
             "La luz de Dierophant se funde en Platino"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "En la víspera del final del reto, el farolillo rojo juega siete partidas (3–4) en su cuenta de siempre y ninguna en la del reto: gana con Naafiri, Ekko y Locke y pierde tres Irelias.",
+          "titulares": [
+            "Siete partidas en la víspera del final, y ninguna en el reto"
           ]
         }
       ]
@@ -2938,6 +3011,13 @@
           "resumen": "Fr4nux juega tres en el reto, gana una y se queda en Esmeralda IV con cero puntos, al borde de perder el objetivo que ya había cumplido.",
           "titulares": [
             "Esmeralda IV, cero puntos, un pie fuera"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "Fr4nux hace el 25,9 % del daño con Zeri y muere cuatro veces en el mismo sitio; 0–3 con Zeri, Ziggs y un Vel'Koz de tirador estrenado. Pierde 68 puntos y cae a Platino IV en la principal.",
+          "titulares": [
+            "La Zeri que siempre caía en la misma esquina"
           ]
         }
       ]
@@ -3589,6 +3669,13 @@
           "fecha": "2026-12-17",
           "resumen": "La Gaceta publica la segunda página del acta, con la corona por edición, antes que el Rincón; sus fuentes «llegan secas» a la redacción.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "La Gaceta le roba al Rincón la exclusiva del Maestro de GSJoseador; el Rincón publica una fe de erratas y encarga la investigación interna a Tobías Candil, el que filtra.",
+          "titulares": [
+            "Donde dijimos «notario de Diamante»"
+          ]
         }
       ],
       "estados": [
@@ -3678,6 +3765,10 @@
         },
         {
           "fecha": "2026-12-16",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-22",
           "estado": "escalando"
         }
       ]
@@ -4480,6 +4571,10 @@
         {
           "fecha": "2026-12-15",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-22",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -4683,6 +4778,11 @@
           "titulares": [
             "Urgod adelanta y se acuesta en blanco"
           ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "Día 52, último: Giroroo vuelve a Esmeralda y suelta el farolillo, que hereda grangalax en Platino I; Fr4nux, noveno, a un punto de Platino; TheTrevur sube y baja de Esmeralda I y pasa al cuarto; Saiko cae al quinto sin jugar.",
+          "titulares": []
         }
       ]
     },
@@ -4885,6 +4985,13 @@
           "resumen": "Zoe denuncia al Barón tras trece muertes en treinta y cuatro minutos; Akshan, a Wôlf, por un Zed que le sacó 6.834 de oro.",
           "titulares": [
             "Zoe pide que le devuelvan las trece vidas"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "Irelia denuncia al Barón: tres veces elegida, tres derrotas y treinta y cuatro muertes; pide una orden de alejamiento.",
+          "titulares": [
+            "«Ganaba con todo menos conmigo, y volvía»"
           ]
         }
       ]
@@ -5730,6 +5837,10 @@
         {
           "fecha": "2026-12-17",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-22",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -5785,6 +5896,13 @@
           "resumen": "GSJoseador gana dos sin un asesinato, +54, entra en Diamante IV con 38 y sigue segundo a dos divisiones de Dierophant. Wôlf y Saiko no juegan el reto. Seis días.",
           "titulares": [
             "Diamante sin mancharse las manos"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "GSJoseador llega a Maestro en su cuenta principal y firma el mejor día (Ornn 8/0/13), pero en el reto sigue segundo en Diamante IV con 58, a dos divisiones de Dierophant, con un día por delante.",
+          "titulares": [
+            "Ni una muerte con Ornn, y aun así hay letra pequeña"
           ]
         }
       ]
@@ -5853,6 +5971,10 @@
         {
           "fecha": "2026-12-16",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-22",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5889,6 +6011,13 @@
           "resumen": "Trece partidas en la principal (6–7, siete horas largas): pierde Esmeralda I, estrena Garen y ni toca la cuenta del challenge, quieta desde el remake del 14. Mejor del día y farolillo rojo a la vez.",
           "titulares": [
             "Siete horas en la Grieta y la llave en el bolsillo"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "Giroroo abre por fin la cuenta del reto a las siete y veinte, 4–3 y +60, vuelve a Esmeralda IV (su objetivo) y suelta el farolillo rojo.",
+          "titulares": [
+            "El segador cumple antes de que los demás se despierten"
           ]
         }
       ]
@@ -5964,6 +6093,10 @@
         {
           "fecha": "2026-12-17",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-22",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5972,6 +6105,13 @@
           "resumen": "Hexwick saca del registro de la Lonja la segunda página del acta fundacional: el director pagaría a Barbanegra una corona por edición publicada. Plumanegra lo niega en un editorial que lo confirma.",
           "titulares": [
             "Este director no le debe nada a nadie"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "resumen": "Hexwick encuentra la tercera página del acta: si el director despide a Barbanegra, el periódico pasa a Barbanegra. Por eso le protege. Plumanegra, por primera vez, calla.",
+          "titulares": [
+            "La tercera página"
           ]
         }
       ]
@@ -6157,6 +6297,10 @@
     {
       "fecha": "2026-12-17",
       "texto": "Los miércoles sin Flex, Giroroo abre la cuenta de siempre a las siete y media de la mañana y no la suelta hasta las ocho de la tarde; la del reto, ni la mira."
+    },
+    {
+      "fecha": "2026-12-22",
+      "texto": "Los lunes Giroroo abre la SoloQ a las siete y veinte de la mañana y antes del mediodía ya ha terminado."
     }
   ],
   "chistes": [
@@ -6432,7 +6576,15 @@
     {
       "texto": "el farolillo del reto",
       "fechas": [
-        "2026-12-16"
+        "2026-12-16",
+        "2026-12-22"
+      ],
+      "usos": 2
+    },
+    {
+      "texto": "el notario de Diamante",
+      "fechas": [
+        "2026-12-22"
       ],
       "usos": 1
     }
@@ -6953,6 +7105,18 @@
       "jugador": "wolf",
       "motivo": "2/10/10 en el centro ante un Zed 11/6/7 que le sacó 6.834 de oro",
       "fecha": "2026-12-17"
+    },
+    {
+      "campeon": "Irelia",
+      "jugador": "grangalax",
+      "motivo": "Tres veces elegida en una noche, tres derrotas y treinta y cuatro muertes, ganando entre medias con todo lo demás",
+      "fecha": "2026-12-22"
+    },
+    {
+      "campeon": "Vel'Koz",
+      "jugador": "fr4nux",
+      "motivo": "Estrenado de tirador tras 172 partidas: 4/9/9, tres muertes en el mismo sitio y cuatro de visión",
+      "fecha": "2026-12-22"
     }
   ]
 }
