@@ -1,0 +1,137 @@
+{
+  "piezas": [
+    {"angulo": "a4", "peso": "grande", "portada": true, "formato": "crónica", "hilo": "la-moneda", "seccion": "SOLOQ CHALLENGE",
+     "player": "grangalax",
+     "headline": "Siete partidas en la víspera del final, y ninguna en el reto",
+     "subtitulo": "El farolillo rojo prometió Maestro, amanece en Platino y pasó la tarde en otra cuenta.",
+     "body": "El SoloQ Challenge se cierra esta noche a las doce. grangalax, inscrito como Showmanco, juró que llegaría a Maestro y amanece en Platino I con cuatro puntos, décimo de diez y con el farolillo rojo colgado del cuello. Le faltan 896 puntos y le queda un día. El lunes tenía la tarde entera para empezar a recortarlos.\n\nLa usó. Tres horas y media en la Grieta, siete partidas, tres victorias. Ni una en la cuenta del reto. El Barón de la Moneda se encerró en su cuenta de siempre, ganó con Naafiri, ganó con un Ekko que se llevó ocho duelos en solitario, y a las siete de la tarde decidió que aquello iba demasiado bien y eligió Irelia. Tres veces. Perdió las tres.\n\nEn el reto, mientras tanto, nadie le esperaba. Giroroo, que llevaba días cargando con el farolillo, se levantó a las siete y veinte, sumó sesenta puntos antes de comer y se lo dejó en la mesa. Fr4nux, noveno, aguanta en Esmeralda IV con un punto. Un punto es toda la distancia que hay entre el Barón y no pagar.\n\nEl castigo ya está impreso: la primera ronda en la próxima quedada y una partida entera de soporte con Teemo. El Teemo de Guardia ha raspado esta mañana el nombre de Giroroo de sus setas. No ha necesitado pintura: el de grangalax ya estaba escrito debajo.\n\nPrometió Maestro. Le van a dar un Teemo.",
+     "meme": {"plantilla": "drake", "lineas": ["Jugar en la cuenta del reto el último día", "Tres Irelias en la otra"]},
+     "pie": "Casa de la Moneda de Piltover: el Barón, en el momento de elegir cuenta."},
+
+    {"angulo": "a21", "peso": "grande", "formato": "análisis", "hilo": "cinco-puntos-y-catorce-dias", "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "Ni una muerte con Ornn, y aun así hay letra pequeña",
+     "subtitulo": "GSJoseador firma el mejor día del grupo; una Illaoi firma dos veces el mejor día contra él.",
+     "body": "Los Centinelas de la Luz llevaban días sin aceite para la lámpara. GSJoseador se lo pagó el lunes: seis partidas, cuatro victorias y, a las once menos cuarto de la noche, un Ornn que salió de la Grieta 8/0/13. Cero muertes. El doctor Humoverde, que cobra por autopsia, ha pedido la tarde libre por ansiedad.\n\nEl resto del día viene con factura. Dos veces se puso Malphite contra Illaoi y dos veces salió con casi cinco mil de oro menos que ella; la primera la perdió, la segunda la ganó su equipo mientras él estudiaba los tentáculos de cerca. Con Vex, una Taliyah le hizo veinte asesinatos y le dejó a casi seis mil. El Mordekaiser ganó, pero tardó cuarenta y siete minutos, que en Noxus ya se considera un asedio.\n\nQueda el reto. Hoy es el último día y GSJoseador es segundo, en Diamante IV con 58 puntos, a dos divisiones de Dierophant, que ni siquiera jugó. Para alcanzarle necesita la noche que no ha tenido en cincuenta y dos días.\n\nTobías Candil ha enmarcado el Ornn. El Malphite lo ha guardado en un cajón, boca abajo.",
+     "campeon": "Ornn", "pie": "Forja del Fréljord: la única pieza del lunes que salió sin una sola grieta."},
+
+    {"angulo": "a5", "peso": "mediana", "formato": "parte policial", "hilo": "carry-not-found", "seccion": "SUCESOS", "desk": "Comisaría de Piltover",
+     "headline": "La Zeri que siempre caía en la misma esquina",
+     "subtitulo": "Tres atestados en una noche contra el mismo tirador, con tres campeones distintos.",
+     "body": "Hechos. A las 21:27 del lunes, Fr4nux entra en Solo/Dúo con Zeri y TheTrevur al lado. Al minuto dos hace la primera sangre. Es lo último que le sale: entre el minuto nueve y el veintiocho muere nueve veces, cuatro en el mismo punto del mapa. La Vayne rival se lleva 4.308 de oro de ventaja. Lo curioso es que hizo el 25,9 % del daño de su equipo: el Instituto Hextech encontró por fin el daño, y al jugador, tumbado.\n\nReincidencia. A las 22:56, Ziggs contra un Draven: cuarenta súbditos menos y tres muertes en la misma baldosa. A las 23:28, Vel'Koz de tirador, estreno absoluto tras 172 partidas en la hemeroteca: nueve muertes, otras tres repetidas en un sitio, y cuatro de visión.\n\nEl comisario Cobretuerca ha pedido más cinta. Tres derrotas, sesenta y ocho puntos menos y Platino IV con cinco. Caso abierto.",
+     "stat": "10", "stat_label": "muertes repetidas en el mismo sitio"},
+
+    {"angulo": "a2", "peso": "mediana", "formato": "entrevista", "hilo": "el-sindicato-cambia-de-bando", "seccion": "CULTURA", "desk": "Ecos de Jonia",
+     "player": "grangalax", "entrevistado": "Irelia",
+     "headline": "«Ganaba con todo menos conmigo, y volvía»",
+     "body": "La Capitana de las Hojas se presenta en la sede del Sindicato de Campeones Maltratados con una denuncia contra el Barón de la Moneda.\n\n—Cuéntenos qué pasó.\n—Me eligió a las siete de la tarde contra una Ahri. Trece muertes. La Ahri acabó con dieciséis asesinatos y él con tres mil de oro menos. Pensé que no volvería a llamarme.\n—¿Y volvió?\n—A las once menos cuatro, contra un Sylas. Y a las once y media, contra una Vex. Con el tirador de su dúo al lado, muriéndose en la esquina de siempre.\n—Entre medias ganó con Locke.\n—Y con Naafiri, y con Ekko. Ganaba con todo lo que no fuera yo, y en cuanto ganaba volvía a buscarme.\n—¿Qué pide el Sindicato?\n—Una orden de alejamiento. Treinta y cuatro muertes en tres partidas. En Jonia a eso lo llamamos guerra. Él lo llama mid.\n—¿Algo más?\n—Que el reto acaba hoy y allí no me eligió ni una vez. Hasta para hundirse se equivoca de cuenta.",
+     "meme": {"campeon": "Irelia", "aspecto": 18, "lineas": ["Tres veces me eligió", "Tres veces me dejó sola"]}},
+
+    {"angulo": "a22", "peso": "mediana", "formato": "noticia", "hilo": "la-resaca-del-segador", "seccion": "SOLOQ CHALLENGE",
+     "headline": "El segador cumple antes de que los demás se despierten",
+     "subtitulo": "Giroroo abre por fin la cuenta del reto, recupera Esmeralda y suelta el farolillo.",
+     "body": "Durante semanas, Giroroo jugó en todas partes menos donde contaba, y el farolillo rojo del reto se le quedó pegado como una etiqueta. El lunes abrió la cuenta buena a las siete y veinte de la mañana.\n\nCuatro victorias, tres derrotas, sesenta puntos y de vuelta a Esmeralda IV, que es exactamente lo que prometió al inscribirse. Objetivo cumplido con un día de margen y sube al octavo. En la misma mañana ganó con un Ornn que hizo el 8,7 % del daño de su equipo: el herrero no forjó nada, pero cobró.\n\nAntes del mediodía ya había terminado. El farolillo se quedó encima de la mesa y lo recogió el siguiente en pasar.\n\nQue este sea su mejor día dice mucho de los otros cincuenta y uno."},
+
+    {"angulo": null, "peso": "mediana", "formato": "noticia", "hilo": "la-clausula-de-la-corona", "seccion": "POLÍTICA", "desk": "Tribunal de Piltover",
+     "headline": "La tercera página",
+     "subtitulo": "La fiscal Hexwick encuentra por qué el director no puede tocar a Barbanegra.",
+     "body": "La fiscal Hexwick volvió al registro de la Lonja con una vela y sin orden judicial, y salió con la tercera página del acta fundacional del Rincón. Las dos primeras ya eran conocidas: la apuesta de una portada diaria y la corona por edición que el director jura no deber.\n\nLa tercera explica todo lo demás. Una cláusula de cuatro líneas, firmada por Don Evaristo Plumanegra con su pluma buena: si el director despide a Barbanegra, la cabecera, la imprenta y la mesa del becario pasan a ser de Barbanegra.\n\nPor eso Barbanegra duerme en la acera de la redacción y no en otra: la acera es de la casa. Por eso el director le protege. No es lealtad. Es una hipoteca.\n\nPlumanegra no ha publicado ningún editorial desmintiéndolo. Es la primera vez en semanas que calla cuando sí le preguntan."},
+
+    {"angulo": "a14", "peso": "mediana", "formato": "fe de erratas", "hilo": "la-guerra-de-los-periodicos", "seccion": "ECONOMÍA",
+     "headline": "Donde dijimos «notario de Diamante»",
+     "body": "En la edición del jueves, este periódico bautizó a GSJoseador como el notario de Diamante. Rectificamos: su cuenta principal ha pasado de Diamante I con 75 puntos a Maestro con uno. Ya no es notario de nada. Es Maestro por un punto, que es como ser millonario con un euro de margen.\n\nLamentamos el retraso. La noticia la dio primero La Gaceta de Noxus, a las seis de la mañana, con la palabra EXCLUSIVA en un cuerpo de letra que no usaban desde la última guerra. Tobías Candil llegó con la nota a las ocho. Seca, como siempre.\n\nLa dirección ha abierto una investigación interna para averiguar cómo se entera la Gaceta de nuestras noticias antes que nosotros. La coordinará Tobías Candil."},
+
+    {"angulo": "a27", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "thetrevur",
+     "headline": "Esmeralda I, alquilada por horas",
+     "body": "TheTrevur subió el lunes a Esmeralda I en el reto. Le duró lo que tardó en empezar la siguiente: derrota, Esmeralda II con 95 y cuarto puesto. Cerró el día con cuarenta puntos más que al levantarse, que en su caso es un ascenso con fianza."},
+
+    {"angulo": "a25", "peso": "breve", "formato": "anuncio por palabras", "seccion": "CULTURA",
+     "headline": "Se traspasa Mel",
+     "body": "SE TRASPASA Mel, estrenada el lunes a las nueve y media por un one-trick de Urgot tras 67 partidas sin mirar a otro lado. Siete muertes, tres mil de oro por debajo de un Ekko. Por la tarde, el Urgot ya había muerto doce veces: el dueño buscaba consuelo y no lo encontró. Razón: vuelve al cangrejo. Abstenerse curiosos."},
+
+    {"angulo": "a9", "peso": "breve", "formato": "breve", "seccion": "EL FARO DE LA ESPERANZA",
+     "headline": "Triple, y a casa",
+     "body": "iPredatoRz jugó una, con Nilah, durante cuarenta y un minutos. Firmó un triple asesinato y se quedó con casi una cuarta parte del oro de su equipo. La perdió igual. En el Vacío, hasta los destellos acaban en derrota."},
+
+    {"angulo": "a34", "peso": "breve", "formato": "esquela", "seccion": "SOCIEDAD",
+     "headline": "El dúo, dos veces",
+     "body": "El dúo Fr4nux–grangalax falleció dos veces la noche del lunes, a las once menos cuatro y a las once y media, entre un Vel'Koz de tirador y dos Irelias. Sus allegados lo vieron venir desde octubre. No se admiten coronas. Se admiten puntos."},
+
+    {"angulo": "a13", "peso": "breve", "formato": "breve", "seccion": "SOLOQ CHALLENGE", "player": "saiko",
+     "headline": "Saiko baja sin moverse",
+     "body": "Saiko, El Adicto del muro con 162 partidas en el reto, no jugó el lunes y bajó igual: del cuarto al quinto, porque TheTrevur le adelantó sin pedir permiso. Prometió Aspirante. Le faltan 544 puntos y un día. Ni jugando de más le llega."}
+  ],
+  "tiempo": [
+    {"jugador": "thetrevur", "texto": "Diez minutos en gris, el 15 % de su tarde. Claros en el reto; Niebla Negra cerrada sobre cualquier campeón que no sea un cangrejo."},
+    {"jugador": "grangalax", "texto": "Veintiséis minutos en gris. Frente frío estacionado sobre el carril central cada vez que asoma una Irelia; ni una gota en la cuenta del reto."},
+    {"jugador": "fr4nux", "texto": "Once minutos de pantalla gris, el 14 % de su noche. Chubascos persistentes en la misma esquina del mapa: se recomienda no volver a ella."},
+    {"jugador": "ipredatorz", "texto": "Cuatro minutos en gris en cuarenta y uno de partida. Claros de triple asesinato y derrota al caer la tarde."},
+    {"jugador": "giroroo", "texto": "Doce minutos en gris, casi todos antes del desayuno. Cielo despejado desde el mediodía: dejó de jugar."},
+    {"jugador": "gsjoseador", "texto": "Catorce minutos en gris, ninguno con Ornn. Bruma de cinco mil de oro sobre el top cada vez que aparece una Illaoi."}
+  ],
+  "canon": {
+    "hilos": [
+      {"id": "la-moneda", "accion": "avanzar", "estado": "escalando", "resumen": "En la víspera del final del reto, el farolillo rojo juega siete partidas (3–4) en su cuenta de siempre y ninguna en la del reto: gana con Naafiri, Ekko y Locke y pierde tres Irelias.", "protagonistas": ["grangalax"]},
+      {"id": "el-reto-de-las-cuentas-nuevas", "accion": "avanzar", "estado": "desenlace", "resumen": "Día 52, último: Giroroo vuelve a Esmeralda y suelta el farolillo, que hereda grangalax en Platino I; Fr4nux, noveno, a un punto de Platino; TheTrevur sube y baja de Esmeralda I y pasa al cuarto; Saiko cae al quinto sin jugar.", "protagonistas": ["grangalax", "giroroo", "fr4nux", "thetrevur", "saiko"]},
+      {"id": "cinco-puntos-y-catorce-dias", "accion": "avanzar", "estado": "desenlace", "resumen": "GSJoseador llega a Maestro en su cuenta principal y firma el mejor día (Ornn 8/0/13), pero en el reto sigue segundo en Diamante IV con 58, a dos divisiones de Dierophant, con un día por delante.", "protagonistas": ["gsjoseador", "dierophant"]},
+      {"id": "carry-not-found", "accion": "avanzar", "resumen": "Fr4nux hace el 25,9 % del daño con Zeri y muere cuatro veces en el mismo sitio; 0–3 con Zeri, Ziggs y un Vel'Koz de tirador estrenado. Pierde 68 puntos y cae a Platino IV en la principal.", "protagonistas": ["fr4nux"]},
+      {"id": "el-sindicato-cambia-de-bando", "accion": "avanzar", "resumen": "Irelia denuncia al Barón: tres veces elegida, tres derrotas y treinta y cuatro muertes; pide una orden de alejamiento.", "protagonistas": ["grangalax"]},
+      {"id": "la-resaca-del-segador", "accion": "cerrar", "resumen": "Giroroo abre por fin la cuenta del reto a las siete y veinte, 4–3 y +60, vuelve a Esmeralda IV (su objetivo) y suelta el farolillo rojo."},
+      {"id": "la-clausula-de-la-corona", "accion": "avanzar", "estado": "escalando", "resumen": "Hexwick encuentra la tercera página del acta: si el director despide a Barbanegra, el periódico pasa a Barbanegra. Por eso le protege. Plumanegra, por primera vez, calla."},
+      {"id": "la-guerra-de-los-periodicos", "accion": "avanzar", "estado": "escalando", "resumen": "La Gaceta le roba al Rincón la exclusiva del Maestro de GSJoseador; el Rincón publica una fe de erratas y encarga la investigación interna a Tobías Candil, el que filtra."}
+    ],
+    "personajes": {
+      "grangalax": {"apodo": "el farolillo de la otra cuenta", "arco": {"tipo": "caída", "texto": "Farolillo rojo en la víspera del final y se pasa la tarde en otra cuenta: el reto de Maestro acaba en un Teemo."}},
+      "gsjoseador": {"titulo": "Maestro por un punto", "arco": {"tipo": "ascenso", "texto": "Maestro en la cuenta principal y segundo del reto a dos divisiones del líder, con una noche para intentarlo."}},
+      "giroroo": {"arco": {"tipo": "redención", "texto": "Abre por fin la cuenta del reto, cumple el objetivo de Esmeralda con un día de margen y se quita el farolillo."}},
+      "fr4nux": {"maldicion": "Vel'Koz de tirador: 4/9/9 en su estreno, con cuatro de visión", "arco": {"tipo": "caída", "texto": "Encuentra el daño y pierde la vida en la misma esquina; en el reto, a un punto de volver a Platino."}}
+    },
+    "elenco": [
+      {"nombre": "Don Evaristo Plumanegra", "estado": "Su secreto ya está en el registro: si despide a Barbanegra, pierde el periódico. Ha dejado de escribir editoriales"},
+      {"nombre": "Fiscal Lucrecia Hexwick", "estado": "Tiene la tercera página del acta fundacional, la de la cláusula"},
+      {"nombre": "Barbanegra el Contable", "estado": "Sigue durmiendo en la acera de la redacción, que según la cláusula podría ser suya"},
+      {"nombre": "Tobías Candil", "estado": "Encargado de la investigación interna sobre las filtraciones a la Gaceta"},
+      {"nombre": "Un Teemo de Guardia", "relacion": "Ha raspado el nombre de Giroroo de las setas; debajo ya ponía grangalax", "estado": "Tiene pintura para dos nombres: grangalax y Fr4nux"}
+    ],
+    "costumbres": ["Los lunes Giroroo abre la SoloQ a las siete y veinte de la mañana y antes del mediodía ya ha terminado."],
+    "chistes": ["el farolillo del reto", "el notario de Diamante"],
+    "sindicato": [
+      {"campeon": "Irelia", "jugador": "grangalax", "motivo": "Tres veces elegida en una noche, tres derrotas y treinta y cuatro muertes, ganando entre medias con todo lo demás"},
+      {"campeon": "Vel'Koz", "jugador": "fr4nux", "motivo": "Estrenado de tirador tras 172 partidas: 4/9/9, tres muertes en el mismo sitio y cuatro de visión"}
+    ]
+  },
+  "gaceta": {"titular": "¡EXCLUSIVA! GSJOSEADOR, MAESTRO… Y EL RINCÓN, DURMIENDO", "cuerpo": "Lo contamos nosotros primero, como siempre. Mientras el Rincón seguía llamándole «notario», GSJoseador entraba en Maestro con su cuenta principal. Fuentes de toda solvencia nos lo confirmaron a las seis de la mañana. Al Rincón le llegó a las ocho. Seco.\n\nY otra cosa que Plumanegra no os contará: su «peor jugador del día», TheTrevur, terminó el lunes con cuarenta puntos más en el reto que al levantarse y pasó del quinto al cuarto. ¿Desde cuándo subir es hundirse? Desde que lo decide un director que no puede despedir ni a su contable.", "firma": "Valeria Puñoférreo"},
+  "tarjetas": [
+    {"id": "partidas-al-dia", "tipo": "tabla", "titulo": "¿Quién va al día?", "subtitulo": "Partidas jugadas frente al ritmo de dos por día (día 52: 104)", "sugerencia": 4,
+     "datos": {"columnas": ["Jugador", "Jugadas", "Frente a 104", "Mínimo de 50"], "filas": [
+       ["Saiko", "162", "+58", "Cumplido"], ["Dierophant", "104", "0", "Cumplido"], ["Wôlf", "104", "0", "Cumplido"], ["Giroroo", "104", "0", "Cumplido"], ["grangalax", "103", "−1", "Cumplido"], ["Fr4nux", "101", "−3", "Cumplido"], ["GSJoseador", "98", "−6", "Cumplido"], ["iPredatoRz", "94", "−10", "Cumplido"], ["TheTrevur", "81", "−23", "Cumplido"], ["RDV Canyon", "67", "−37", "Cumplido"]]},
+     "pie": "grangalax iba cinco partidas por delante y el último lunes las jugó en otra cuenta. Giroroo llegó justo."}
+  ],
+  "sugerencias_tablon": [],
+  "jurado": {"pregunta": "¿Quién paga la primera ronda?", "opciones": ["grangalax, como estaba escrito", "Fr4nux, por un punto", "Ninguno: se suspende la quedada"], "juicio": false},
+  "manana": [
+    {"texto": "¿Abrirá grangalax la cuenta del reto antes de que cierre a medianoche?"},
+    {"texto": "¿Conservará Fr4nux su punto en Esmeralda IV?"},
+    {"texto": "¿Recortará GSJoseador las dos divisiones que le separan de Dierophant?"}
+  ],
+  "promesas": [],
+  "replicas_descartadas": [],
+  "estilo": {"pautas_nuevas": [], "pautas_retiradas": []},
+  "horoscopo": [
+    {"signo": "Top", "texto": "Saldrás de tu calle con cinco mil de oro menos que una Illaoi y ganarás igual. No lo confundas con talento: es tu equipo."},
+    {"signo": "Jungla", "texto": "Lo que no ganes antes del mediodía no lo vas a ganar. Por la tarde apaga el ordenador y disfruta de no ser el farolillo."},
+    {"signo": "Mid", "texto": "Cualquier campeón menos Irelia. Si la eliges igual, que sea en la cuenta que cuenta: al menos que duela donde puntúa."},
+    {"signo": "Tirador", "texto": "Harás la primera sangre al minuto dos. Disfrútala: es lo último que te va a salir. Evita las esquinas. Todas."},
+    {"signo": "Soporte", "texto": "Un Teemo te espera con las setas ya rotuladas. No preguntes para quién son: lee el nombre."}
+  ],
+  "columna": {"titulo": "Pintura para dos nombres", "autor": "Un Teemo de Guardia", "cuerpo": [
+    "Llevo desde el uno de noviembre en la quedada con las setas puestas. Primero ponían TheTrevur. Luego Giroroo. Esta mañana he tenido que rascar otra vez.",
+    "No me quejo. El reglamento dice que el farolillo rojo juega conmigo una partida entera de soporte. Una partida entera. Yo, explorador de Bandle, convertido en el castigo de un señor que prometió Maestro desde Platino.",
+    "Al Barón le he preparado lo mejor: setas en su calle, en su jungla y en la puerta de la cuenta del reto, por si se le ocurre entrar en ella el último día. No lo hizo el lunes. Tengo fe.",
+    "Ojo, que el de al lado va con un punto. Tengo pintura para los dos. Me da igual quién me juegue. Lo que no aguanto es que me juegue alguien que pierde con Irelia."
+  ]},
+  "especial": null,
+  "frase": "Prometer Maestro sale gratis. Lo caro es la primera ronda.",
+  "eventos_usados": [],
+  "propuestas_descartadas": [],
+  "firma": "Claude"
+}
