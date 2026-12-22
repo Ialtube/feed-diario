@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "en_juego",
- "actualizado": 1797960749988,
+ "actualizado": 1797962526808,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -33,12 +33,12 @@
    "nombre": "GSJoseador",
    "apodo": "El Comodín de la Grieta",
    "riot_id": "SantuJk#1510",
-   "liga": "Diamante IV · 26 LP",
-   "lp_hoy": -32,
-   "partidas": 100,
-   "victorias": 53,
+   "liga": "Diamante IV · 50 LP",
+   "lp_hoy": -8,
+   "partidas": 101,
+   "victorias": 54,
    "derrotas": 47,
-   "racha": -2
+   "racha": 1
   },
   {
    "puesto": 3,
@@ -102,6 +102,18 @@
   },
   {
    "puesto": 8,
+   "nombre": "Fr4nux",
+   "apodo": "Fr4nux",
+   "riot_id": "ReavendeMan#2719",
+   "liga": "Esmeralda IV · 19 LP",
+   "lp_hoy": 18,
+   "partidas": 104,
+   "victorias": 48,
+   "derrotas": 56,
+   "racha": 1
+  },
+  {
+   "puesto": 9,
    "nombre": "Giroroo",
    "apodo": "La Guadaña de la Mon",
    "riot_id": "Xillie#8107",
@@ -111,18 +123,6 @@
    "victorias": 48,
    "derrotas": 56,
    "racha": -1
-  },
-  {
-   "puesto": 9,
-   "nombre": "Fr4nux",
-   "apodo": "Fr4nux",
-   "riot_id": "ReavendeMan#2719",
-   "liga": "Esmeralda IV · 0 LP",
-   "lp_hoy": -1,
-   "partidas": 103,
-   "victorias": 47,
-   "derrotas": 56,
-   "racha": -4
   },
   {
    "puesto": 10,
