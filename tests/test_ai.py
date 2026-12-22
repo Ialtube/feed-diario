@@ -227,11 +227,20 @@ class AIFlowTest(unittest.TestCase):
                     dict(data, piezas=[dict(p, body=p["body"].replace(roll, "")) for p in piezas]),  # someone spared
                     dict(data, gaceta=None),                                             # no rival paper
                     dict(data, jurado={"pregunta": "¿Una sola respuesta?", "opciones": ["Sí"]}),
-                    dict(data, manana=[]),                                               # nothing to watch
+                    dict(data, tiempo=[], horoscopo=[], manana=[]),                      # only one small section
+                    dict(data, tiempo=tiempo[:-1]),                                      # a forecast missing
                 ]
                 for b in bad:
                     with self.assertRaises(ai.AIError):
                         ai.validate_v2(b, ed, known, dossier)
+                # the small sections are chosen: two are enough
+                ok = ai.validate_v2(dict(data, tiempo=[], horoscopo=[]), ed, known, dossier)
+                self.assertEqual((ok["tiempo"], ok["horoscopo"]), ([], []))
+                ok = ai.validate_v2(dict(data, jurado=None, manana=[]), ed, known, dossier)
+                self.assertIsNone(ok["jurado"])
+                # while the SoloQ Challenge is on, it has a story every day
+                with self.assertRaises(ai.AIError):
+                    ai.validate_v2(data, dict(ed, soloq={"fase": "en_juego"}), known, dossier)
                 # a special edition opens with a meme or a picture from the group's library
                 especial = {"titulo": "Edición especial de prueba", "tema": "oro"}
                 with self.assertRaises(ai.AIError):
@@ -346,13 +355,10 @@ class AIFlowTest(unittest.TestCase):
             self.assertTrue(any(h["id"] == "la-guerra-de-los-periodicos" for h in c["hilos"]))   # the newsroom's bible
             bad = [
                 dict(data, piezas=[dict(p, hilo=None) for p in piezas]),                      # no threads
-                dict(data, piezas=[dict(piezas[0], hilo=None)] + piezas[1:]),                  # front page without saga
                 dict(data, canon={"hilos": []}),                                               # threads not recorded
-                dict(data, tiempo=[]),                                                         # no weather
                 dict(data, piezas=[dict(piezas[0], body="El 4/17/23 de las 21:55, con 38 minutos y 59 muertes, "
                                          "deja 7.060 de oro, 9,9 minutos y 0 objetivos. " * 10 + roll)] + piezas[1:]),
                 dict(data, piezas=piezas[:5] + [dict(piezas[5], formato="parte meteorológico", seccion="DEPORTES")]),
-                dict(data, piezas=piezas[:5] + [dict(piezas[5], hilo=None)]),                  # the newsroom stands still
                 dict(data, canon=dict(data["canon"], elenco=[{"nombre": "Alguien nuevo sin cargo"}])),
                 dict(data, canon=dict(data["canon"], hilos=data["canon"]["hilos"] + [
                     {"accion": "abrir", "titulo": "Trama con un desconocido", "resumen": "Alguien que no existe.",

@@ -13,6 +13,7 @@ from collections import Counter
 from pathlib import Path
 
 from . import canon as canon_mod
+from . import contexto
 from . import coronas
 from . import correcciones
 from . import soloq
@@ -50,6 +51,8 @@ PESOS = {  # stories of each weight per edition (min, max) and body length in ch
     "breve": ((3, 10), (90, 450)),
 }
 SIGNOS = ("Top", "Jungla", "Mid", "Tirador", "Soporte")
+SMALL_SECTIONS = ("tiempo", "horoscopo", "jurado", "manana")
+MIN_SMALL_SECTIONS = 2  # of those, the ones that are funny today; the rest stay out
 MAX_REPEATED = 0.5  # at most half of the data stories may reuse an angle from the last days
 # formats that only make sense in some sections
 FORMAT_SECTIONS = {
@@ -169,12 +172,25 @@ STOPWORDS = set("""de la el en y a que los las del se con por un una su al es lo
 este esta fue ha no sí ni muy sin sobre entre también hasta desde todo nos""".split())
 
 
+def edition_texts(e):
+    """Every text the newsroom signs in an edition: stories, column, rival paper, quote and small sections."""
+    out = [f"{it['headline']} {it['body']}" for it in e.get("items") or []]
+    col, gac = e.get("columna"), e.get("gaceta")
+    if col:
+        out += [col["titulo"], *col["cuerpo"]]
+    if gac:
+        out += [gac["titular"], gac["cuerpo"]]
+    if e.get("frase"):
+        out.append(e["frase"])
+    return out + [x["texto"] for k in ("horoscopo", "tiempo", "promesas") for x in e.get(k) or []]
+
+
 def overused_phrases(editions, min_count=3, limit=30):
     """Three-word phrases repeated across recent editions, so the AI can avoid them."""
     counts = {}
     for e in editions:
-        for it in e["items"]:
-            words = re.findall(r"[a-záéíóúñü]+", f"{it['headline']} {it['body']}".lower())
+        for it in edition_texts(e):
+            words = re.findall(r"[a-záéíóúñü]+", it.lower())
             for i in range(len(words) - 2):
                 tri = words[i:i + 3]
                 if sum(w in STOPWORDS for w in tri) >= 2:
@@ -254,6 +270,8 @@ def build_context(store, date_str, history_days=7, fetch_proposals=True, cfg=Non
              for p in (voz.fetch_pending(load_config()) if fetch_proposals else [])], voz.published_recent()),
         "propuestas_ya_publicadas": [{k: p.get(k) for k in ("id", "titulo", "texto")} for p in voz.published_recent()],
         "expresiones_gastadas": overused_phrases(previous),
+        "columnas_recientes": [f'{e["columna"]["autor"]}: «{e["columna"]["titulo"]}» {e["columna"]["cuerpo"][0][:110]}'
+                               for e in previous if e.get("columna")],
         "titulares_recientes": [it["headline"] for e in previous[-4:] for it in e["items"]],
         "historial": [{
             "fecha": e["date"],
@@ -285,6 +303,8 @@ def _soloq_datos(cfg, store, edition):
 
 def write_context(store, date_str):
     ctx = build_context(store, date_str)
+    ctx["canon"] = contexto.sin_formula(ctx["canon"])
+    contexto.escribir(ctx, AI_DIR / f"contexto-{date_str}")
     path = AI_DIR / f"contexto-{date_str}.json"
     save_json(path, ctx)
     return path, ctx
@@ -472,7 +492,7 @@ def validate_v2(data, edition, known_slugs, dossier, canon=None, context_extra=N
     missing = [a for a in dossier["angulos"] if a["tipo"] in REQUIRED - {"faro"} and a["id"] not in used_ids]
     if missing:
         raise AIError("Faltan piezas obligatorias: " + ", ".join(f"{a['id']} ({a['titulo']})" for a in missing)
-                      + ". La sesión de Flex del grupo y las colas SoloQ/DuoQ siempre se cuentan")
+                      )
     n_voz = sum(1 for p in clean["piezas"] if p["voz"])
     if n_voz > MAX_VOZ:
         raise AIError(f"Como mucho {MAX_VOZ} piezas de La Voz de Runeterra")
@@ -522,32 +542,30 @@ def validate_v2(data, edition, known_slugs, dossier, canon=None, context_extra=N
         if p["hilo"] and p["hilo"] not in touched:
             raise AIError(f"piezas[{i}] avanza el hilo {p['hilo']!r}: añádelo a canon.hilos con lo que pasa hoy")
     in_pieces = {p["hilo"] for p in clean["piezas"] if p["hilo"]}
-    if len(open_ids) >= 2 and len(in_pieces) < 2:
-        raise AIError("El periódico tiene memoria: avanza al menos dos hilos abiertos del canon (campo «hilo» de las piezas)")
-    if valid and not portadas[0]["hilo"]:
-        raise AIError("La portada tiene que pertenecer a un hilo (lleva su cintillo de saga): ponle «hilo»")
-    # the newsroom has a life of its own: one of its threads moves on every day
-    newsroom = {h["id"] for h in canon_mod.open_threads(canon) if canon_mod.is_redaccion(h)}
-    newsroom |= {h["id"] for h in changes["hilos"] if h["accion"] == "abrir" and h["reparto"] and not h["protagonistas"]}
-    if newsroom and not in_pieces & newsroom:
-        raise AIError("La redacción también tiene vida: al menos una pieza avanza una trama de la redacción "
-                      f"(hilos con «reparto»: {', '.join(sorted(newsroom))})")
+    if open_ids and not in_pieces:
+        raise AIError("El periódico tiene memoria: avanza al menos un hilo abierto del canon (campo «hilo» de una pieza)")
+    if (edition.get("soloq") or {}).get("fase") == "en_juego" and not any(p["section"] == "SOLOQ CHALLENGE" for p in news):
+        raise AIError("El SoloQ Challenge está en juego: al menos una pieza con seccion «SOLOQ CHALLENGE»")
     clean["canon"] = changes
     _newsroom_v2(data, clean, edition, news, context_extra or {})
 
-    # El Tiempo: a forecast for everyone who played
-    tiempo = {t.get("jugador"): t.get("texto") for t in data.get("tiempo") or []}
-    for r in edition.get("ranking", []):
-        if not tiempo.get(r["slug"]):
-            raise AIError(f"Falta la previsión de El Tiempo de {r['alias']} (tiempo: [{{\"jugador\": \"{r['slug']}\", \"texto\": …}}])")
-        clean["tiempo"].append({"jugador": r["slug"], "texto": _text(tiempo[r["slug"]], f"tiempo.{r['slug']}", 30, 220)})
-
-    horos = data.get("horoscopo") or []
-    signos = [h.get("signo") for h in horos]
-    if sorted(signos) != sorted(SIGNOS):
-        raise AIError(f"horoscopo debe tener una entrada por signo: {', '.join(SIGNOS)}")
-    clean["horoscopo"] = [{"signo": h["signo"], "texto": _text(h.get("texto"), f"horoscopo.{h['signo']}", 30, 260)}
-                          for h in sorted(horos, key=lambda h: SIGNOS.index(h["signo"]))]
+    # the small sections: the newsroom picks the ones that are funny today, and does them whole
+    done = [k for k in SMALL_SECTIONS if data.get(k)]
+    if len(done) < MIN_SMALL_SECTIONS:
+        raise AIError(f"Elige al menos {MIN_SMALL_SECTIONS} secciones pequeñas entre {', '.join(SMALL_SECTIONS)} "
+                      f"(ahora: {', '.join(done) or 'ninguna'})")
+    if data.get("tiempo"):          # El Tiempo: a forecast for everyone who played
+        tiempo = {t.get("jugador"): t.get("texto") for t in data["tiempo"]}
+        for r in edition.get("ranking", []):
+            if not tiempo.get(r["slug"]):
+                raise AIError(f"Falta la previsión de El Tiempo de {r['alias']} (tiempo: [{{\"jugador\": \"{r['slug']}\", \"texto\": …}}])")
+            clean["tiempo"].append({"jugador": r["slug"], "texto": _text(tiempo[r["slug"]], f"tiempo.{r['slug']}", 30, 220)})
+    if data.get("horoscopo"):
+        horos = data["horoscopo"]
+        if sorted(str(h.get("signo")) for h in horos) != sorted(SIGNOS):
+            raise AIError(f"horoscopo debe tener una entrada por signo: {', '.join(SIGNOS)}")
+        clean["horoscopo"] = [{"signo": h["signo"], "texto": _text(h.get("texto"), f"horoscopo.{h['signo']}", 30, 260)}
+                              for h in sorted(horos, key=lambda h: SIGNOS.index(h["signo"]))]
     if not data.get("frase") or not data.get("columna"):
         raise AIError("Faltan la frase del día o la columna")
     _common(data, clean, pending)
@@ -582,15 +600,14 @@ def _newsroom_v2(data, clean, edition, news, extra):
         raise AIError(str(e)) from e
 
     j = data.get("jurado")
-    if not isinstance(j, dict):
-        raise AIError("Falta «jurado»: la pregunta del día para el jurado popular "
-                      '({"pregunta": …, "opciones": [2 a 4 respuestas]})')
-    opts = j.get("opciones") or []
-    if not isinstance(opts, list) or not 2 <= len(opts) <= 4:
-        raise AIError("jurado.opciones: entre 2 y 4 respuestas")
-    clean["jurado"] = {"pregunta": _text(j.get("pregunta"), "jurado.pregunta", 10, 160),
-                       "opciones": [_text(o, f"jurado.opciones[{i}]", 1, 60) for i, o in enumerate(opts)],
-                       "juicio": bool(j.get("juicio"))}
+    clean["jurado"] = None
+    if j:
+        opts = j.get("opciones") if isinstance(j, dict) else None
+        if not isinstance(opts, list) or not 2 <= len(opts) <= 4:
+            raise AIError('jurado: {"pregunta": …, "opciones": [2 a 4 respuestas]}')
+        clean["jurado"] = {"pregunta": _text(j.get("pregunta"), "jurado.pregunta", 10, 160),
+                           "opciones": [_text(o, f"jurado.opciones[{i}]", 1, 60) for i, o in enumerate(opts)],
+                           "juicio": bool(j.get("juicio"))}
 
     prev = extra.get("jurado_ayer") or {}
     if prev.get("total"):
@@ -599,8 +616,8 @@ def _newsroom_v2(data, clean, edition, news, extra):
         clean["jurado_veredicto"] = _text(data["jurado_veredicto"], "jurado_veredicto", 30, 500)
 
     manana = data.get("manana") or []
-    if not isinstance(manana, list) or not 1 <= len(manana) <= 3:
-        raise AIError("Falta «manana»: de 1 a 3 cosas que el periódico vigilará en la próxima edición "
+    if not isinstance(manana, list) or len(manana) > 3:
+        raise AIError("«manana»: de 1 a 3 cosas que el periódico vigilará en la próxima edición "
                       '([{"texto": …}]); mañana tendrás que contar cómo acabaron')
     clean["manana"] = [{"texto": _text(m.get("texto") if isinstance(m, dict) else m, f"manana[{i}]", 15, 160)}
                        for i, m in enumerate(manana)]
@@ -620,7 +637,7 @@ def _newsroom_v2(data, clean, edition, news, extra):
     if "fin de mes" in kinds:
         if not any(p["formato"] == "juicio" for p in news):
             raise AIError("Último día del mes: toca El Juicio del Mes (una pieza con formato «juicio» al líder de la General)")
-        if not clean["jurado"]["juicio"]:
+        if not (clean["jurado"] or {}).get("juicio"):
             raise AIError("Último día del mes: el jurado popular decide el veredicto del juicio "
                           "(jurado.juicio: true, con opciones como «Culpable» e «Inocente»)")
 

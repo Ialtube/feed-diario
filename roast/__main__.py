@@ -7,6 +7,7 @@
   python -m roast avisar   tell Discord that today's edition by Claude is out (once)
   python -m roast previa   the evening preview of the night's markets on Discord
   python -m roast informe  the editor's weekly report in informes/
+  python -m roast ai-preparar / ai-revisar / ai-publicar   the daily routine's git and last look
   python -m roast soloq    the SoloQ Challenge: sign-ups, ranks and games -> docs/soloq/ (every ~10 minutes)
 """
 import json
@@ -21,6 +22,7 @@ from datetime import datetime, timedelta
 from .ai import AIError, ai_status, apply_file, mark_stale_on_regenerate, prepare_games, read_events, write_context
 from . import coronas
 from . import informe
+from . import revision, rutina
 from .fetch import fetch_new_matches, fetch_ranks, fetch_timelines, resolve_players
 from . import porra as porra_mod
 from .rangos import market
@@ -414,6 +416,7 @@ def cmd_ai_context(args):
     except AIError as e:
         sys.exit(str(e))
     print(f"Contexto escrito en {path.relative_to(ROOT)}")
+    print(f"Para escribir, lee {(path.with_suffix('') / 'resumen.md').relative_to(ROOT)} (el detalle está al lado)")
     print(f"  estado IA: {ctx['estado_ia']} · {len(ctx['dossier']['angulos'])} ángulos en el dossier · "
           f"{len(ctx['eventos_pendientes'])} eventos pendientes · {len(ctx['propuestas_lectores'])} propuestas de lectores · "
           f"{len(ctx['historial'])} días de historial")
@@ -440,6 +443,51 @@ def cmd_apply_ai(args):
           + (f", {len(clean['propuestas_usadas'])} propuestas de lectores" if clean["propuestas_usadas"] else "")
           + (f", {len(clean['propuestas_descartadas'])} descartadas" if clean["propuestas_descartadas"] else ""))
     print("Web regenerada en docs/")
+
+
+def cmd_ai_preparar(args):
+    try:
+        rutina.preparar()
+    except rutina.RutinaError as e:
+        sys.exit(f"PARADA: {e}")
+    cmd_ai_status(args)
+
+
+def _revisar(date_str, captura=True):
+    """Prints the last look at an applied edition. Returns True if nothing is broken."""
+    store, friends = Store(ROOT / "data"), load_friends()
+    eds = sorted(store.editions(), key=lambda e: e["date"])
+    ed = next((e for e in eds if e["date"] == date_str), None)
+    if not ed or ai_status(ed) != "hecha":
+        print(f"ERROR la edición del {date_str} no está aplicada (apply-ai)")
+        return False
+    allowed = [f["riot_id"].split("#")[0] for f in friends]
+    png = ROOT / "ai" / f"captura-{date_str}.png"
+    errors, warnings = revision.revisar(ed, [e for e in eds if e["date"] < date_str], {f["alias"] for f in friends}, allowed,
+                                        ROOT / "docs", png if captura else None)
+    for x in errors:
+        print("ERROR", x)
+    for x in warnings:
+        print("AVISO", x)
+    if captura and png.exists():
+        print(f"Captura de móvil: {png.relative_to(ROOT)}")
+    print("REVISIÓN: " + ("hay que corregir" if errors else "se puede publicar"))
+    return not errors
+
+
+def cmd_ai_revisar(args):
+    if not _revisar(args.date or _today(load_config())):
+        sys.exit(1)
+
+
+def cmd_ai_publicar(args):
+    date_str = args.date or _today(load_config())
+    if not _revisar(date_str, captura=False):
+        sys.exit("PARADA: no se publica nada")
+    try:
+        rutina.publicar(date_str, code=args.con_codigo, dry=args.ensayo)
+    except rutina.RutinaError as e:
+        sys.exit(f"PARADA: {e}")
 
 
 def cmd_demo(args):
@@ -488,6 +536,17 @@ def main(argv=None):
     c = sub.add_parser("ai-context", help="prepara ai/contexto-FECHA.json para la rutina de Claude")
     c.add_argument("--date")
     c.set_defaults(fn=cmd_ai_context)
+    pp = sub.add_parser("ai-preparar", help="pone el repositorio al día sin perder nada y dice qué toca")
+    pp.add_argument("--date")
+    pp.set_defaults(fn=cmd_ai_preparar)
+    rv = sub.add_parser("ai-revisar", help="última mirada a la edición aplicada: nombres, cortes, imágenes, repeticiones y móvil")
+    rv.add_argument("--date")
+    rv.set_defaults(fn=cmd_ai_revisar)
+    pb = sub.add_parser("ai-publicar", help="revisa, guarda solo los archivos de la edición y los sube a main")
+    pb.add_argument("--date")
+    pb.add_argument("--con-codigo", action="store_true", help="incluye roast/, tests/ y config.json (sugerencias del buzón)")
+    pb.add_argument("--ensayo", action="store_true", help="enseña qué se subiría, sin guardar ni subir")
+    pb.set_defaults(fn=cmd_ai_publicar)
     a = sub.add_parser("apply-ai", help="aplica ai/edicion-FECHA.json y regenera la web")
     a.add_argument("file")
     a.add_argument("--date")

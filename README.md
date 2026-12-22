@@ -2,25 +2,25 @@
 
 Un periódico satírico que se escribe solo cada mañana con las partidas de League of Legends de tu grupo de amigos.
 
-Cada día, un robot gratuito de GitHub:
+Cada día:
 
-1. Descarga de la **API oficial de Riot** las partidas nuevas de cada amigo de `friends.json`.
-2. Calcula de cada uno: victorias y derrotas, muertes, KDA, **cuota de daño y de oro dentro de su equipo**, si fue el que menos daño hizo, participación en kills, tiempo muerto, farmeo, visión, pings, rendiciones, rachas, dúos entre amigos y derbis (amigos en equipos contrarios).
-3. Escribe las noticias del día (portada para el peor, sucesos, economía, deportes...) y la **clasificación de la vergüenza**.
-4. Regenera la web (portada, hemeroteca y una ficha por jugador) y la publica.
-5. Opcional: avisa en un canal de **Discord** con la portada.
+1. Un robot gratuito de GitHub descarga de la **API oficial de Riot** las partidas de las cuentas de `friends.json` (de 07:00 a 07:00), calcula las
+   estadísticas, prepara una edición de plantilla y saca el sorteo.
+2. Una tarea programada de Claude, en el ordenador del administrador, escribe la edición buena con esos datos y la sube.
+3. Otro robot avisa en **Discord** cuando la edición de Claude ya está en la web.
 
-Todo es gratis. Claude para titulares más graciosos es opcional y cuesta céntimos.
+Si la tarea de Claude no se ejecuta, queda publicada la edición de plantilla.
 
 ```
-GitHub Actions (cada día 08:15)
-   └─ python -m roast run
-        ├─ Riot API ──► data/matches/*.jsonl   (partidas, resumidas)
-        ├─ análisis  ──► data/editions/AAAA-MM-DD.json
-        ├─ (Claude)  ──► titulares reescritos (opcional)
-        ├─ web       ──► docs/  ──► GitHub Pages o Cloudflare Pages
-        └─ Discord   ──► aviso con la portada (opcional)
+Edición diaria (GitHub)  ─► data/ (partidas y edición de plantilla) ─► docs/ ─► GitHub Pages
+Tarea de Claude          ─► ai/edicion-AAAA-MM-DD.json ─► data/ y docs/
+Aviso de la edición IA   ─► Discord
+SoloQ Challenge (~10 min)─► data/soloq/ ─► docs/soloq/ y Discord
+Previa de la noche       ─► Discord
 ```
+
+Para programar, empieza por [`CLAUDE.md`](CLAUDE.md): estructura, comandos, qué escribe cada robot y qué no se toca. Cómo se escribe el periódico está en
+[`ai/GUIA.md`](ai/GUIA.md).
 
 > **¿Por qué no rewind.lol?** No tiene API pública y obliga a crear el perfil a mano desde su web. La API de Riot da más detalle (el daño, el oro y la visión de cada partida, comparados con el resto del equipo) y es oficial y gratuita.
 
@@ -37,7 +37,7 @@ python -m roast demo
 Genera 7 días de partidas inventadas y la web en `demo_site/index.html`. Ábrela con el navegador.
 
 ```bash
-python -m unittest discover -s tests
+python -X utf8 -m pytest -q
 ```
 
 ---
@@ -84,8 +84,6 @@ En el repositorio: *Settings → Secrets and variables → Actions*.
 |---|---|---|---|
 | Secret | `RIOT_API_KEY` | Tu clave de Riot | Sí |
 | Secret | `DISCORD_WEBHOOK_URL` | URL del webhook del canal | No |
-| Secret | `ANTHROPIC_API_KEY` | Clave de la API de Claude | No |
-| Variable | `SITE_URL` | URL pública de la web (para el enlace de Discord) | No |
 
 Para el webhook de Discord: en tu servidor, *Ajustes del canal → Integraciones → Webhooks → Nuevo webhook → Copiar URL*.
 
@@ -95,7 +93,7 @@ Para el webhook de Discord: en tu servidor, *Ajustes del canal → Integraciones
 
 1. *Settings → Pages → Build and deployment → Deploy from a branch*.
 2. Rama `main`, carpeta `/docs`, *Save*.
-3. En un par de minutos estará en `https://TU_USUARIO.github.io/feed-diario/`. Pon esa URL en la variable `SITE_URL`.
+3. En un par de minutos estará en `https://TU_USUARIO.github.io/feed-diario/`. Pon esa URL en `config.json` → `site_url`.
 
 **Opción B: Cloudflare Pages + Access.** Repo privado y web cerrada: solo entran los correos que tú digas.
 
@@ -106,9 +104,10 @@ Para el webhook de Discord: en tu servidor, *Ajustes del canal → Integraciones
 
 ### 5. Saca la primera edición
 
-*Actions → Edición diaria → Run workflow*. En 1–2 minutos verás la edición en la web, y desde entonces sale sola cada mañana (06:15 UTC, que son las 08:15 en verano y 07:15 en invierno en España). Cada edición cubre las partidas desde la anterior.
+*Actions → Edición diaria → Run workflow*. En 1–2 minutos verás la edición en la web. Después sale sola cada día (cron de las 06:15 UTC) con
+las partidas que terminaron entre las 07:00 del día anterior y las 07:00 de su fecha.
 
-> GitHub puede retrasar los trabajos programados unos minutos en horas de mucho uso. Es normal.
+> GitHub retrasa los trabajos programados, a veces varias horas. Por eso la tarea de Claude lanza el robot si aún no ha pasado.
 
 ---
 
@@ -122,7 +121,7 @@ Edita `friends.json`:
 
 - `riot_id` es el Riot ID exacto, con mayúsculas, espacios, acentos y el tag después de `#`.
 - Para desactivar a alguien sin borrarlo, añade `"enabled": false`.
-- Ya vienen los cuatro de siempre activados y otros seis de vuestras tablas desactivados.
+- Varias cuentas con el mismo `alias` son la misma persona (smurfs).
 
 ## Ajustes (`config.json`)
 
@@ -131,11 +130,12 @@ Edita `friends.json`:
 | `site_title`, `site_tagline` | Nombre y lema del periódico |
 | `region`, `platform` | `europe` / `euw1` para EUW |
 | `timezone` | Zona horaria para la fecha de cada edición |
-| `window_hours` | Horas que cubre la primera edición |
 | `max_backfill_hours` | Máximo que mira hacia atrás si el robot se salta días |
 | `ignored_queues` | Colas que no cuentan (Arena, personalizadas...) |
 | `items_per_player` | Cuántas noticias como máximo por jugador y día |
-| `llm_model` | Modelo de Claude si usas la reescritura opcional |
+| `cierre_apuestas` | Hora a la que cierran los mercados de la Lonja |
+| `site_url` | Dirección pública, para los enlaces de Discord |
+| `supabase_url`, `supabase_anon_key` | Dónde se guarda lo que escriben los lectores |
 
 ## Cómo se decide quién es el peor del día
 
@@ -145,38 +145,14 @@ En la **general de la vergüenza**, el peor de cada día suma 5 puntos, el segun
 
 Las cifras de las noticias salen de los datos de las partidas: si un titular dice «el 12 % del daño de su equipo», es lo que pasó. Las remakes (menos de 5 minutos) no cuentan.
 
-## Claude (opcional)
+## La edición de Claude
 
-Si añades `ANTHROPIC_API_KEY`, cada día se manda a Claude la lista de noticias para que reescriba los titulares con más gracia, sin tocar las cifras, y solo metiéndose con cómo jugáis. Si falla por lo que sea, se publican los titulares de plantilla.
+La tarea programada `feed-diario-edicion-ia` se lanza sobre las 09:25 y publica **una sola edición al día**. Si el ordenador estaba apagado, la app la lanza
+al abrirse. Gasta del plan de Claude, no de una clave de API. Si la de hoy ya está publicada, no hace nada.
 
-- Usa `claude-opus-5-5` con la opción de respaldo automático de Anthropic (`fallbacks: "default"`) por si el modelo rechaza la petición. Puedes cambiar el modelo en `config.json`.
-- Es una sola petición al día: unos céntimos al mes. Sin la clave, todo sigue siendo gratis.
-
-## Edición IA con una rutina de Claude (en tu ordenador)
-
-Además de la edición de plantilla del robot de GitHub, una rutina programada en la app de Claude
-reescribe cada día la edición. Puede añadir artículos nuevos, una columna de opinión, ediciones
-especiales y las noticias que tú le pidas.
-
-Cómo funciona:
-
-1. El robot de GitHub saca los datos y la edición de plantilla (06:15 UTC).
-2. La rutina de Claude publica **una sola edición IA al día**. Se intenta a las 09:30 y, si a esa
-   hora no se pudo (ordenador apagado, error…), a las 18:30:
-   1. Descarga el repositorio y ejecuta `python -m roast ai-context`.
-   2. Lee `ai/GUIA.md` y escribe `ai/edicion-AAAA-MM-DD.json`.
-   3. Lo aplica con `python -m roast apply-ai` y sube el resultado a GitHub.
-3. Si la edición IA de hoy ya está publicada (por la pasada de las 09:30 o porque lanzaste la
-   rutina a mano), cualquier otra pasada del día no hace nada. Solo la rehace si el robot volvió
-   a generar la edición de plantilla y se perdió la versión IA.
-
-**Para pedir una noticia o una edición especial**, apúntala en [`eventos.md`](eventos.md), en
-«Pendientes». Se puede hacer desde la web de GitHub, con el lápiz. Sale en la siguiente edición
-que aún no esté publicada (si la de hoy ya salió, en la de mañana). Igual con las propuestas de
-los lectores.
-
-Si la rutina no se ejecuta, la web conserva la edición de plantilla, así que nunca se queda vacía.
-La rutina gasta del uso de tu plan de Claude, no de una clave de API.
+**Para pedir una noticia o una edición especial**, apúntala en [`eventos.md`](eventos.md), en «Pendientes»; vale el lápiz de la web de GitHub. Sale en la
+siguiente edición sin publicar, igual que las propuestas de los lectores. En [`agenda.md`](agenda.md) decides el rumbo de la semana: qué sagas empujar, quién
+descansa, qué especiales tocan.
 
 ## SoloQ Challenge
 
@@ -184,7 +160,7 @@ El reto de a ver quién llega más lejos en Solo/Dúo con una cuenta comprada de
 **`https://TU_USUARIO.github.io/feed-diario/soloq/`** y el periódico, que no cambia en nada más, lo enlaza con el botón
 «🪓 SoloQ Challenge» del menú. Tiene su propio estilo: un tablón de madera con la clasificación clavada en el centro, la gráfica de LP de cada jugador
 en otro papel debajo y, alrededor, placas talladas, un cartel de «Se busca» para el último, recortes de las noticias
-del Rincón sobre el reto y notas clavadas con mala leche (del robot, de la redacción IA y de los lectores).
+del Rincón sobre el reto y las notas que clavan los lectores.
 
 **Cómo va:**
 
@@ -206,15 +182,9 @@ del Rincón sobre el reto y notas clavadas con mala leche (del robot, de la reda
 4. **Discord**: con el mismo `DISCORD_WEBHOOK_URL`, el robot avisa cuando pones la fecha y cuando empieza, manda **cada día a partir de las
    09:00** el parte del reto (la tabla con las subidas y bajadas del día anterior, quién se hunde, quién no jugó y una
    nota del tablón) y, al final, el podio y el castigo. Durante las inscripciones solo avisa si se apuntó alguien.
-5. **El periódico**: cada edición guarda la tabla del reto al cierre para la redacción IA, que recibe `soloq_challenge` y ángulos del reto, escribe al menos una pieza al día y puede clavar notas
-   en el tablón (`tablon` en su JSON). Las noticias del Rincón sobre el reto salen clavadas como recortes en el tablón.
-6. **Buzón de sugerencias**: en el tablón cualquiera pide tarjetas, datos o cambios. Cada día la rutina de Claude
-   (la misma que escribe el periódico) las hace **sin pedir permiso**: lo que sale de los datos del reto, como
-   **tarjeta clavada** («Lo que pidió la gente», se actualiza cada día); lo que pide cambiar la web o las normas, lo
-   programa y lo aplica. Solo descarta lo que no tiene sentido, ataca a alguien fuera del juego o expone datos
-   privados. Cada cambio hecho gracias a una sugerencia lo anuncia el robot **una vez en Discord**. Si lo programas
-   tú a mano con Claude Code, apúntalo con `sugerencias.apuntar` en `data/soloq/buzon_decisiones.json` (manda sobre
-   las ediciones). Cada sugerencia lleva su sello en el tablón.
+5. **El periódico**: mientras el reto está en juego, cada edición lleva al menos una noticia sobre él, que sale también clavada como recorte en el tablón.
+6. **Buzón de sugerencias**: cualquiera pide en el tablón tarjetas, datos o cambios, y la tarea de Claude los hace al día siguiente **sin pedir permiso**.
+   Discord anuncia cada cambio una vez. Las reglas están en [`ai/BUZON.md`](ai/BUZON.md).
 7. **Moderar**: borra la fila en Supabase (*Table Editor → soloq_inscritos*, *soloq_notas* o *soloq_sugerencias*).
 
 Ajustes en `config.json` → `soloq`:
@@ -257,58 +227,21 @@ cambio de política.
 
 ## Comandos
 
-| Comando | Qué hace |
-|---|---|
-| `python -m roast run` | Edición de hoy: descarga, escribe, genera `docs/` y avisa a Discord |
-| `python -m roast run --no-llm --no-notify` | Lo mismo, sin Claude ni Discord |
-| `python -m roast build` | Regenera la web con las ediciones guardadas |
-| `python -m roast check` | Comprueba la clave de Riot y que encuentra a todos |
-| `python -m roast demo` | Demo con datos inventados en `demo_site/` |
-| `python -m roast ai-status` | Indica si la edición de hoy ya tiene versión IA |
-| `python -m roast ai-context` | Prepara `ai/contexto-FECHA.json` para la rutina |
-| `python -m roast apply-ai ai/edicion-FECHA.json` | Aplica lo que escribió Claude y regenera la web |
-| `python -m roast avisar` | Avisa a Discord de la edición IA de hoy (una vez; lo hace solo el workflow «Aviso de la edición IA») |
-| `python -m roast previa` | Manda a Discord la previa de la noche con los mercados de la Lonja (workflow «Previa de la noche», 18:00) |
-| `python -m roast informe` | Escribe el informe semanal de la redacción en `informes/` |
-| `python -m roast soloq` | SoloQ Challenge: inscripciones, ligas, partidas, aviso a Discord → `docs/soloq/` (el workflow, cada ~10 min) |
-| `python -m roast soloq --empezar` / `--terminar` | Salida / fin del reto desde la terminal (lo normal es el botón del tablón) |
-| `python -m roast soloq --solo-web` | Regenera el tablón sin consultar a Riot |
+Los de cada día, y cuáles publican, están en [`CLAUDE.md`](CLAUDE.md). `python -m roast --help` los lista todos.
 
 ## Límites y cosas a saber
 
 - **Clave de desarrollo**: caduca cada 24 h. Si el robot falla con «HTTP 401/403», renueva la clave o consigue la Personal.
 - **Límite de la API**: 100 peticiones cada 2 minutos. El cliente espera solo cuando hace falta; con 10 amigos sobra.
 - **Arena y personalizadas** no cuentan (no hay equipos de 5 con los que comparar).
-- La **primera edición** solo mira las últimas 24 h. No reconstruye el histórico de antes.
+- La **primera edición** solo mira el último día. Para los anteriores, *Run workflow* con «Días anteriores a recuperar».
 - **Normas de Riot**: la web lleva el aviso legal obligatorio. Una Personal Key es para uso propio o de un grupo pequeño; no la conviertas en un producto público.
 - Es humor entre amigos: los textos se meten con cómo jugáis, no con quién sois. Si alguien del grupo no quiere salir, ponle `"enabled": false`.
 
-## Estructura
-
-```
-friends.json            amigos (Riot ID + alias)
-config.json             ajustes
-roast/riot.py           cliente de la API de Riot con control de límites
-roast/fetch.py          descarga y resumen de partidas
-roast/analyze.py        estadísticas por jugador y día
-roast/roasts.py         plantillas y detectores de noticias
-roast/llm.py            reescritura opcional con Claude
-roast/site.py           generador de la web
-roast/notify.py         aviso a Discord
-roast/soloq.py          SoloQ Challenge: inscripciones, ligas, clasificación y humor
-roast/soloq_web.py      el tablón del SoloQ Challenge (docs/soloq/)
-roast/sugerencias.py    buzón de sugerencias del tablón y tarjetas que pide la gente
-roast/demo.py           datos falsos para la demo y las pruebas
-data/                   partidas y ediciones (lo rellena el robot)
-docs/                   la web publicada (la genera el robot)
-.github/workflows/      el robot diario
-tests/                  pruebas
-```
-
 ## Memoria del periódico, lectores y ACE League
 
-- **Canon** (`data/canon.json`): personajes, elenco ficticio, sagas (hilos que se abren, escalan y se
-  cierran), costumbres y chistes. Lo actualiza la rutina cada día; se ve en la página **Sagas** y en
+- **Canon** (`data/canon.json`): personajes, elenco ficticio, sagas, costumbres y chistes. Lo
+  actualiza la edición de cada día; se ve en la página **Sagas** y en
   la «Ficha de Runeterra» de cada jugador.
 - **Lectores**: «¿Quién eres?» (cuenta y smurfs), reacciones y comentarios en cada noticia, derecho de
   réplica del aludido, porra de quién será el peor, sorteo, visitas y «el cotilla del día». Todo vive en
@@ -319,23 +252,16 @@ tests/                  pruebas
 - **Riot**: además de las partidas, el robot descarga cada mañana la línea temporal de cada partida
   (primera sangre, muertes en el mismo sitio, objetivos) y los rangos de SoloQ y Flex para la Bolsa de LP.
 
-## Redacción con vida propia y juegos de los lectores
+## Juegos de los lectores
 
-- **La redacción** tiene su propia biblia (`roast/biblia.py`): cada personaje del elenco quiere algo, esconde algo
-  y se lleva bien o mal con otro, y hay tramas de la redacción que avanzan cada día. Cada edición lleva además la
-  réplica de **La Gaceta de Noxus**, el periódico rival.
-- **La agenda** ([`agenda.md`](agenda.md)) es tu consejo de redacción de la semana: qué sagas empujar, quién
-  descansa, qué especiales tocan. La rutina de Claude la obedece.
-- **El calendario**: los domingos, perfil o reportaje largo; el último día del mes, El Juicio del Mes con veredicto
-  del jurado popular.
 - **La jornada en 30 segundos** imprime todas las partidas del día en orden, así que la redacción ya no tiene que
   contarlas una a una.
 - **Para los lectores**: «Tu edición» (lo que el periódico dice hoy de ti), el **jurado popular** (veredicto al día
   siguiente), «Mañana en El Rincón», **¿Quién fue?** (adivinar de quién es una partida) y la **Lonja de Coronas**
   (apuestas con la moneda del periódico; el robot calcula los saldos desde cero en cada edición, así que no se
   pueden trampear desde el navegador).
-- **Discord**: avisa con la edición de la IA cuando la rutina la sube (no con la de imprenta) y a las 18:00 manda
-  la previa de la noche con las cuotas.
+- **Discord**: avisa con la edición de la IA cuando la rutina la sube (no con la de imprenta) y por la tarde
+  manda la previa de la noche con las cuotas (la hora depende de los retrasos de GitHub).
 - Los juegos necesitan las tablas `jurado`, `quienfue` y `apuestas`: vuelve a ejecutar `supabase/setup.sql`.
 - **Memes**: la redacción usa plantillas clásicas y el arte de los campeones (con sus aspectos), dibujados con
   memegen.link y guardados en `docs/img/memes/`. Las portadas de las ediciones especiales siempre llevan uno.

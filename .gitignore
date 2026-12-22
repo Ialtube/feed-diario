@@ -4,5 +4,6 @@ __pycache__/
 demo_data/
 demo_site/
 .env
-ai/contexto-*.json
+ai/contexto-*
+ai/captura-*.png
 .claude/
