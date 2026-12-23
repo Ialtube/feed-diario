@@ -1,6 +1,7 @@
 {
   "usadas": [
-    2
+    2,
+    3
   ],
   "descartadas": [],
   "pendientes": {},
@@ -11,6 +12,13 @@
       "edicion": "2026-10-26",
       "pieza": 4,
       "titular": "Cuatro dragones, dos barones y una derrota"
+    },
+    "3": {
+      "id": 3,
+      "nombre": "GSJoseador",
+      "edicion": "2026-12-22",
+      "pieza": 7,
+      "titular": "Donde dijimos «notario de Diamante»"
     }
   }
 }

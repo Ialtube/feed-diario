@@ -1,0 +1,412 @@
+{
+ "piezas": [
+  {
+   "angulo": "a25",
+   "peso": "grande",
+   "portada": true,
+   "formato": "crónica",
+   "hilo": "cinco-puntos-y-catorce-dias",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "dierophant",
+   "headline": "El primero pierde, gana el segundo y paga el último",
+   "subtitulo": "Dierophant termina el SoloQ Challenge mandando en la tabla y sin corona: las normas pedían cinco partidas en los últimos cinco días y jugó cero.",
+   "body": "El SoloQ Challenge se cerró anoche a las doce con Dierophant en lo más alto de la tabla: Diamante II, el mejor porcentaje de victorias de los diez y dos divisiones de ventaja sobre el siguiente. El campeón es el siguiente.\n\nLa norma está en el tablón desde antes de empezar y la entiende un súbdito: en los últimos cinco días hay que jugar cinco partidas. Dierophant subió a Diamante II el lunes 14, con una Rell, y no volvió. El reglamento permitía dos partidas por día, ciento cuatro en todo el torneo, y él ya había jugado ciento cuatro. Clavó el máximo y se dejó el mínimo.\n\nDesde el viernes, el tablón llevaba un aviso junto a su nombre: «Le faltan 5 de las 5 partidas de los últimos 5 días». Ahí siguió hasta la medianoche del martes, como una multa en el parabrisas de un coche que ya nadie viene a recoger.\n\nLos treinta euros son para GSJoseador, que abrió su última tarde perdiendo dos seguidas, con un Ornn y una Gwen que sumaron un asesinato entre los dos, y la cerró exactamente donde estaba: segundo. Dierophant puso diez de inscripción y recupera cinco, por el mejor winrate. Ha ido por delante de todos y sale cinco euros más pobre.\n\nAl apuntarse había que escribir un grito de guerra. El suyo fue «Que la luz de grangalax me guíe».\n\ngrangalax ha quedado último. Le guió.",
+   "meme": {
+    "plantilla": "handshake",
+    "lineas": [
+     "El primero de la tabla",
+     "El último de la tabla",
+     "Ver el podio desde fuera"
+    ]
+   },
+   "pie": "Tablón del reto: diez inscritos, siete en regla y un líder que se fue antes de los postres."
+  },
+  {
+   "angulo": "a1",
+   "peso": "grande",
+   "formato": "crónica deportiva",
+   "hilo": "la-moneda",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "grangalax",
+   "headline": "grangalax cae ante un Teemo tres horas antes de que le condenen a jugar con uno",
+   "subtitulo": "El farolillo rojo abrió la otra cuenta, luego la buena, y su última partida acabó con el reto ya cerrado.",
+   "body": "A las ocho y media de la tarde, con el SoloQ Challenge a punto de cerrar y el farolillo rojo a su nombre, el Barón de la Moneda encendió el ordenador para dar la cara. Abrió la otra cuenta.\n\nEligió Ekko y jugó bien, que es lo que lo hace peor: doce asesinatos y tres duelos en solitario. Enfrente, en el top, había un Teemo. El Yorick de su equipo salió de allí con diez muertes y ni un asesinato, se rindieron, y el Barón bajó de Oro I a Oro II. El castigo del último del reto es una partida entera de soporte con Teemo. Este venía a presentarse.\n\nEntonces sí, entró donde tocaba. Quedaban dos horas y pico. Ganó con Naafiri. Volvió a ganar con Naafiri. A las once y cinco estaba a sesenta y cinco puntos de Giroroo, tenía menos de una hora y una campeona que no perdía.\n\nPuso a Ekko. El mismo de las ocho y media. Veintiún minutos y derrota.\n\nLe quedaba una bala y fue una Lissandra. Murió nueve veces y perdió a las doce y dos minutos, con el reto cerrado desde las doce. Esa no cuenta. Llevaba todo el torneo buscando una derrota que no contara y la encontró cuando ya daba igual.\n\nPrometió Maestro. Se queda décimo de diez en Platino I, a ochocientos setenta y nueve puntos de su palabra. En la próxima quedada paga la primera ronda.\n\nEl Teemo ha pedido agua. Esa noche trabaja.",
+   "meme": {
+    "campeon": "Teemo",
+    "aspecto": 0,
+    "lineas": [
+     "Hoy, contra mí",
+     "En la quedada, conmigo"
+    ]
+   },
+   "pie": "Exploradores de Bandle: el rival del martes, en su primera visita de cortesía."
+  },
+  {
+   "angulo": "a20",
+   "peso": "mediana",
+   "formato": "carta al director",
+   "replica": 3,
+   "seccion": "OPINIÓN",
+   "player": "gsjoseador",
+   "headline": "GSJoseador pidió un titular. Es este",
+   "body": "Escribe GSJoseador, aludido ayer en la fe de erratas: «Me esperaba ser titular de la edicion por llegar a tal hazaña, pero ya veo que aqui solo se comenta lo malo...».\n\nTiene razón. Llegó a Maestro en su cuenta principal y se lo celebramos en la página de Economía. Hoy sale en portada: campeón del SoloQ Challenge.\n\nCuarenta y cinco euros, casi la mitad del bote: el título, el premio al más versátil, el del mejor Xerath y el de haber pisado Platino antes que nadie. Puede recortarlo.\n\nAhora lo malo, que según usted es lo único que sabemos hacer. Ganó cuatro de las diez que jugó en los días decisivos. Le sacaron dos divisiones y le dieron la copa porque el de delante dejó de venir. Y Maestro lo es con un punto: el martes jugó cinco partidas en dos cuentas distintas y ninguna fue en esa. Un punto no se juega. Se le pone una manta.\n\nLa próxima hazaña irá también en portada. Procure que no dependa de que falte otro.",
+   "stat": "45 €",
+   "stat_label": "para el segundo de la tabla"
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "noticia",
+   "hilo": "el-regreso-del-fantasma",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "rdv-canyon",
+   "headline": "RDV Canyon pierde ocho, gana seis y le quita el podio a uno que no perdió ninguna",
+   "subtitulo": "iPredatoRz amaneció tercero de los que cumplían las normas. Ganó sus dos partidas y acabó cuarto.",
+   "body": "El muro del reto tiene un título para el que menos juega: El Turista. Es de RDV Canyon. El martes, último día, el turista se enteró de que el bufé estaba incluido.\n\nJugó catorce. La primera terminó antes de las once de la mañana y la última que contaba, a las doce menos veintitrés de la noche. Perdió ocho, ganó seis y murió ochenta y una veces, que son muchas incluso para un soporte. Subió ciento treinta puntos. Riot le daba treinta por cada victoria y le cobraba diez por la mayoría de las derrotas: así también se saca uno una carrera.\n\niPredatoRz llegó a las nueve de la noche, con el trabajo ajeno ya hecho. Ganó con Ornn. Ganó con Xayah, muriendo una sola vez. Dos de dos, su mejor marca en el reto y cuarenta y tres puntos por detrás de quien había perdido ocho.\n\nEl tercero cobra quince euros, y otros cinco por el mejor KDA del torneo. El cuarto no cobra. Se había inscrito con el grito de guerra «me gustas cuando callas por que estas callado».\n\nEste periódico respetará su silencio."
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "perfil",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "thetrevur",
+   "headline": "Subcampeón sin aprender nada",
+   "subtitulo": "TheTrevur era el último a principios de diciembre. Ha salido del pozo haciendo lo mismo que lo metió en él.",
+   "body": "El 3 de diciembre, TheTrevur era el farolillo rojo del reto: Oro III, quince partidas y un Teemo guardándole el sitio en la quedada. Hoy es subcampeón y cobra veinticinco euros.\n\nEn ese trance, cualquier manual recomienda ampliar repertorio. Él jugó Urgot. Ochenta y cuatro de sus ochenta y seis partidas son con Urgot; las otras dos, con Cho'Gath, y en los Talleres de Zaun se habla de ellas como de una mala época.\n\nEl martes estuvo a punto de tirarlo con el mismo método. Subió a Esmeralda I a las ocho, perdió tres seguidas, bajó, y a las once cerró con un 13/2/3 que lo devolvió arriba. Es tercero en la tabla y segundo en la caja, porque el líder no se presentó al final.\n\nNo hay evolución, ni plan B, ni lección que sacar. Su grito de guerra, escrito el día que se apuntó, era «E + Flash». Era también la guía completa.",
+   "campeon": "Urgot",
+   "pie": "Talleres de Zaun: el repertorio completo del subcampeón."
+  },
+  {
+   "angulo": "a6",
+   "peso": "mediana",
+   "formato": "entrevista",
+   "seccion": "DEPORTES",
+   "player": "giroroo",
+   "entrevistado": "Warwick",
+   "headline": "«Él se llevó los dos barones. Yo me llevé el nexo»",
+   "body": "Warwick fue el jungla rival de Giroroo el martes a la hora de comer. Murió trece veces en treinta y cinco minutos y ganó. Recibe a este periódico en una alcantarilla de Zaun, comiendo.\n\n—Trece muertes.\n—Me mataban y volvía. No le di importancia.\n—Giroroo, con Wukong, se llevó dos barones y tres dragones.\n—Le quedaban muy bien.\n—¿No pensó en quitárselos?\n—Lo pensé. Pero estaba tan entretenido.\n—Le sacó casi tres mil de oro.\n—Pues que se compre un nexo.\n—¿Cuándo vio la partida ganada?\n—En el minuto veintiséis. Hasta entonces había que ir a buscarle. A partir de ahí venía él. Cinco veces en ocho minutos. Yo huelo la sangre desde la otra punta del mapa y con este no me hizo falta ni levantar el hocico.\n—Acabó con diez muertes. Tres menos que usted.\n—Ponga eso también. Que tenga algo.\n—En resumen, ¿quién jugó mejor?\n—Él, y de largo. Escríbalo bien grande y que lo enmarque al lado de la derrota.",
+   "campeon": "Warwick",
+   "pie": "Zaun: el peor jungla de la partida, celebrando la victoria."
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "nota de prensa",
+   "hilo": "la-guerra-de-los-periodicos",
+   "seccion": "COMUNICACIÓN",
+   "headline": "La Gaceta publica las conclusiones de nuestra investigación sobre la Gaceta",
+   "body": "Este periódico abrió ayer una investigación interna para saber cómo se entera La Gaceta de Noxus de nuestras noticias antes que nosotros. El informe se presentará esta tarde en la redacción. Quien no pueda esperar lo tiene desde las seis de la mañana en La Gaceta de Noxus, página tres.\n\nEl instructor es Tobías Candil, becario del Faro. Según la Gaceta, Candil ha interrogado a toda la plantilla y ha descartado a toda la plantilla. Solo le ha faltado una persona, por problemas de agenda: el instructor. Recomienda archivar el caso y hacerle fijo.\n\nEl director Plumanegra se enteró en el quiosco. Tuvo que pagar el ejemplar.\n\nCandil sigue al frente del caso, ahora ampliado. Ha pedido una semana más para averiguar quién filtró el informe."
+  },
+  {
+   "angulo": "a5",
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "EL FARO DE LA ESPERANZA",
+   "player": "giroroo",
+   "headline": "Siete victorias donde no daban premio",
+   "body": "El mejor día del grupo es de Giroroo: nueve partidas, siete victorias y ascenso a Esmeralda II. Ganó las cuatro últimas y con ellas sumó setenta y siete puntos. A Tobías Candil le duró la vela hasta la cena. Todo fue en su cuenta secundaria. En la del reto, que era la que repartía dinero, terminó con siete."
+  },
+  {
+   "angulo": "a19",
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "CULTURA",
+   "headline": "Si no puedes con los tentáculos",
+   "body": "El lunes, dos Illaoi seguidas le sacaron a GSJoseador casi cinco mil de oro cada una. El martes a las once de la noche la eligió él, tras 210 partidas sin tocarla. Regaló la primera sangre antes del minuto uno, ganó siete duelos en solitario, murió nueve veces y venció. En Aguasturbias lo llaman conversión. En el top, síndrome de Estocolmo."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "hilo": "carry-not-found",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "fr4nux",
+   "headline": "Nueve llaves para una puerta",
+   "body": "Fr4nux defendía su plaza en Esmeralda con un punto. El martes jugó nueve partidas con nueve campeones distintos, como quien prueba llaves en un portal que no es el suyo. Abrieron cuatro. Se quedó a cero cuatro veces y no llegó a bajar ninguna. El Instituto Hextech ya no busca el daño: busca a alguien que le haya visto repetir campeón."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "hilo": "el-que-no-sabe-irse-a-casa",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "saiko",
+   "headline": "El que no sabe irse a casa se fue cuatro partidas antes",
+   "body": "Saiko ha jugado 162 partidas en el reto, más que nadie: setenta y nueve horas de su vida. Le pedían cinco en los últimos cinco días. Jugó una. Con otras cuatro, y sin hundirse demasiado, era tercero y cobraba quince euros. Le dan cinco por la mejor racha. Sale a seis céntimos la hora."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "SOCIEDAD",
+   "player": "wolf",
+   "headline": "Dijo «Hola» y no dijo adiós",
+   "body": "Wôlf se apuntó al reto con un grito de guerra de una palabra, «Hola», y prometió Aspirante. El 12 de diciembre volvió a Esmeralda I, agotó sus ciento cuatro partidas y no se le volvió a ver. Cuarto en la tabla, fuera de la clasificación. En Radio Zaun le han dejado la silla puesta, por si vuelve a por la chaqueta."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "esquela",
+   "hilo": "el-reto-de-las-cuentas-nuevas",
+   "seccion": "NECROLÓGICAS",
+   "player": "grangalax",
+   "headline": "Diez cuentas nuevas",
+   "body": "Descansaron a medianoche, a los cincuenta y dos días de edad. Nacieron el 1 de noviembre para demostrar que el problema era la otra cuenta. Sus dueños las recordarán siempre y no volverán a abrirlas. Causa de la muerte: la misma que en las anteriores."
+  }
+ ],
+ "columna": {
+  "titulo": "Nadie baja hasta donde estoy yo",
+  "autor": "La Letra Pequeña del SoloQ Challenge",
+  "cuerpo": [
+   "Soy una norma. Vivo en el tablón, apartado de límite de partidas, cuarto punto. Encima tengo a la del mínimo de cincuenta, que es muy popular. Debajo, a la que explica qué te pasa si no me lees.",
+   "No soy difícil. Digo que en los últimos cinco días cada jugador deberá disputar cinco partidas. No tengo subordinadas. Llevo las fechas puestas, del 18 al 22, y al lado «ambos incluidos», por si se apuntaba alguien de los que preguntan.",
+   "Diez personas pusieron diez euros cada una y pensé que me habían entendido todas. Qué ilusión me hizo.",
+   "Tampoco me leyó este periódico. Ayer mismo preguntaba aquí si GSJoseador recortaría las dos divisiones que le separaban del líder. No tenía que recortar nada. Tenía que seguir vivo a las doce.",
+   "Hoy me vais a leer todos. Me haréis capturas, me ampliaréis con dos dedos y alguno defenderá que «deberá» no significa que haya que hacerlo. Significa treinta euros."
+  ]
+ },
+ "gaceta": {
+  "titular": "¡ATRACO A MEDIANOCHE! EL CAMPEÓN SE LLAMA DIEROPHANT Y LE HAN VACIADO LOS BOLSILLOS",
+  "cuerpo": "Diamante II. Sesenta victorias. Dos divisiones por encima de cualquiera. ¿Y a quién le dan la copa? ¡A uno que perdió seis de las diez últimas! En Noxus, al que va primero se le llama primero. En el Rincón se le llama «no se presentó».\n\nQue Dierophant dejara de jugar no es un descuido: es CLASE. Llegó, los humilló a todos y se fue a cenar. Los demás se quedaron ocho días más y ninguno le alcanzó.\n\nY una pregunta para Plumanegra: ¿qué tal nuestra página tres? Mañana, la cuatro. Ya la tenemos. Nos la ha escrito uno de los suyos.",
+  "firma": "Valeria Puñoférreo"
+ },
+ "frase": "Para ser el mejor bastaba con ganar. Para cobrar había que volver.",
+ "tiempo": [
+  {
+   "jugador": "giroroo",
+   "texto": "Granizo a la hora de comer: diez impactos sobre un Wukong cargado de barones. Despeja a las seis y media y ya no pierde ni una. Mañana, lo contrario; yo lo diría igual."
+  },
+  {
+   "jugador": "gsjoseador",
+   "texto": "Chaparrón antes del minuto uno y, después, marejada de tentáculos con siete ahogados. Sobre la cuenta de Maestro, calma chicha: con un punto no se saca el barco."
+  },
+  {
+   "jugador": "grangalax",
+   "texto": "Setas en el top desde las ocho y media, con visibilidad nula hasta la rendición. Para la próxima quedada se esperan las mismas setas, esta vez en su propio equipo."
+  }
+ ],
+ "horoscopo": [
+  {
+   "signo": "Top",
+   "texto": "Elegirás al campeón que te humilló el día anterior y ganarás. Disfrútalo un rato. Luego piensa en qué lugar deja eso al que lo jugaba contra ti: en el tuyo."
+  },
+  {
+   "signo": "Jungla",
+   "texto": "Dos barones, tres dragones y una derrota. Tienes el mapa entero en el bolsillo y nadie te ha dicho que se gana rompiendo un edificio."
+  },
+  {
+   "signo": "Mid",
+   "texto": "Perderás dos veces en una noche con el mismo campeón y en dos cuentas distintas. Por fin una prueba científica: la cuenta no era."
+  },
+  {
+   "signo": "Tirador",
+   "texto": "Cambiarás de campeón en cada partida hasta encontrar al culpable. Está en todas las capturas, justo debajo del retrato, con tu nombre."
+  },
+  {
+   "signo": "Soporte",
+   "texto": "Perderás más de las que ganes y subirás igual. No lo celebres en voz alta: hay tiradores en la sala que han ganado todo y no han cobrado."
+  }
+ ],
+ "jurado": {
+  "pregunta": "Dierophant acabó primero y no cobra. ¿Qué se hace con él?",
+  "opciones": [
+   "Nada: haber leído las normas",
+   "Que el campeón le invite a una",
+   "Que juegue él de tirador con el Teemo del Barón"
+  ],
+  "juicio": false
+ },
+ "manana": [
+  {
+   "texto": "¿Tocará GSJoseador la cuenta de Maestro, que sigue con un punto?"
+  },
+  {
+   "texto": "¿Recuperará grangalax Oro I, o abrirá otra cuenta para no mirarlo?"
+  },
+  {
+   "texto": "Sin reto que atender, ¿cuántos de los diez volverán a jugar esta noche?"
+  }
+ ],
+ "promesas": [
+  {
+   "n": 1,
+   "texto": "La abrió, pero antes pasó por la otra a perder contra un Teemo. Jugó cuatro: ganó dos, perdió una a tiempo y otra a las doce y dos, con el reto ya cerrado. Sigue último."
+  },
+  {
+   "n": 2,
+   "texto": "El punto le duró una partida: a la una menos seis del mediodía ya estaba a cero. Lo que conservó fue la división, que era lo que importaba. Cierra en Esmeralda IV con treinta y ocho y objetivo cumplido."
+  },
+  {
+   "n": 3,
+   "texto": "No recortó ninguna. Sumó dieciséis puntos, acabó a las mismas dos divisiones y es el campeón. La pregunta estaba mal hecha: la respuesta venía en las normas."
+  }
+ ],
+ "especial": {
+  "antetitulo": "Final del SoloQ Challenge",
+  "titulo": "Cincuenta y dos días y cinco partidas de menos",
+  "subtitulo": "Un líder sin premio, un campeón que quedó segundo, un tercero que perdió más de las que ganó el último día y un farolillo rojo que ya conoce a su Teemo.",
+  "tema": "oro"
+ },
+ "canon": {
+  "hilos": [
+   {
+    "id": "cinco-puntos-y-catorce-dias",
+    "accion": "cerrar",
+    "resumen": "Dierophant acaba primero en Diamante II con 12, pero no jugó ninguna de las cinco partidas obligatorias de los últimos cinco días y queda fuera de los premios principales. El campeón es GSJoseador, segundo en la tabla en Diamante IV con 74."
+   },
+   {
+    "id": "el-reto-de-las-cuentas-nuevas",
+    "accion": "cerrar",
+    "resumen": "Final del SoloQ Challenge: campeón GSJoseador (45 euros en total), segundo TheTrevur (25), tercero RDV Canyon (20). Dierophant, Wôlf y Saiko, fuera por no jugar cinco en los últimos cinco días. grangalax, farolillo rojo en Platino I con 21."
+   },
+   {
+    "id": "la-moneda",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "La última noche del reto pierde en su cuenta principal contra un Teemo y baja a Oro II; en el reto gana dos con Naafiri, pierde con Ekko y pierde una Lissandra a las 00:02, con el reto cerrado. Farolillo rojo a 879 puntos de Maestro.",
+    "protagonistas": ["grangalax"]
+   },
+   {
+    "accion": "abrir",
+    "titulo": "El Barón le debe una a Teemo",
+    "resumen": "grangalax, farolillo rojo del SoloQ Challenge, tiene pendientes la primera ronda de la próxima quedada y una partida entera de soporte con Teemo.",
+    "protagonistas": ["grangalax"]
+   },
+   {
+    "id": "el-regreso-del-fantasma",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "iPredatoRz gana las dos del último día del reto y aun así pierde el podio: RDV Canyon juega catorce, pierde ocho, sube 130 puntos y le saca cuarenta y tres.",
+    "protagonistas": ["ipredatorz", "rdv-canyon"]
+   },
+   {
+    "id": "carry-not-found",
+    "accion": "avanzar",
+    "resumen": "Último día del reto: nueve partidas con nueve campeones distintos (4–5), a cero cuatro veces sin bajar; Fr4nux acaba octavo en Esmeralda IV con 38 y objetivo cumplido.",
+    "protagonistas": ["fr4nux"]
+   },
+   {
+    "id": "el-que-no-sabe-irse-a-casa",
+    "accion": "avanzar",
+    "estado": "desenlace",
+    "resumen": "Saiko juega 162 partidas en el reto y solo una en los últimos cinco días: por cuatro partidas se queda sin el tercer puesto y sus quince euros.",
+    "protagonistas": ["saiko"]
+   },
+   {
+    "id": "la-guerra-de-los-periodicos",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "La Gaceta publica antes que el Rincón el informe de la investigación interna sobre las filtraciones a la Gaceta. Lo firma Tobías Candil, que se olvidó de interrogarse; pide una semana más para saber quién filtró el informe."
+   }
+  ],
+  "personajes": {
+   "dierophant": {
+    "titulo": "El primero sin corona",
+    "arco": {
+     "tipo": "caída",
+     "texto": "Gana la tabla del reto con dos divisiones de ventaja y se queda sin título por no jugar los últimos cinco días."
+    }
+   },
+   "gsjoseador": {
+    "titulo": "Campeón del SoloQ Challenge",
+    "arco": {
+     "tipo": "ascenso",
+     "texto": "Campeón del reto desde el segundo puesto y Maestro por un punto que no se atreve a jugar."
+    }
+   },
+   "grangalax": {
+    "apodo": "el que le debe una a Teemo",
+    "arco": {
+     "tipo": "caída",
+     "texto": "Farolillo rojo definitivo del reto: prometió Maestro, acabó en Platino I y debe una ronda y una partida con Teemo."
+    }
+   },
+   "thetrevur": {
+    "titulo": "Subcampeón del SoloQ Challenge",
+    "arco": {
+     "tipo": "redención",
+     "texto": "De farolillo rojo a principios de diciembre a subcampeón, con Urgot en 84 de 86 partidas."
+    }
+   },
+   "rdv-canyon": {
+    "apodo": "el turista del bufé",
+    "arco": {
+     "tipo": "ascenso",
+     "texto": "Catorce partidas el último día, ocho derrotas y tercer puesto del reto."
+    }
+   },
+   "giroroo": {
+    "arco": {
+     "tipo": "redención",
+     "texto": "7–2 y ascenso a Esmeralda II en la secundaria el día en que el reto ya no le contaba."
+    }
+   }
+  },
+  "elenco": [
+   {
+    "nombre": "Tobías Candil",
+    "estado": "Investiga quién filtró su propio informe sobre las filtraciones; ha pedido una semana más"
+   },
+   {
+    "nombre": "Un Teemo de Guardia",
+    "estado": "Ya tiene nombre definitivo en las setas: grangalax. Falta poner fecha a la partida"
+   },
+   {
+    "nombre": "Don Evaristo Plumanegra",
+    "estado": "Se enteró de su propia investigación por la Gaceta, en el quiosco y pagando"
+   },
+   {
+    "nombre": "Valeria Puñoférreo",
+    "estado": "Presume de tener ya la página de mañana, escrita por alguien del Rincón"
+   }
+  ],
+  "costumbres": [],
+  "chistes": ["la luz de grangalax", "el que no sabe irse a casa", "el farolillo del reto"],
+  "sindicato": [
+   {
+    "campeon": "Ekko",
+    "jugador": "grangalax",
+    "motivo": "Elegido dos veces en una noche y en dos cuentas distintas; perdió las dos, la primera con un Teemo enfrente"
+   },
+   {
+    "campeon": "Wukong",
+    "jugador": "giroroo",
+    "motivo": "Dos barones y tres dragones cargados a la espalda para acabar 7/10/7 y perder contra un Warwick de trece muertes"
+   }
+  ]
+ },
+ "tarjetas": [
+  {
+   "id": "partidas-al-dia",
+   "tipo": "tabla",
+   "titulo": "¿Quién va al día?",
+   "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+   "sugerencia": 4,
+   "datos": {
+    "columnas": ["Jugador", "Jugadas", "Frente a 104", "Mínimo de 50", "5 en los últimos 5 días"],
+    "filas": [
+     ["Saiko", "162", "+58", "Cumplido", "No"],
+     ["Fr4nux", "110", "+6", "Cumplido", "Cumplido"],
+     ["grangalax", "106", "+2", "Cumplido", "Cumplido"],
+     ["Dierophant", "104", "0", "Cumplido", "No"],
+     ["Wôlf", "104", "0", "Cumplido", "No"],
+     ["Giroroo", "104", "0", "Cumplido", "Cumplido"],
+     ["GSJoseador", "102", "−2", "Cumplido", "Cumplido"],
+     ["iPredatoRz", "96", "−8", "Cumplido", "Cumplido"],
+     ["TheTrevur", "86", "−18", "Cumplido", "Cumplido"],
+     ["RDV Canyon", "81", "−23", "Cumplido", "Cumplido"]
+    ]
+   },
+   "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero."
+  }
+ ],
+ "sugerencias_tablon": [],
+ "eventos_usados": [],
+ "propuestas_descartadas": [],
+ "replicas_descartadas": [],
+ "estilo": {
+  "pautas_nuevas": [],
+  "pautas_retiradas": []
+ },
+ "firma": "Claude"
+}

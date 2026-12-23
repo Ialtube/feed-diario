@@ -109,6 +109,10 @@
         {
           "fecha": "2026-12-22",
           "texto": "el farolillo de la otra cuenta"
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "el que le debe una a Teemo"
         }
       ],
       "rasgos": [
@@ -309,6 +313,11 @@
           "tipo": "caída",
           "texto": "Farolillo rojo en la víspera del final y se pasa la tarde en otra cuenta: el reto de Maestro acaba en un Teemo.",
           "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Farolillo rojo definitivo del reto: prometió Maestro, acabó en Platino I y debe una ronda y una partida con Teemo.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -370,6 +379,10 @@
         {
           "fecha": "2026-12-16",
           "texto": "Cumplidor del reto"
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "Subcampeón del SoloQ Challenge"
         }
       ],
       "arcos": [
@@ -397,6 +410,11 @@
           "tipo": "redención",
           "texto": "Del farolillo a Esmeralda con el mínimo cumplido; ahora le toca no tirarlo.",
           "fecha": "2026-12-16"
+        },
+        {
+          "tipo": "redención",
+          "texto": "De farolillo rojo a principios de diciembre a subcampeón, con Urgot en 84 de 86 partidas.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -722,6 +740,10 @@
         {
           "fecha": "2026-12-22",
           "texto": "Maestro por un punto"
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "Campeón del SoloQ Challenge"
         }
       ],
       "arcos": [
@@ -789,6 +811,11 @@
           "tipo": "ascenso",
           "texto": "Maestro en la cuenta principal y segundo del reto a dos divisiones del líder, con una noche para intentarlo.",
           "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Campeón del reto desde el segundo puesto y Maestro por un punto que no se atreve a jugar.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -849,6 +876,10 @@
         {
           "fecha": "2026-12-09",
           "texto": "Líder del SoloQ Challenge"
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "El primero sin corona"
         }
       ],
       "arcos": [
@@ -886,6 +917,11 @@
           "tipo": "ascenso",
           "texto": "Toma el trono del reto con cinco seguidas rezándole a un Barón que va sexto.",
           "fecha": "2026-12-09"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Gana la tabla del reto con dos divisiones de ventaja y se queda sin título por no jugar los últimos cinco días.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -1084,6 +1120,10 @@
         {
           "fecha": "2026-12-11",
           "texto": "el inmortal con testigos"
+        },
+        {
+          "fecha": "2026-12-23",
+          "texto": "el turista del bufé"
         }
       ],
       "rasgos": [
@@ -1146,6 +1186,11 @@
           "tipo": "caída",
           "texto": "Una muerte en dos Flex con el grupo y ciento ocho en trece SoloQ solo; cierra la noche estrenando Sylas de soporte.",
           "fecha": "2026-12-11"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Catorce partidas el último día, ocho derrotas y tercer puesto del reto.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -1244,6 +1289,11 @@
           "tipo": "redención",
           "texto": "Abre por fin la cuenta del reto, cumple el objetivo de Esmeralda con un día de margen y se quita el farolillo.",
           "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "redención",
+          "texto": "7–2 y ascenso a Esmeralda II en la secundaria el día en que el reto ya no le contaba.",
+          "fecha": "2026-12-23"
         }
       ]
     },
@@ -2064,6 +2114,11 @@
           "fecha": "2026-12-22",
           "campo": "estado",
           "texto": "Su secreto ya está en el registro: si despide a Barbanegra, pierde el periódico. Ha dejado de escribir editoriales"
+        },
+        {
+          "fecha": "2026-12-23",
+          "campo": "estado",
+          "texto": "Se enteró de su propia investigación por la Gaceta, en el quiosco y pagando"
         }
       ]
     },
@@ -2151,6 +2206,11 @@
           "fecha": "2026-12-14",
           "campo": "estado",
           "texto": "Ha devuelto a Barbanegra a la puerta del Rincón: «esta casa no acepta devoluciones»"
+        },
+        {
+          "fecha": "2026-12-23",
+          "campo": "estado",
+          "texto": "Presume de tener ya la página de mañana, escrita por alguien del Rincón"
         }
       ]
     },
@@ -2238,6 +2298,11 @@
           "fecha": "2026-12-22",
           "campo": "estado",
           "texto": "Encargado de la investigación interna sobre las filtraciones a la Gaceta"
+        },
+        {
+          "fecha": "2026-12-23",
+          "campo": "estado",
+          "texto": "Investiga quién filtró su propio informe sobre las filtraciones; ha pedido una semana más"
         }
       ]
     },
@@ -2270,6 +2335,11 @@
           "fecha": "2026-12-22",
           "campo": "estado",
           "texto": "Tiene pintura para dos nombres: grangalax y Fr4nux"
+        },
+        {
+          "fecha": "2026-12-23",
+          "campo": "estado",
+          "texto": "Ya tiene nombre definitivo en las setas: grangalax. Falta poner fecha a la partida"
         }
       ]
     },
@@ -2435,6 +2505,10 @@
         },
         {
           "fecha": "2026-12-22",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-23",
           "estado": "escalando"
         }
       ],
@@ -2686,6 +2760,13 @@
           "resumen": "En la víspera del final del reto, el farolillo rojo juega siete partidas (3–4) en su cuenta de siempre y ninguna en la del reto: gana con Naafiri, Ekko y Locke y pierde tres Irelias.",
           "titulares": [
             "Siete partidas en la víspera del final, y ninguna en el reto"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "La última noche del reto pierde en su cuenta principal contra un Teemo y baja a Oro II; en el reto gana dos con Naafiri, pierde con Ekko y pierde una Lissandra a las 00:02, con el reto cerrado. Farolillo rojo a 879 puntos de Maestro.",
+          "titulares": [
+            "grangalax cae ante un Teemo tres horas antes de que le condenen a jugar con uno"
           ]
         }
       ]
@@ -3018,6 +3099,13 @@
           "resumen": "Fr4nux hace el 25,9 % del daño con Zeri y muere cuatro veces en el mismo sitio; 0–3 con Zeri, Ziggs y un Vel'Koz de tirador estrenado. Pierde 68 puntos y cae a Platino IV en la principal.",
           "titulares": [
             "La Zeri que siempre caía en la misma esquina"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "Último día del reto: nueve partidas con nueve campeones distintos (4–5), a cero cuatro veces sin bajar; Fr4nux acaba octavo en Esmeralda IV con 38 y objetivo cumplido.",
+          "titulares": [
+            "Nueve llaves para una puerta"
           ]
         }
       ]
@@ -3676,6 +3764,13 @@
           "titulares": [
             "Donde dijimos «notario de Diamante»"
           ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "La Gaceta publica antes que el Rincón el informe de la investigación interna sobre las filtraciones a la Gaceta. Lo firma Tobías Candil, que se olvidó de interrogarse; pide una semana más para saber quién filtró el informe.",
+          "titulares": [
+            "La Gaceta publica las conclusiones de nuestra investigación sobre la Gaceta"
+          ]
         }
       ],
       "estados": [
@@ -3770,6 +3865,10 @@
         {
           "fecha": "2026-12-22",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-23",
+          "estado": "escalando"
         }
       ]
     },
@@ -3856,7 +3955,8 @@
       "titulo": "El regreso del Fantasma",
       "abierto": "2026-10-24",
       "protagonistas": [
-        "ipredatorz"
+        "ipredatorz",
+        "rdv-canyon"
       ],
       "reparto": [],
       "resumen": "iPredatoRz vuelve tras dos días, bate el récord de muertes en una partida (19 con Akali) ganando doce duelos en solitario y recupera la General.",
@@ -3891,6 +3991,10 @@
         },
         {
           "fecha": "2026-12-13",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-23",
           "estado": "escalando"
         }
       ],
@@ -3996,6 +4100,13 @@
           "resumen": "Domingo sin bucle: dos Lucian y dos victorias, una cobrando el 19,4 % del oro con el 11,2 % del daño. En el reto suma 68 y se queda a cuatro puntos de subir de división.",
           "titulares": [
             "Un domingo sin turno doble"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "iPredatoRz gana las dos del último día del reto y aun así pierde el podio: RDV Canyon juega catorce, pierde ocho, sube 130 puntos y le saca cuarenta y tres.",
+          "titulares": [
+            "RDV Canyon pierde ocho, gana seis y le quita el podio a uno que no perdió ninguna"
           ]
         }
       ]
@@ -4108,6 +4219,10 @@
         {
           "fecha": "2026-11-10",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-23",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -4229,6 +4344,13 @@
           "resumen": "Saiko juega diez en el reto, 3–7, baja de Esmeralda I a Esmeralda II con 99 y pierde el liderato: 114 partidas.",
           "titulares": [
             "Diez partidas y una silla que suplica"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "Saiko juega 162 partidas en el reto y solo una en los últimos cinco días: por cuatro partidas se queda sin el tercer puesto y sus quince euros.",
+          "titulares": [
+            "El que no sabe irse a casa se fue cuatro partidas antes"
           ]
         }
       ]
@@ -4575,6 +4697,10 @@
         {
           "fecha": "2026-12-22",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-23",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -4783,6 +4909,13 @@
           "fecha": "2026-12-22",
           "resumen": "Día 52, último: Giroroo vuelve a Esmeralda y suelta el farolillo, que hereda grangalax en Platino I; Fr4nux, noveno, a un punto de Platino; TheTrevur sube y baja de Esmeralda I y pasa al cuarto; Saiko cae al quinto sin jugar.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "Final del SoloQ Challenge: campeón GSJoseador (45 euros en total), segundo TheTrevur (25), tercero RDV Canyon (20). Dierophant, Wôlf y Saiko, fuera por no jugar cinco en los últimos cinco días. grangalax, farolillo rojo en Platino I con 21.",
+          "titulares": [
+            "Diez cuentas nuevas"
+          ]
         }
       ]
     },
@@ -5841,6 +5974,10 @@
         {
           "fecha": "2026-12-22",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-23",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -5903,6 +6040,13 @@
           "resumen": "GSJoseador llega a Maestro en su cuenta principal y firma el mejor día (Ornn 8/0/13), pero en el reto sigue segundo en Diamante IV con 58, a dos divisiones de Dierophant, con un día por delante.",
           "titulares": [
             "Ni una muerte con Ornn, y aun así hay letra pequeña"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "resumen": "Dierophant acaba primero en Diamante II con 12, pero no jugó ninguna de las cinco partidas obligatorias de los últimos cinco días y queda fuera de los premios principales. El campeón es GSJoseador, segundo en la tabla en Diamante IV con 74.",
+          "titulares": [
+            "El primero pierde, gana el segundo y paga el último"
           ]
         }
       ]
@@ -6113,6 +6257,29 @@
           "titulares": [
             "La tercera página"
           ]
+        }
+      ]
+    },
+    {
+      "id": "el-bar-n-le-debe-una-a-teemo",
+      "titulo": "El Barón le debe una a Teemo",
+      "abierto": "2026-12-23",
+      "protagonistas": [
+        "grangalax"
+      ],
+      "reparto": [],
+      "resumen": "grangalax, farolillo rojo del SoloQ Challenge, tiene pendientes la primera ronda de la próxima quedada y una partida entera de soporte con Teemo.",
+      "estados": [
+        {
+          "fecha": "2026-12-23",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-23",
+          "resumen": "grangalax, farolillo rojo del SoloQ Challenge, tiene pendientes la primera ronda de la próxima quedada y una partida entera de soporte con Teemo.",
+          "titulares": []
         }
       ]
     }
@@ -6375,9 +6542,10 @@
         "2026-11-08",
         "2026-11-14",
         "2026-11-17",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-23"
       ],
-      "usos": 6
+      "usos": 7
     },
     {
       "texto": "el otro Saiko",
@@ -6491,9 +6659,10 @@
       "fechas": [
         "2026-12-03",
         "2026-12-13",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-23"
       ],
-      "usos": 3
+      "usos": 4
     },
     {
       "texto": "el Ezreal de acogida",
@@ -6577,9 +6746,10 @@
       "texto": "el farolillo del reto",
       "fechas": [
         "2026-12-16",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
-      "usos": 2
+      "usos": 3
     },
     {
       "texto": "el notario de Diamante",
@@ -7117,6 +7287,18 @@
       "jugador": "fr4nux",
       "motivo": "Estrenado de tirador tras 172 partidas: 4/9/9, tres muertes en el mismo sitio y cuatro de visión",
       "fecha": "2026-12-22"
+    },
+    {
+      "campeon": "Ekko",
+      "jugador": "grangalax",
+      "motivo": "Elegido dos veces en una noche y en dos cuentas distintas; perdió las dos, la primera con un Teemo enfrente",
+      "fecha": "2026-12-23"
+    },
+    {
+      "campeon": "Wukong",
+      "jugador": "giroroo",
+      "motivo": "Dos barones y tres dragones cargados a la espalda para acabar 7/10/7 y perder contra un Warwick de trece muertes",
+      "fecha": "2026-12-23"
     }
   ]
 }
