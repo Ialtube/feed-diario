@@ -22642,19 +22642,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": true,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 59,
-        "wins": 74,
-        "losses": 72
-      },
       "flex": {
         "tier": "EMERALD",
         "rank": "I",
         "lp": 75,
         "wins": 79,
         "losses": 65
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 59,
+        "wins": 74,
+        "losses": 72
       }
     },
     "wôlf172#1075": {
@@ -22822,19 +22822,19 @@
       "slug": "giroroo",
       "alias": "Giroroo",
       "principal": false,
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 5,
+        "wins": 250,
+        "losses": 223
+      },
       "flex": {
         "tier": "EMERALD",
         "rank": "IV",
         "lp": 29,
         "wins": 29,
         "losses": 17
-      },
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "II",
-        "lp": 49,
-        "wins": 248,
-        "losses": 219
       }
     },
     "killuasatoru#6257": {
