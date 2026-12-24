@@ -8,124 +8,250 @@
   ],
   "items": [
     {
-      "id": 0,
-      "kind": "portada",
-      "section": "PORTADA",
-      "desk": "",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "Escándalo en la Grieta: Giroroo firma un 2–4 y nadie le pide explicaciones porque ya no hacen falta",
-      "body": "6 partidas, 27 muertes y un KDA de 3,00. La redacción ha revisado los datos tres veces buscando un error. No lo hay.",
-      "stat": "2–4",
-      "stat_label": "victorias–derrotas",
-      "severity": 100,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 6,
-        "wl": "2–4",
-        "d": 27,
-        "kda": "3,00",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Jarvan IV",
-        "champs": "Jarvan IV, Wukong y Rek'Sai",
-        "hours": "2,7"
-      }
-    },
-    {
       "id": 1,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "crónica deportiva",
+      "clave": "dia_negro:giroroo",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
       "player": "giroroo",
       "alias": "Giroroo",
-      "headline": "Giroroo, el fichaje más caro y el que menos rinde: 18,9 % del oro, 6,4 % del daño",
-      "body": "Partida con Jarvan IV: 12,5 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
-      "stat": "−12,5",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 7.99,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 6,
-        "wl": "2–4",
-        "d": 27,
-        "kda": "3,00",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Jarvan IV",
-        "champs": "Jarvan IV, Wukong y Rek'Sai",
-        "hours": "2,7",
-        "gold": "18,9 %",
-        "share": "6,4 %",
-        "gap": "12,5"
+      "headline": "Giroroo compite solo y queda último",
+      "subtitulo": "Al día siguiente de cerrarse el SoloQ Challenge, nueve de los diez no tocaron el juego. El que quedaba perdió cuatro de seis.",
+      "body": "El martes a medianoche se acabó el SoloQ Challenge, y con él el mínimo de partidas, las cinco obligatorias de los últimos días y el castigo al último. El miércoles era el primer día en cincuenta y dos en que nadie del grupo tenía que jugar. Nueve lo entendieron a la primera.\n\nA las 10:52, Giroroo estaba en la jungla.\n\nSe ha pasado el otoño jugando en todas partes menos en la cuenta que repartía dinero, así que el final del reto le ha pillado con el horario intacto. Abrió la secundaria, la misma que el martes había subido a Esmeralda II con cuatro victorias seguidas. Setenta y siete puntos le dieron aquellas cuatro. Antes de las dos y media de la tarde había devuelto cuarenta y cuatro.\n\nHubo método. Una Gwen le vació la jungla, le sacó cincuenta súbditos y murió una vez, por probar. Después se fue a la calle de arriba a ver si el problema era el bosque, y su equipo se rindió a los quince minutos. Volvió al bosque con Shyvana, cobró más oro que nadie de los suyos, murió siete veces y la séptima llegó medio minuto antes de la segunda rendición seguida.\n\nEste periódico ordena cada mañana a los que juegan, del peor al mejor. Ayer la tabla tenía una sola fila.\n\nHubo que mirar abajo para encontrarle.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-24-1.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "Clasificación completa del miércoles, con foto de todos los participantes.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 1000,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": {
+        "plantilla": "spiderman",
+        "lineas": [
+          "El mejor del grupo ayer",
+          "El peor del grupo ayer"
+        ]
       }
     },
     {
       "id": 2,
-      "kind": "dano",
-      "section": "DAÑO",
-      "desk": "Instituto Hextech de Piltover",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "Giroroo dispara con balas de fogueo: 2 partidas como el que menos daño de su equipo",
-      "body": "Su obra cumbre: Jarvan IV, 6.469 de daño, el 6,4 % del total. Los súbditos enemigos sufrieron más que los campeones.",
-      "stat": "2/6",
-      "stat_label": "partidas como el que menos daño de su equipo",
-      "severity": 5.0,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 6,
-        "wl": "2–4",
-        "d": 27,
-        "kda": "3,00",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Jarvan IV",
-        "champs": "Jarvan IV, Wukong y Rek'Sai",
-        "hours": "2,7",
-        "n": 2,
-        "g": 6,
-        "kdas": "2/3/16",
-        "dmg": "6.469",
-        "share": "6,4 %"
-      }
-    },
-    {
-      "id": 3,
-      "kind": "rendicion",
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "noticia",
+      "clave": null,
       "section": "POLÍTICA",
       "desk": "Corte de Demacia",
       "player": null,
       "alias": null,
-      "headline": "Bandera blanca: Giroroo se rindió 2 veces hoy",
-      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
-      "stat": "2",
-      "stat_label": "partidas rendidas",
-      "severity": 4,
-      "facts": {
-        "names": "Giroroo",
-        "verb": "se rindió",
-        "n_txt": "2 veces"
+      "headline": "Al director le sobró un jugador para ser libre",
+      "subtitulo": "La cuarta página del acta borra su deuda el primer día en que no juegue nadie del grupo. El miércoles faltaron nueve.",
+      "body": "Este periódico nació de una apuesta. Barbanegra el Contable dijo que un grupo de amigos jugando al League of Legends daría para una portada diaria. El director, Don Evaristo Plumanegra, dijo que no. Desde octubre le paga una corona por cada número que sale a la calle, y si le despide se queda sin periódico.\n\nFaltaba por conocer la cuarta página del acta, la última. Dice que el primer día en que no juegue ninguno de ellos, la apuesta termina, la deuda se borra y Barbanegra recoge la manta de la acera. En setenta y cuatro ediciones no ha ocurrido. El 1 de diciembre faltó poco: se presentó solo grangalax, jugó diecinueve minutos y perdió. Con eso bastó.\n\nEl miércoles, con el reto recién enterrado, Plumanegra hizo cuentas. A las nueve pidió el café bueno. A las diez repasó la lista: diez nombres, diez ausentes. A las diez y media bajó a la acera y, por primera vez en su vida, le dio los buenos días a Barbanegra. Fue muy amable. Hasta le preguntó adónde pensaba ir.\n\nVeintidós minutos después, Giroroo entró con Wukong.\n\nBarbanegra subió a cobrar a las once y media, con la derrota todavía caliente. Los otros nueve no aparecieron en todo el día. Tampoco hacía falta.\n\nLa página la ha publicado esta mañana La Gaceta de Noxus, a las seis, antes que nosotros. El becario Tobías Candil, que investiga las filtraciones, ha pedido otra semana.\n\nHoy es Nochebuena. Plumanegra ha enviado a los diez una felicitación escrita a mano. Pone: «Descansen».",
+      "stat": "1 corona",
+      "stat_label": "lo que costó ayer que Giroroo no durmiera más",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 599,
+      "facts": {},
+      "hilo": "la-clausula-de-la-corona",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-clausula-de-la-corona",
+        "titulo": "La cláusula de la corona",
+        "capitulo": 3,
+        "estado": "desenlace"
       }
     },
     {
+      "id": 3,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "análisis",
+      "clave": "ultimo_dano:giroroo",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "El Instituto Hextech demuestra que da igual lo que haga Giroroo",
+      "subtitulo": "",
+      "body": "El Instituto Hextech llevaba tiempo pidiendo un experimento limpio: el mismo jugador, el mismo campeón y la misma mañana. Giroroo se lo regaló ayer con dos Jarvan IV seguidos. En el primero hizo 6.469 de daño y ganó. En el segundo hizo 6.460 y perdió.\n\nCon los dos informes en la mesa, los técnicos buscaron qué había cambiado. Encontraron el centro. En la victoria, Giroroo tenía al lado a un Locke de dieciocho asesinatos. En la derrota, tenía enfrente a un Azir de diecisiete. El príncipe de Demacia estuvo en las dos con la bandera en la mano, como los que salen en las fotos oficiales detrás del que firma.\n\nEl Instituto quiso asegurarse y a las dos menos seis repitió la prueba con una Shyvana. Esta vez Giroroo sí pegó: más de cuatro veces lo de cualquiera de sus Jarvan. En el centro rival había otro Locke.\n\nPerdió.\n\nEl informe final recomienda que no se canse.",
+      "stat": "9",
+      "stat_label": "puntos de daño entre el que gana y el que pierde",
+      "imagen": null,
+      "campeon": "Jarvan IV",
+      "entrevistado": null,
+      "pie": "Instituto Hextech: seis mil y pico en ambos casos. Los técnicos ya no apuntan el pico.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 398,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
       "id": 4,
-      "kind": "ausentes",
-      "section": "AUSENTES",
-      "desk": "Perdidos en el Vacío",
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "crónica",
+      "clave": "pings:giroroo",
+      "section": "COMUNICACIÓN",
+      "desk": "Radio Zaun",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Un Xin Zhao le quita a Giroroo su récord de pings, y delante de él",
+      "subtitulo": "",
+      "body": "El récord de pings del grupo lo tiene Giroroo desde hace tiempo: ciento dieciocho en una partida, con Kayn. Ayer, a las dos menos seis de la tarde, el jungla de enfrente mandó ciento veintidós. Era un Xin Zhao, viene de la corte de Demacia y está acostumbrado a que le contesten.\n\nGiroroo había empezado la mañana en forma. En la primera partida soltó setenta y nueve avisos y se llevó dos dragones; su equipo perdió como quien oye obras en el piso de arriba. A partir de ahí Radio Zaun fue perdiendo la señal. Con Urgot, en la calle de arriba, mandó ocho. Ocho son los que se le escapan a uno al dejar la taza en la mesa.\n\nCuando llegó Xin Zhao ya no le quedaba voz. Giroroo acabó con más oro, más daño y más súbditos que él. Pero uno pitaba y aparecían cuatro, y el otro pitaba y aparecía Xin Zhao.\n\nRadio Zaun ha ofrecido al ganador un programa por las tardes. A Giroroo, unos auriculares.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Xin Zhao",
+      "entrevistado": null,
+      "pie": "Radio Zaun: el nuevo titular de la frecuencia, en directo desde la jungla de otro.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 397,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 5,
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "boletín médico",
+      "clave": null,
+      "section": "SALUD",
+      "desk": "Laboratorios de Zaun",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Diecinueve muertes, una victoria y el alta voluntaria",
+      "subtitulo": "",
+      "body": "Paciente: Aphelios, tirador. Ingresa a la una menos diez de la tarde en el equipo de Giroroo.\n\nCuadro clínico: diecinueve defunciones en treinta y cinco minutos, una cada menos de dos. Pasa más de ocho mirando la pantalla gris. Se queda a dos del récord del grupo, que es de grangalax con Xayah y tiene placa en la entrada del hospital.\n\nTratamiento: una Rek'Sai y un Vladimir, que matan a veintinueve entre los dos mientras el paciente se va muriendo a su ritmo.\n\nEvolución: gana la partida y pide la chaqueta.\n\nEl doctor Ezequiel Humoverde, que cobra por autopsia, había dejado ya la señal de un velero. La Lonja le devuelve la factura entera: un muerto que gana no se puede archivar.\n\nDeclaración del paciente: ninguna, Aphelios es mudo. Su soporte, una LeBlanc, mandó noventa y un pings y lo dejó todo bastante claro.\n\nSeguimiento: a la partida siguiente, a Giroroo le tocó otro Aphelios. Este se cuidó. Murió tres veces.\n\nPerdieron.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Aphelios",
+      "entrevistado": null,
+      "pie": "Laboratorios de Zaun: el paciente, en uno de los ratos en que estuvo vivo.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 396,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 6,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "objetivos:giroroo:EUW1_8085330999",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "La Rek'Sai que sí mordía",
+      "subtitulo": "",
+      "body": "Lo mejor del día es de Giroroo, y no solo por falta de candidatos. Con Rek'Sai firmó catorce asesinatos, otras tantas asistencias y tres dragones, le sacó al Ekko rival el precio de un objeto entero y ganó. Tobías Candil encendió la vela buena. Luego miró quién había muerto primero en aquella partida, antes del minuto tres, y la cambió por la de siempre.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 195,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 7,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "comunicado oficial",
+      "clave": null,
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Urgot vuelve con TheTrevur tras quince minutos cedido",
+      "subtitulo": "",
+      "body": "El Sindicato de Campeones comunica que Urgot ha dado por concluida su cesión a Giroroo. Duró un cuarto de hora: dos asesinatos, dos muertes, ninguna asistencia y rendición. El campeón se reincorpora hoy a su dueño, que lo eligió en ochenta y cuatro de sus ochenta y seis partidas del reto. Con TheTrevur también pierde, pero al menos le dejan terminar.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-24-7.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 194,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": {
+        "campeon": "Urgot",
+        "aspecto": 15,
+        "lineas": [
+          "Me dijeron que era para un favor",
+          "Se rindieron a los quince"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "anuncio por palabras",
+      "clave": "ausentes",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
       "player": null,
       "alias": null,
-      "headline": "Desaparecidos del día: Fr4nux, Dierophant, TheTrevur, GSJoseador, Wôlf, Saiko, iPredatoRz, grangalax y RDV Canyon",
-      "body": "Ni una partida. La Grieta respira tranquila por un día.",
-      "stat": "9",
-      "stat_label": "no jugaron",
-      "severity": 0.2,
-      "facts": {
-        "names": "Fr4nux, Dierophant, TheTrevur, GSJoseador, Wôlf, Saiko, iPredatoRz, grangalax y RDV Canyon"
-      }
+      "headline": "Liquidación por fin de reto",
+      "subtitulo": "",
+      "body": "SILLA con la forma exacta de Saiko. Setenta y nueve horas de uso. Ayer estaba fría y nos asustamos.\n\nCUENTA de Maestro de GSJoseador. Un punto. No se toca, no se enseña, no se respira cerca.\n\nTEEMO soporte busca fecha. Tiene setas, tiene ganas y tiene el nombre de grangalax. Solo falta grangalax.\n\nSE BUSCA a nueve jugadores vistos por última vez el martes. No se ofrece recompensa: ya se repartió.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 193,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     }
   ],
-  "frase": "Jugar otra vez no es un plan, es un síntoma.",
+  "frase": "Ganar cuando no hay nadie no tiene mérito. Perder cuando no hay nadie hay que trabajárselo.",
   "ranking": [
     {
       "slug": "giroroo",
@@ -1364,5 +1490,420 @@
     "acertantes": [],
     "votos": {},
     "estado": "ok"
-  }
+  },
+  "items_plantilla": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Escándalo en la Grieta: Giroroo firma un 2–4 y nadie le pide explicaciones porque ya no hacen falta",
+      "body": "6 partidas, 27 muertes y un KDA de 3,00. La redacción ha revisado los datos tres veces buscando un error. No lo hay.",
+      "stat": "2–4",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 6,
+        "wl": "2–4",
+        "d": 27,
+        "kda": "3,00",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Jarvan IV",
+        "champs": "Jarvan IV, Wukong y Rek'Sai",
+        "hours": "2,7"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo, el fichaje más caro y el que menos rinde: 18,9 % del oro, 6,4 % del daño",
+      "body": "Partida con Jarvan IV: 12,5 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
+      "stat": "−12,5",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 7.99,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 6,
+        "wl": "2–4",
+        "d": 27,
+        "kda": "3,00",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Jarvan IV",
+        "champs": "Jarvan IV, Wukong y Rek'Sai",
+        "hours": "2,7",
+        "gold": "18,9 %",
+        "share": "6,4 %",
+        "gap": "12,5"
+      }
+    },
+    {
+      "id": 2,
+      "kind": "dano",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo dispara con balas de fogueo: 2 partidas como el que menos daño de su equipo",
+      "body": "Su obra cumbre: Jarvan IV, 6.469 de daño, el 6,4 % del total. Los súbditos enemigos sufrieron más que los campeones.",
+      "stat": "2/6",
+      "stat_label": "partidas como el que menos daño de su equipo",
+      "severity": 5.0,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 6,
+        "wl": "2–4",
+        "d": 27,
+        "kda": "3,00",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Jarvan IV",
+        "champs": "Jarvan IV, Wukong y Rek'Sai",
+        "hours": "2,7",
+        "n": 2,
+        "g": 6,
+        "kdas": "2/3/16",
+        "dmg": "6.469",
+        "share": "6,4 %"
+      }
+    },
+    {
+      "id": 3,
+      "kind": "rendicion",
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": null,
+      "alias": null,
+      "headline": "Bandera blanca: Giroroo se rindió 2 veces hoy",
+      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
+      "stat": "2",
+      "stat_label": "partidas rendidas",
+      "severity": 4,
+      "facts": {
+        "names": "Giroroo",
+        "verb": "se rindió",
+        "n_txt": "2 veces"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Desaparecidos del día: Fr4nux, Dierophant, TheTrevur, GSJoseador, Wôlf, Saiko, iPredatoRz, grangalax y RDV Canyon",
+      "body": "Ni una partida. La Grieta respira tranquila por un día.",
+      "stat": "9",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "Fr4nux, Dierophant, TheTrevur, GSJoseador, Wôlf, Saiko, iPredatoRz, grangalax y RDV Canyon"
+      }
+    }
+  ],
+  "canon_cambios": {
+    "hilos": [
+      {
+        "id": "la-clausula-de-la-corona",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "desenlace",
+        "resumen": "Se conoce la cuarta y última página del acta: el primer día en que no juegue nadie del grupo, la apuesta termina, la deuda se borra y Barbanegra se va. El miércoles faltaron nueve de diez y Giroroo jugó a las 10:52. En Nochebuena el director felicita a los diez con un «Descansen».",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "la-guerra-de-los-periodicos",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "La Gaceta cumple su amenaza y publica la cuarta página del acta antes que el Rincón. Valeria regala una suscripción al primero del grupo que juegue en Nochebuena, para que Plumanegra siga pagando.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-bar-n-le-debe-una-a-teemo",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "abierto",
+        "resumen": "El Teemo pone un anuncio por palabras buscando fecha para la partida de soporte que le debe grangalax. Sin respuesta: grangalax no jugó el miércoles.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      }
+    ],
+    "personajes": {
+      "giroroo": {
+        "apodo": "el que compitió solo",
+        "arco": {
+          "tipo": "decadencia",
+          "texto": "Único en jugar el día después del reto: 2–4 y cuarenta y cuatro puntos devueltos en la secundaria que acababa de subir a Esmeralda II."
+        }
+      }
+    },
+    "elenco": [
+      {
+        "nombre": "Don Evaristo Plumanegra",
+        "actualizar": true,
+        "estado": "A un solo día sin partidas de librarse de su deuda; ha felicitado la Nochebuena a los diez con un «Descansen»"
+      },
+      {
+        "nombre": "Barbanegra el Contable",
+        "actualizar": true,
+        "estado": "Sigue en la acera y sigue cobrando; si un día no juega nadie, tiene que irse"
+      },
+      {
+        "nombre": "Valeria Puñoférreo",
+        "actualizar": true,
+        "estado": "Ha publicado la cuarta página del acta y regala una suscripción a quien juegue en Nochebuena"
+      },
+      {
+        "nombre": "Doctor Ezequiel Humoverde",
+        "actualizar": true,
+        "estado": "Ha perdido la señal de un velero por un Aphelios que murió diecinueve veces y ganó"
+      }
+    ],
+    "costumbres": [],
+    "chistes": [],
+    "sindicato": [
+      {
+        "campeon": "Jarvan IV",
+        "jugador": "giroroo",
+        "motivo": "Dos partidas seguidas para hacer 6.469 y 6.460 de daño: pide saber para qué le hicieron ir a la segunda"
+      }
+    ]
+  },
+  "tiempo": [],
+  "angulos_usados": [
+    "dia_negro:giroroo",
+    "ultimo_dano:giroroo",
+    "pings:giroroo",
+    "objetivos:giroroo:EUW1_8085330999",
+    "ausentes"
+  ],
+  "horoscopo": [
+    {
+      "signo": "Top",
+      "texto": "Le sacarás ciento ochenta y cinco de oro a tu rival y tu equipo se rendirá en el minuto quince. Puedes decir que ganaste la calle. Lo harás, y nadie te habrá preguntado."
+    },
+    {
+      "signo": "Jungla",
+      "texto": "Podrás jugar seis partidas o ninguna. Para tus equipos será más o menos lo mismo. Para tu cuenta, ninguna sale cuarenta y cuatro puntos mejor."
+    },
+    {
+      "signo": "Mid",
+      "texto": "Verás a Locke dos veces: a mediodía te gana una partida y a las dos te quita otra. Si el mismo campeón decide las dos, prueba a elegirlo tú. Es una idea que se le ocurre a cualquiera que no sea tú."
+    },
+    {
+      "signo": "Tirador",
+      "texto": "Un asesinato y ocho muertes con Vayne. La cazadora nocturna, a las dos de la tarde. Había campeones de sobra que pegan desde lejos y elegiste a la que tiene que acercarse a preguntar."
+    },
+    {
+      "signo": "Soporte",
+      "texto": "Morirás doce veces con Zyra y harás más del doble de daño que tu jungla. Por una vez, las plantas no serán lo más decorativo del equipo."
+    }
+  ],
+  "template_frase": "Jugar otra vez no es un plan, es un síntoma.",
+  "columna": {
+    "titulo": "Rebobiné y le dio a jugar",
+    "autor": "Ekko, columnista invitado",
+    "cuerpo": [
+      "Me llamo Ekko, soy de Zaun y tengo una máquina que rebobina el tiempo unos segundos. La construí para arreglar mis errores. Ayer la gasté entera en los de otro.",
+      "Estuve delante de Giroroo en tres de sus seis partidas, con tres dueños distintos. Dos en la jungla y una en la calle de arriba. A la tercera ya me quedaba yo mirándole en la pantalla de carga.",
+      "La primera se la gané. En la segunda me pasó por encima, y lo digo sin rencor porque es importante para la historia: era casi la una y media, iba dos a dos y acababa de jugar la mejor partida de su mañana. No existe un sitio mejor para bajarse. Le esperaba la comida.",
+      "Rebobiné, para que lo viera otra vez. El nexo reventando. El dos a dos. La hora. Le dio a jugar. Rebobiné. Le dio a jugar. Rebobiné y esta vez me fijé en el cursor, por si temblaba. Iba solo.",
+      "Nueve minutos después nos vimos en el top. Maté a uno en toda la partida, morí tres veces y gané sin saber muy bien cómo. Luego jugó otra, y también la perdió, pero en esa ya no estaba yo. Había ido al taller a que me miraran la máquina.",
+      "Dicen que funciona perfectamente. Que sirve para los accidentes, y que lo de este señor es un horario."
+    ]
+  },
+  "especial": null,
+  "gaceta": {
+    "titular": "¡GIROROO GANA ÉL SOLO MÁS QUE LOS OTROS NUEVE JUNTOS!",
+    "cuerpo": "¿Último? ¡PRIMERO! ¿Cuántas ganó ayer GSJoseador, el campeón de los treinta euros? CERO. ¿Cuántos dragones mató Dierophant? CERO. Giroroo: dos victorias, seis dragones y un barón. El Rincón llama último al único que se presentó. En Noxus tenemos una palabra para los otros nueve: DESERTORES.\n\nY LA PÁGINA CUATRO, como prometimos: aquí, a las seis, mientras Plumanegra buscaba un sello para su felicitación. ¿Descansen? ¡JUEGUEN! Esta Gaceta regala una suscripción al primero del grupo que hoy entre en cola. No nos interesa que gane. Nos interesa que Don Evaristo pague.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "jurado": {
+    "pregunta": "Si en Nochebuena no juega nadie, el director queda libre. ¿Qué hace el grupo?",
+    "opciones": [
+      "Nadie toca el juego: que se vaya",
+      "Una rápida, solo por joderle",
+      "Da igual: Giroroo ya está en cola"
+    ],
+    "juicio": false
+  },
+  "jurado_veredicto": "Un voto emitido y unanimidad: con Dierophant no se hace nada, haber leído las normas. El voto es de GSJoseador, que cobró los treinta euros que Dierophant dejó encima de la mesa. El tribunal no ve conflicto de intereses. Ve intereses.",
+  "manana": [
+    {
+      "texto": "¿Pasará la Nochebuena sin una sola partida del grupo, o seguirá pagando el director?"
+    },
+    {
+      "texto": "A la secundaria de Giroroo le quedan cinco puntos en Esmeralda II. ¿Los defenderá o los perderá antes del turrón?"
+    }
+  ],
+  "promesas": [
+    {
+      "pregunta": "¿Tocará GSJoseador la cuenta de Maestro, que sigue con un punto?",
+      "texto": "No la tocó. Ni esa ni ninguna. El punto sigue ahí, en la vitrina, y la cuenta lleva así desde que subió."
+    },
+    {
+      "pregunta": "¿Recuperará grangalax Oro I, o abrirá otra cuenta para no mirarlo?",
+      "texto": "Ni lo uno ni lo otro: no jugó. Sigue en Oro II con ochenta y dos puntos y terminó el día sin una sola derrota. Se conoce que el truco era ese."
+    },
+    {
+      "pregunta": "Sin reto que atender, ¿cuántos de los diez volverán a jugar esta noche?",
+      "texto": "Uno, Giroroo, y perdió cuatro. Los otros nueve acabaron el miércoles imbatidos."
+    }
+  ],
+  "tablon": [],
+  "sugerencias_tablon": [],
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia",
+      "tipo": "tabla",
+      "titulo": "¿Quién va al día?",
+      "datos": {
+        "columnas": [
+          "Jugador",
+          "Jugadas",
+          "Frente a 104",
+          "Mínimo de 50",
+          "5 en los últimos 5 días"
+        ],
+        "filas": [
+          [
+            "Saiko",
+            "162",
+            "+58",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Fr4nux",
+            "110",
+            "+6",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "grangalax",
+            "106",
+            "+2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "Dierophant",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Wôlf",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Giroroo",
+            "104",
+            "0",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "GSJoseador",
+            "102",
+            "−2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "iPredatoRz",
+            "96",
+            "−8",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "TheTrevur",
+            "86",
+            "−18",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "RDV Canyon",
+            "81",
+            "−23",
+            "Cumplido",
+            "Cumplido"
+          ]
+        ]
+      },
+      "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+      "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero.",
+      "sugerencia": 4
+    }
+  ],
+  "ai": {
+    "version": 3,
+    "updated_at": 1798114226657,
+    "firma": "Claude",
+    "stale": false,
+    "formato": 2
+  },
+  "written_by": "Claude",
+  "lectores_ayer": {
+    "edicion": "2026-12-23",
+    "mas_reaccionadas": [],
+    "comentarios": []
+  },
+  "jurado_ayer": {
+    "edicion": "2026-12-23",
+    "pregunta": "Dierophant acabó primero y no cobra. ¿Qué se hace con él?",
+    "juicio": false,
+    "opciones": [
+      {
+        "texto": "Nada: haber leído las normas",
+        "votos": 1,
+        "quien": [
+          "GSJoseador"
+        ]
+      },
+      {
+        "texto": "Que el campeón le invite a una",
+        "votos": 0,
+        "quien": []
+      },
+      {
+        "texto": "Que juegue él de tirador con el Teemo del Barón",
+        "votos": 0,
+        "quien": []
+      }
+    ],
+    "total": 1,
+    "estado": "ok"
+  },
+  "quien_fue_ayer": {
+    "edicion": "2026-12-23",
+    "solucion": "Giroroo",
+    "campeon": "Kayn",
+    "jugaron": 0,
+    "acertaron": [],
+    "fallaron": 0,
+    "estado": "ok"
+  },
+  "cotillas": []
 }

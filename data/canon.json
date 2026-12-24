@@ -1242,6 +1242,10 @@
         {
           "fecha": "2026-12-16",
           "texto": "el de las catorce horas"
+        },
+        {
+          "fecha": "2026-12-24",
+          "texto": "el que compitió solo"
         }
       ],
       "rasgos": [
@@ -1294,6 +1298,11 @@
           "tipo": "redención",
           "texto": "7–2 y ascenso a Esmeralda II en la secundaria el día en que el reto ya no le contaba.",
           "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "decadencia",
+          "texto": "Único en jugar el día después del reto: 2–4 y cuarenta y cuatro puntos devueltos en la secundaria que acababa de subir a Esmeralda II.",
+          "fecha": "2026-12-24"
         }
       ]
     },
@@ -1677,6 +1686,11 @@
           "fecha": "2026-11-20",
           "campo": "estado",
           "texto": "La fe de erratas apunta a quien tiene las cifras de muertes antes de publicarse; ha pedido que no se le pregunte por la mañana"
+        },
+        {
+          "fecha": "2026-12-24",
+          "campo": "estado",
+          "texto": "Ha perdido la señal de un velero por un Aphelios que murió diecinueve veces y ganó"
         }
       ]
     },
@@ -1835,6 +1849,11 @@
           "fecha": "2026-12-22",
           "campo": "estado",
           "texto": "Sigue durmiendo en la acera de la redacción, que según la cláusula podría ser suya"
+        },
+        {
+          "fecha": "2026-12-24",
+          "campo": "estado",
+          "texto": "Sigue en la acera y sigue cobrando; si un día no juega nadie, tiene que irse"
         }
       ]
     },
@@ -2119,6 +2138,11 @@
           "fecha": "2026-12-23",
           "campo": "estado",
           "texto": "Se enteró de su propia investigación por la Gaceta, en el quiosco y pagando"
+        },
+        {
+          "fecha": "2026-12-24",
+          "campo": "estado",
+          "texto": "A un solo día sin partidas de librarse de su deuda; ha felicitado la Nochebuena a los diez con un «Descansen»"
         }
       ]
     },
@@ -2211,6 +2235,11 @@
           "fecha": "2026-12-23",
           "campo": "estado",
           "texto": "Presume de tener ya la página de mañana, escrita por alguien del Rincón"
+        },
+        {
+          "fecha": "2026-12-24",
+          "campo": "estado",
+          "texto": "Ha publicado la cuarta página del acta y regala una suscripción a quien juegue en Nochebuena"
         }
       ]
     },
@@ -3771,6 +3800,11 @@
           "titulares": [
             "La Gaceta publica las conclusiones de nuestra investigación sobre la Gaceta"
           ]
+        },
+        {
+          "fecha": "2026-12-24",
+          "resumen": "La Gaceta cumple su amenaza y publica la cuarta página del acta antes que el Rincón. Valeria regala una suscripción al primero del grupo que juegue en Nochebuena, para que Plumanegra siga pagando.",
+          "titulares": []
         }
       ],
       "estados": [
@@ -3868,6 +3902,10 @@
         },
         {
           "fecha": "2026-12-23",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-24",
           "estado": "escalando"
         }
       ]
@@ -6241,6 +6279,10 @@
         {
           "fecha": "2026-12-22",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-24",
+          "estado": "desenlace"
         }
       ],
       "capitulos": [
@@ -6256,6 +6298,13 @@
           "resumen": "Hexwick encuentra la tercera página del acta: si el director despide a Barbanegra, el periódico pasa a Barbanegra. Por eso le protege. Plumanegra, por primera vez, calla.",
           "titulares": [
             "La tercera página"
+          ]
+        },
+        {
+          "fecha": "2026-12-24",
+          "resumen": "Se conoce la cuarta y última página del acta: el primer día en que no juegue nadie del grupo, la apuesta termina, la deuda se borra y Barbanegra se va. El miércoles faltaron nueve de diez y Giroroo jugó a las 10:52. En Nochebuena el director felicita a los diez con un «Descansen».",
+          "titulares": [
+            "Al director le sobró un jugador para ser libre"
           ]
         }
       ]
@@ -6273,12 +6322,21 @@
         {
           "fecha": "2026-12-23",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-24",
+          "estado": "abierto"
         }
       ],
       "capitulos": [
         {
           "fecha": "2026-12-23",
           "resumen": "grangalax, farolillo rojo del SoloQ Challenge, tiene pendientes la primera ronda de la próxima quedada y una partida entera de soporte con Teemo.",
+          "titulares": []
+        },
+        {
+          "fecha": "2026-12-24",
+          "resumen": "El Teemo pone un anuncio por palabras buscando fecha para la partida de soporte que le debe grangalax. Sin respuesta: grangalax no jugó el miércoles.",
           "titulares": []
         }
       ]
@@ -7299,6 +7357,12 @@
       "jugador": "giroroo",
       "motivo": "Dos barones y tres dragones cargados a la espalda para acabar 7/10/7 y perder contra un Warwick de trece muertes",
       "fecha": "2026-12-23"
+    },
+    {
+      "campeon": "Jarvan IV",
+      "jugador": "giroroo",
+      "motivo": "Dos partidas seguidas para hacer 6.469 y 6.460 de daño: pide saber para qué le hicieron ir a la segunda",
+      "fecha": "2026-12-24"
     }
   ]
 }
