@@ -1754,5 +1754,6 @@
     "estado": "ok"
   },
   "quien_fue_ayer": null,
-  "cotillas": []
+  "cotillas": [],
+  "avisado": 2
 }
