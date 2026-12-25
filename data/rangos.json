@@ -23426,19 +23426,19 @@
       "slug": "gsjoseador",
       "alias": "GSJoseador",
       "principal": true,
-      "solo": {
-        "tier": "MASTER",
-        "rank": "I",
-        "lp": 1,
-        "wins": 119,
-        "losses": 90
-      },
       "flex": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 8,
         "wins": 84,
         "losses": 59
+      },
+      "solo": {
+        "tier": "MASTER",
+        "rank": "I",
+        "lp": 1,
+        "wins": 119,
+        "losses": 90
       }
     },
     "dierophant green#euw": {
@@ -23469,9 +23469,9 @@
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
-        "lp": 31,
+        "lp": 10,
         "wins": 199,
-        "losses": 181
+        "losses": 182
       },
       "flex": {
         "tier": "GOLD",
@@ -23549,8 +23549,8 @@
       "solo": {
         "tier": "EMERALD",
         "rank": "II",
-        "lp": 5,
-        "wins": 250,
+        "lp": 25,
+        "wins": 251,
         "losses": 223
       },
       "flex": {
