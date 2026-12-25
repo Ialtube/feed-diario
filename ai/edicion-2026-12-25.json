@@ -1,0 +1,364 @@
+{
+ "piezas": [
+  {
+   "angulo": "a4",
+   "peso": "grande",
+   "portada": true,
+   "formato": "crónica",
+   "hilo": "la-clausula-de-la-corona",
+   "seccion": "SOCIEDAD",
+   "headline": "No jugó nadie",
+   "subtitulo": "Es la primera vez en setenta y cinco ediciones. El director de este periódico llevaba desde octubre esperándolo y anoche no durmió, por si acaso.",
+   "body": "Este periódico existe por una apuesta que su director perdió. Desde octubre, Don Evaristo Plumanegra le paga a Barbanegra el Contable una corona por cada edición. El contrato solo tenía una salida: que un día entero, de siete a siete, no jugara nadie del grupo. Ese día se borraba la deuda.\n\nAyer a las siete de la mañana, Plumanegra se sentó delante de la pantalla con el abrigo puesto.\n\nLa primera hora era de Giroroo, que ha perdido partidas antes de que abrieran las panaderías. No apareció. A las siete de la tarde, cuando este grupo suele entrar en tromba a estropearle la noche a algún desconocido, tampoco hubo nadie. A medianoche tocaba grangalax: la noche del martes perdió una Lissandra a las doce y dos, con el reto ya cerrado, por no dejar nada a medias. El director contuvo la respiración hasta y tres.\n\nA las cuatro se comió un polvorón. Entre las cuatro y las seis de la mañana ninguno de los diez ha empezado jamás una partida. Son las dos únicas horas del día en que este grupo no le hace daño a nadie.\n\nA las seis se acordó de que existe Saiko.\n\nSaiko ya ha abierto cola cuatro veces entre las seis y las siete, y tres eran con Blitzcrank. Plumanegra pasó esa hora de rodillas, prometiendo cosas.\n\nA las siete seguían los diez a cero. Barbanegra dobló la manta, contó sus setenta y cuatro coronas y se marchó de la acera sin decir adiós. El director era libre. Podía cerrar el periódico, dormir y no volver a escribir la palabra «Urgot» en lo que le quedara de vida.\n\nA las siete y cuarto estaba en la imprenta, preparando esta edición. No se la había pedido nadie.\n\nLlevaba setenta y cuatro números diciendo que lo hacía por la deuda.",
+   "meme": {
+    "plantilla": "success",
+    "lineas": [
+     "Un día sin perder",
+     "No abrieron el juego"
+    ]
+   },
+   "pie": "El grupo celebra su mejor marca desde que existe este periódico."
+  },
+  {
+   "angulo": "a2",
+   "peso": "grande",
+   "formato": "perfil",
+   "hilo": "las-dos-frecuencias",
+   "seccion": "REPORTAJE",
+   "player": "rdv-canyon",
+   "headline": "Cobra como RDV Canyon y muere como Saiko",
+   "subtitulo": "Tiene una cuenta con el nombre de otro para lo malo y una del reto para lo bueno. A veces las usa a la vez.",
+   "body": "Hay una cuenta que se llama SAIIIIIIKO y no es de Saiko. Es de RDV Canyon, y es donde hace la vida.\n\nLa que lleva su propio nombre casi no la toca. De las 178 partidas que le guarda la hemeroteca, la inmensa mayoría están a nombre del otro, y basta con abrirlas para entender la precaución. Su campeón de cabecera es Blitzcrank, un robot con un brazo extensible que sirve para traerse al enemigo sin moverse del sitio. RDV Canyon prefiere ir a buscarlo en persona. El 4 de diciembre fue diecinueve veces en la misma tarde, repartió veintinueve asistencias y perdió. Se puede ayudar a mucha gente y que no sirva de nada: hay oenegés más pequeñas con ese problema.\n\nLuego está la cuenta del SoloQ Challenge. Ahí elige Nautilus, Alistar o Karma, mira por dónde pisa y se lleva el mejor KDA del torneo y el tercer puesto. Veinte euros entre las dos cosas. Son las mismas manos. En cuanto hay dinero de por medio, RDV Canyon sabe perfectamente dónde no hay que ponerse.\n\nAl menos siete veces las dos cuentas han estado en partida al mismo tiempo. El 9 de diciembre, pasadas las siete de la tarde, el Blitzcrank perdía en una y el Nautilus ganaba en la otra. Radio Zaun, de la que es locutor jefe, lo llama programación simultánea. La fiscal Hexwick no ha llamado a nadie: se ha traído una silla.\n\nEn total, 1.236 muertes de soporte. Hay soportes que mueren para salvar a su tirador. Las suyas están pendientes de clasificar.\n\nQueda por saber qué opina Saiko de que alguien use su nombre para esto. La cuenta que se hace pasar por él está en Esmeralda II.\n\nLa suya de siempre, en Esmeralda III.",
+   "campeon": "Blitzcrank",
+   "pie": "Radio Zaun: el locutor, emitiendo desde el nombre de otro."
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "entrevista",
+   "hilo": "la-guerra-de-los-periodicos",
+   "seccion": "ECONOMÍA",
+   "entrevistado": "Barbanegra",
+   "headline": "«No se ponen de acuerdo ni para un dragón»",
+   "body": "Barbanegra el Contable ha vivido desde octubre en la acera de este periódico, cobrándole al director una corona por edición. Recibe con la manta doblada.\n\n—¿Vio venir la ruina?\n—Imposible. Diez personas decidieron la misma noche hacer lo mismo. Llevo desde octubre mirándolos y no se ponen de acuerdo ni para un dragón.\n—¿No había tenido ningún susto antes?\n—En el quinto número. Solo vino grangalax, jugó una y la ganó. Ustedes le sacaron en portada igual. Ahí supe que esto era una empresa seria.\n—¿Su valor más seguro?\n—Giroroo. A las siete y media de la mañana ya estaba produciendo. Pérdidas, pero produciendo.\n—¿Saiko?\n—Ciento sesenta y dos partidas en el reto. Eso no se cotiza. Eso se perfora.\n—¿Y el que nunca entendió?\n—Dierophant. Va primero, le piden cinco partidas para cobrar treinta euros y no las juega. Yo con gente sin vicios no sé trabajar.\n—¿Adónde va ahora?\n—No se lo puedo decir. Le he dado la exclusiva a La Gaceta de Noxus.\n—¿Cuándo sale?\n—Ha salido a las seis.\n—A las seis aún quedaba una hora. Podía haber jugado Saiko.\n—Por eso es una exclusiva.",
+   "stat": "74 coronas",
+   "stat_label": "por dormir en una acera"
+  },
+  {
+   "angulo": "a1",
+   "peso": "mediana",
+   "formato": "hace una semana",
+   "seccion": "SALUD",
+   "headline": "Un jueves, ciento sesenta muertes. Al siguiente, un langostino",
+   "body": "El doctor Ezequiel Humoverde, forense de Zaun, cobra por autopsia, y el jueves 17 fue un gran jueves. Jugaron ocho del grupo y le dejaron ciento sesenta cadáveres. El primero, un Ornn de Giroroo, llegó antes de las ocho y media, todavía con legañas. Wôlf le trajo el mismo Ezreal tres veces. GSJoseador perdió dos seguidas con Zaahen, cambió a Gwen y descubrió que Zaahen no era.\n\nA las doce menos veinte entró el furgón grande: cinco amigos en el mismo equipo, veintidós minutos, veintiocho muertes. Entre ellos iba grangalax con Zilean, un mago cuyo único mérito es resucitar a sus compañeros. Acabó sin una sola asistencia.\n\nAl día siguiente, este periódico sacó a grangalax en portada y Humoverde se compró una bata.\n\nAyer la estrenó. Afiló el instrumental a las siete de la mañana y esperó. A medianoche seguía solo, con todas las camillas hechas. A la una practicó la autopsia a un langostino, para no perder la mano.\n\nCausa de la muerte: Nochebuena. No sabe a quién facturárselo.",
+   "campeon": "Zilean",
+   "pie": "Laboratorios de Zaun: el especialista en resurrecciones, el jueves 17, sin nada que declarar."
+  },
+  {
+   "angulo": "a3",
+   "peso": "mediana",
+   "formato": "ranking",
+   "seccion": "CULTURA",
+   "player": "giroroo",
+   "headline": "Récords que ayer no corrieron ningún peligro",
+   "body": "La Biblioteca de Shurima aprovechó la noche libre para limpiar el polvo a las placas de la hemeroteca. Son estas.\n\n1. Más muertes en una partida: grangalax, 21 con Xayah. La definitiva de Xayah la vuelve intocable durante segundo y medio. Le sobró el resto de la partida.\n\n2. Más asesinatos: 26, de GSJoseador con Jayce. Los hizo en el Abismo de los Lamentos, donde solo hay un pasillo y todo el mundo viene de frente. Fr4nux tiene los mismos con Zeri, en una clasificatoria de verdad. La Biblioteca lo había archivado en Ficción.\n\n3. La partida más larga: 53 minutos, Fr4nux con Camille. La ganó, con trece muertes. A esas alturas el rival ya no perdió: se fue.\n\n4. Más pings: Giroroo, 118 con Kayn. También son suyas la segunda marca y la tercera, las dos con Kayn. Ganó las tres partidas. La Biblioteca ruega que esto no salga de aquí.\n\n5. Menos muertes en un día: cero. Récord compartido por los diez desde ayer. Se espera que dure hasta que alguien encienda el ordenador.",
+   "campeon": "Kayn",
+   "pie": "Shurima: el autor de las tres placas de pings, a punto de avisar de algo."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "EL FARO DE LA ESPERANZA",
+   "headline": "Llega el día que pedía el Hermano Venda y le pilla en la competencia",
+   "body": "El Hermano Venda pasó el otoño en este Faro pidiendo un solo día en que nadie del grupo muriera más de cinco veces. Perdió la fe, cogió la lámpara y se fue a La Gaceta de Noxus. Ayer no murió nadie ni una. El becario Tobías Candil quiso encender la vela buena para celebrarlo, pero le entró la duda de si no jugar cuenta como jugar bien. Con este grupo, de momento, sí."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "SOCIEDAD",
+   "player": "dierophant",
+   "headline": "Dierophant no juega en jueves, como todos los jueves",
+   "body": "Nueve de los diez hicieron ayer un esfuerzo. Dierophant hizo lo de siempre. En lo que lleva abierto este periódico, y contando su cuenta del reto, solo le consta un jueves con partidas: el pasado. Ganó con Zed, probó Hecarim, murió ocho veces en veintidós minutos y ha vuelto a la abstinencia. El grupo entero ha tardado setenta y cuatro días en copiarle una virtud."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "EL TIEMPO",
+   "headline": "Madame Niebla acierta un pronóstico: seis o ninguna",
+   "body": "«Podrás jugar seis partidas o ninguna», avisó ayer Madame Niebla a los junglas en el horóscopo. Fue ninguna. La vidente ha pedido una placa, un aumento y que el Hermano Venda se lo diga a la cara. La redacción ha revisado el resto de sus predicciones de ayer. A los tiradores les anunció ocho muertes con Vayne."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "breve",
+   "hilo": "el-bar-n-le-debe-una-a-teemo",
+   "seccion": "SOLOQ CHALLENGE",
+   "player": "grangalax",
+   "headline": "El Teemo puso dos platos",
+   "body": "grangalax acabó último el SoloQ Challenge y le debe a un Teemo una partida entera de soporte. El Teemo entendió que Nochebuena era una fecha bonita. Puso mantel, dos platos y setas de primero, segundo y guarnición. A medianoche retiró uno de los platos. Las setas las ha dejado donde estaban, y ha apagado la luz para que no se vean."
+  },
+  {
+   "angulo": null,
+   "peso": "breve",
+   "formato": "esquela",
+   "seccion": "NECROLÓGICAS",
+   "headline": "La Racha (11 de octubre – 23 de diciembre)",
+   "body": "Falleció a los setenta y cuatro días, de muerte natural, cosa que en este grupo no se había visto. La sostuvo Giroroo hasta el final, él solo, perdiendo.\n\nSus diez padres no han acudido al velatorio. Fue justo eso lo que la mató.\n\nNo se admiten flores ni invitaciones a partida."
+  }
+ ],
+ "columna": {
+  "titulo": "Ninguno de los dos estaba roto",
+  "autor": "El Nexo azul",
+  "cuerpo": [
+   "Soy el Nexo azul. Tengo un hermano, el rojo, que vive en la otra punta del mapa. El oficio de la familia es sencillo: al final de cada partida, uno de los dos revienta. Por eso no hemos cenado juntos en la vida. Siempre hay uno hecho pedazos y otro recibiendo felicitaciones por no haberse movido.",
+   "Trabajar para este grupo es duro, y no por las explosiones. Es por las vistas. Los nexos estamos al lado de la fuente y vemos salir a los que resucitan. A grangalax le conocemos de espaldas. Entre mi hermano y yo le hemos visto salir más de mil ochocientas veces desde octubre, siempre con prisa y siempre hacia el mismo sitio.",
+   "Ayer no salió nadie. A las nueve de la noche hice una cosa que no había hecho nunca: crucé el mapa. Vi el río. Vi la baldosa que tiene acordonada la Comisaría, con sus siluetas de tiza. Es más pequeña de lo que se cuenta. Se puede rodear.",
+   "Llegué a la otra base y allí estaba mi hermano, entero. Yo también. No sabíamos de qué hablar.",
+   "Cenamos. Los súbditos hicieron cola para el turrón, en fila, por costumbre. Ya con el licor, le pregunté quién le daba más miedo: los que vienen a romperle o los que le defienden.",
+   "Se rió mucho. Los dos hemos tenido a Fr4nux de tirador."
+  ]
+ },
+ "gaceta": {
+  "titular": "¡BARBANEGRA YA ES NUESTRO Y PLUMANEGRA SE ENTERA EN EL QUIOSCO!",
+  "cuerpo": "EXCLUSIVA de las SEIS de la mañana, una hora antes de que ocurriera. El contable más temido de la Lonja FICHA por esta casa. ¿Y por qué lo pierde el Rincón? ¡Por una corona al día! ¡UNA! En Noxus se la pagaremos encantados por cada edición. El contrato tiene cuatro páginas. Hemos firmado la primera, que es la importante. Las otras ya las leerá alguien.\n\nY OTRA COSA: el Rincón se burla de diez jugadores por quedarse a cero. ¡CERO DERROTAS! ¡CERO MUERTES! Lo llaman no jugar. Aquí lo llamamos DEFENSA PERFECTA. La suscripción prometida a quien entrara en cola queda desierta. Enhorabuena a los diez: os habéis librado.",
+  "firma": "Valeria Puñoférreo"
+ },
+ "frase": "Diez personas siguieron anoche el consejo que llevan años dándoles sus compañeros de equipo.",
+ "horoscopo": [
+  {
+   "signo": "Top",
+   "texto": "Ayer no perdiste la calle. Tampoco la pisaste. Llevabas meses buscando la manera de que Darius no te matara y resulta que era cenar."
+  },
+  {
+   "signo": "Jungla",
+   "texto": "Un día entero sin que nadie te pida ayuda ni te culpe de no haber ido. Así vive la gente. Hoy, al minuto tres, volverás a tener la culpa de lo de arriba."
+  },
+  {
+   "signo": "Mid",
+   "texto": "Cero muertes en veinticuatro horas: tu mejor marca, y sin comprar el reloj. Hoy volverás a tener rival. Suele ser ahí donde se te tuerce."
+  },
+  {
+   "signo": "Tirador",
+   "texto": "Ayer hiciste el mismo daño que cualquier otro jueves. La diferencia es que no cobraste el oro."
+  },
+  {
+   "signo": "Soporte",
+   "texto": "No pusiste ni un guardián en todo el día y tu tirador no se dio cuenta. Los días que los pones tampoco, pero ayer te ahorraste morir poniéndolos."
+  }
+ ],
+ "jurado": {
+  "pregunta": "¿Quién será el primero en volver a jugar?",
+  "opciones": [
+   "Giroroo, antes de desayunar",
+   "grangalax, con la cuenta que sea",
+   "Saiko, y ya no para",
+   "Nadie: otro día limpio"
+  ],
+  "juicio": false
+ },
+ "manana": [
+  {
+   "texto": "¿Quién romperá la tregua, y ganará o perderá la primera partida después de Nochebuena?"
+  },
+  {
+   "texto": "¿Leerá Valeria Puñoférreo la página cuatro del contrato antes de pagarle a Barbanegra la primera corona?"
+  }
+ ],
+ "promesas": [
+  {
+   "n": 1,
+   "texto": "Ni una, en ninguna de las dieciocho cuentas que vigila este periódico. Se comprobó dos veces, porque la primera nadie se lo creyó. El director ya no paga."
+  },
+  {
+   "n": 2,
+   "texto": "Los cinco siguen ahí, y la división también. Giroroo ni los defendió ni los perdió: los dejó quietos, una técnica que no le conocíamos."
+  }
+ ],
+ "especial": {
+  "antetitulo": "EDICIÓN ESPECIAL · NOCHEBUENA",
+  "titulo": "Diez jugadores, cero partidas",
+  "subtitulo": "El grupo entero libra a la vez por primera vez desde que existe el periódico. Se borra una deuda, se vacía una acera y un forense le abre la barriga a un langostino.",
+  "tema": "verde"
+ },
+ "canon": {
+  "hilos": [
+   {
+    "id": "la-clausula-de-la-corona",
+    "accion": "cerrar",
+    "resumen": "En Nochebuena no juega nadie del grupo, por primera vez en 75 ediciones: se cumple la cuarta página del acta, la deuda se borra y Barbanegra deja la acera con 74 coronas. A las siete y cuarto, ya libre, el director está en la imprenta haciendo el periódico por gusto."
+   },
+   {
+    "id": "la-guerra-de-los-periodicos",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "La Gaceta publica a las seis, una hora antes de que ocurriera, que ficha a Barbanegra. Valeria le pagará una corona por edición y ha firmado un contrato de cuatro páginas del que solo ha leído la primera."
+   },
+   {
+    "id": "las-dos-frecuencias",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "Perfil de RDV Canyon: las dos cuentas han estado en partida a la vez al menos siete veces. La que lleva el nombre de Saiko está en Esmeralda II; la principal de Saiko, en Esmeralda III.",
+    "protagonistas": [
+     "rdv-canyon",
+     "saiko"
+    ]
+   },
+   {
+    "id": "el-bar-n-le-debe-una-a-teemo",
+    "accion": "avanzar",
+    "estado": "abierto",
+    "resumen": "El Teemo pone dos platos en Nochebuena para grangalax, que no juega. Las setas se quedan puestas y la partida de soporte sigue sin fecha.",
+    "protagonistas": [
+     "grangalax"
+    ]
+   }
+  ],
+  "personajes": {
+   "rdv-canyon": {
+    "apodo": "el Saiko de Esmeralda II",
+    "arco": {
+     "tipo": "villano",
+     "texto": "Muere con el nombre de Saiko y cobra con la cuenta del reto; la copia está una división por encima de la principal del original."
+    }
+   }
+  },
+  "elenco": [
+   {
+    "nombre": "Don Evaristo Plumanegra",
+    "estado": "Libre de la deuda desde Nochebuena; sigue sacando el periódico y ya no puede decir que le obligan"
+   },
+   {
+    "nombre": "Barbanegra el Contable",
+    "estado": "Ha dejado la acera con 74 coronas y ficha por La Gaceta de Noxus, a corona por edición y con el mismo contrato de cuatro páginas"
+   },
+   {
+    "nombre": "Valeria Puñoférreo",
+    "estado": "Ha firmado el contrato de Barbanegra sin leer las páginas dos, tres y cuatro"
+   },
+   {
+    "nombre": "Doctor Ezequiel Humoverde",
+    "estado": "Pasó Nochebuena sin un solo cadáver y le hizo la autopsia a un langostino"
+   },
+   {
+    "nombre": "Hermano Venda",
+    "estado": "Se cumplió su deseo, un día sin que nadie muriera más de cinco veces, cuando ya trabajaba en la Gaceta"
+   },
+   {
+    "nombre": "Madame Niebla",
+    "estado": "Acertó que los junglas jugarían «seis partidas o ninguna» y exige una placa"
+   },
+   {
+    "nombre": "Un Teemo de Guardia",
+    "estado": "Puso dos platos en Nochebuena; grangalax no apareció y las setas siguen puestas"
+   }
+  ],
+  "costumbres": [
+   "En Nochebuena no juega nadie: en 2026 fue el primer día sin partidas desde que existe el periódico."
+  ],
+  "chistes": [],
+  "sindicato": []
+ },
+ "tarjetas": [
+  {
+   "id": "partidas-al-dia",
+   "tipo": "tabla",
+   "titulo": "¿Quién va al día?",
+   "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+   "sugerencia": 4,
+   "datos": {
+    "columnas": [
+     "Jugador",
+     "Jugadas",
+     "Frente a 104",
+     "Mínimo de 50",
+     "5 en los últimos 5 días"
+    ],
+    "filas": [
+     [
+      "Saiko",
+      "162",
+      "+58",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Fr4nux",
+      "110",
+      "+6",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "grangalax",
+      "106",
+      "+2",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "Dierophant",
+      "104",
+      "0",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Wôlf",
+      "104",
+      "0",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Giroroo",
+      "104",
+      "0",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "GSJoseador",
+      "102",
+      "−2",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "iPredatoRz",
+      "96",
+      "−8",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "TheTrevur",
+      "86",
+      "−18",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "RDV Canyon",
+      "81",
+      "−23",
+      "Cumplido",
+      "Cumplido"
+     ]
+    ]
+   },
+   "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero."
+  }
+ ],
+ "sugerencias_tablon": [],
+ "eventos_usados": [],
+ "propuestas_descartadas": [],
+ "replicas_descartadas": [],
+ "estilo": {
+  "pautas_nuevas": [],
+  "pautas_retiradas": []
+ },
+ "firma": "Claude"
+}

@@ -1124,6 +1124,10 @@
         {
           "fecha": "2026-12-23",
           "texto": "el turista del bufé"
+        },
+        {
+          "fecha": "2026-12-25",
+          "texto": "el Saiko de Esmeralda II"
         }
       ],
       "rasgos": [
@@ -1191,6 +1195,11 @@
           "tipo": "ascenso",
           "texto": "Catorce partidas el último día, ocho derrotas y tercer puesto del reto.",
           "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "villano",
+          "texto": "Muere con el nombre de Saiko y cobra con la cuenta del reto; la copia está una división por encima de la principal del original.",
+          "fecha": "2026-12-25"
         }
       ]
     },
@@ -1691,6 +1700,11 @@
           "fecha": "2026-12-24",
           "campo": "estado",
           "texto": "Ha perdido la señal de un velero por un Aphelios que murió diecinueve veces y ganó"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Pasó Nochebuena sin un solo cadáver y le hizo la autopsia a un langostino"
         }
       ]
     },
@@ -1854,6 +1868,11 @@
           "fecha": "2026-12-24",
           "campo": "estado",
           "texto": "Sigue en la acera y sigue cobrando; si un día no juega nadie, tiene que irse"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Ha dejado la acera con 74 coronas y ficha por La Gaceta de Noxus, a corona por edición y con el mismo contrato de cuatro páginas"
         }
       ]
     },
@@ -1892,6 +1911,11 @@
           "fecha": "2026-12-11",
           "campo": "estado",
           "texto": "Asegura que vio venir el robo del expediente; no consta por escrito"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Acertó que los junglas jugarían «seis partidas o ninguna» y exige una placa"
         }
       ]
     },
@@ -1944,6 +1968,11 @@
           "fecha": "2026-11-14",
           "campo": "estado",
           "texto": "Ya escribe en La Gaceta de Noxus con la lámpara del Faro; firmó la exclusiva de la firma del director"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Se cumplió su deseo, un día sin que nadie muriera más de cinco veces, cuando ya trabajaba en la Gaceta"
         }
       ]
     },
@@ -2143,6 +2172,11 @@
           "fecha": "2026-12-24",
           "campo": "estado",
           "texto": "A un solo día sin partidas de librarse de su deuda; ha felicitado la Nochebuena a los diez con un «Descansen»"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Libre de la deuda desde Nochebuena; sigue sacando el periódico y ya no puede decir que le obligan"
         }
       ]
     },
@@ -2240,6 +2274,11 @@
           "fecha": "2026-12-24",
           "campo": "estado",
           "texto": "Ha publicado la cuarta página del acta y regala una suscripción a quien juegue en Nochebuena"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Ha firmado el contrato de Barbanegra sin leer las páginas dos, tres y cuatro"
         }
       ]
     },
@@ -2369,6 +2408,11 @@
           "fecha": "2026-12-23",
           "campo": "estado",
           "texto": "Ya tiene nombre definitivo en las setas: grangalax. Falta poner fecha a la partida"
+        },
+        {
+          "fecha": "2026-12-25",
+          "campo": "estado",
+          "texto": "Puso dos platos en Nochebuena; grangalax no apareció y las setas siguen puestas"
         }
       ]
     },
@@ -3805,6 +3849,13 @@
           "fecha": "2026-12-24",
           "resumen": "La Gaceta cumple su amenaza y publica la cuarta página del acta antes que el Rincón. Valeria regala una suscripción al primero del grupo que juegue en Nochebuena, para que Plumanegra siga pagando.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-25",
+          "resumen": "La Gaceta publica a las seis, una hora antes de que ocurriera, que ficha a Barbanegra. Valeria le pagará una corona por edición y ha firmado un contrato de cuatro páginas del que solo ha leído la primera.",
+          "titulares": [
+            "«No se ponen de acuerdo ni para un dragón»"
+          ]
         }
       ],
       "estados": [
@@ -3906,6 +3957,10 @@
         },
         {
           "fecha": "2026-12-24",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-25",
           "estado": "escalando"
         }
       ]
@@ -6094,7 +6149,8 @@
       "titulo": "Las dos frecuencias de Radio Zaun",
       "abierto": "2026-12-10",
       "protagonistas": [
-        "rdv-canyon"
+        "rdv-canyon",
+        "saiko"
       ],
       "reparto": [],
       "resumen": "RDV Canyon juega diez Blitzcrank en la cuenta que no compite (5–5, 81 muertes) mientras gana tres seguidas en el reto y cumple el mínimo con 52 partidas; al menos dos de esas victorias coinciden en el reloj con partidas del Blitzcrank.",
@@ -6105,6 +6161,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-25",
           "estado": "escalando"
         }
       ],
@@ -6128,6 +6188,13 @@
           "resumen": "Sylas a mediodía y Blitzcrank a las once de la noche (sesenta y un guardianes, once muertes): cinco derrotas seguidas en dos días, ninguna en la cuenta del reto.",
           "titulares": [
             "Lo vio todo"
+          ]
+        },
+        {
+          "fecha": "2026-12-25",
+          "resumen": "Perfil de RDV Canyon: las dos cuentas han estado en partida a la vez al menos siete veces. La que lleva el nombre de Saiko está en Esmeralda II; la principal de Saiko, en Esmeralda III.",
+          "titulares": [
+            "Cobra como RDV Canyon y muere como Saiko"
           ]
         }
       ]
@@ -6283,6 +6350,10 @@
         {
           "fecha": "2026-12-24",
           "estado": "desenlace"
+        },
+        {
+          "fecha": "2026-12-25",
+          "estado": "cerrado"
         }
       ],
       "capitulos": [
@@ -6306,6 +6377,13 @@
           "titulares": [
             "Al director le sobró un jugador para ser libre"
           ]
+        },
+        {
+          "fecha": "2026-12-25",
+          "resumen": "En Nochebuena no juega nadie del grupo, por primera vez en 75 ediciones: se cumple la cuarta página del acta, la deuda se borra y Barbanegra deja la acera con 74 coronas. A las siete y cuarto, ya libre, el director está en la imprenta haciendo el periódico por gusto.",
+          "titulares": [
+            "No jugó nadie"
+          ]
         }
       ]
     },
@@ -6326,6 +6404,10 @@
         {
           "fecha": "2026-12-24",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-25",
+          "estado": "abierto"
         }
       ],
       "capitulos": [
@@ -6338,6 +6420,13 @@
           "fecha": "2026-12-24",
           "resumen": "El Teemo pone un anuncio por palabras buscando fecha para la partida de soporte que le debe grangalax. Sin respuesta: grangalax no jugó el miércoles.",
           "titulares": []
+        },
+        {
+          "fecha": "2026-12-25",
+          "resumen": "El Teemo pone dos platos en Nochebuena para grangalax, que no juega. Las setas se quedan puestas y la partida de soporte sigue sin fecha.",
+          "titulares": [
+            "El Teemo puso dos platos"
+          ]
         }
       ]
     }
@@ -6526,6 +6615,10 @@
     {
       "fecha": "2026-12-22",
       "texto": "Los lunes Giroroo abre la SoloQ a las siete y veinte de la mañana y antes del mediodía ya ha terminado."
+    },
+    {
+      "fecha": "2026-12-25",
+      "texto": "En Nochebuena no juega nadie: en 2026 fue el primer día sin partidas desde que existe el periódico."
     }
   ],
   "chistes": [
