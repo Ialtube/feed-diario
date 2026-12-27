@@ -1,0 +1,367 @@
+{
+ "piezas": [
+  {
+   "angulo": "a1",
+   "peso": "grande",
+   "portada": true,
+   "formato": "crónica",
+   "hilo": "carry-not-found",
+   "seccion": "SUCESOS",
+   "headline": "Fr4nux se trae a Orianna a casa y la mata veintitrés veces",
+   "subtitulo": "La eligió tres veces seguidas. Solo ganó la partida en la que se cansó de morirse antes de que acabara.",
+   "body": "Orianna es una chica de relojería que pelea a distancia: manda una bola por delante y ella se queda detrás, a salvo. Fr4nux, tirador de oficio, ganó con ella la última noche del reto y creyó que se conocían. El sábado la estrenó en su cuenta de siempre y le enseñó lo que hay delante de la bola.\n\nA las dos y veinticuatro de la tarde tardó minuto y medio en regalarle la primera sangre a una Zoe. Antes del minuto cinco ya había caído tres veces. Murió cinco en total, cuatro en el mismo sitio, y su equipo se rindió a los quince minutos. Lo peor es que era el mejor de los suyos: de los siete asesinatos que hicieron entre todos, cuatro llevaban su firma. Así estaba el resto.\n\nOtro habría cambiado de campeón. Fr4nux volvió a elegirla.\n\nLa segunda Orianna también entregó la primera sangre, esta vez a un Master Yi que solo pasaba por allí. Llevaba nueve muertes cuando aún no se habían cumplido diecinueve minutos. Y entonces dejó de morirse. Nadie sabe por qué. Estuvo catorce minutos vivo, sin estorbar, mientras una Miss Fortune y una Senna hacían el trabajo. Ganaron. Hasta su soporte pegó más que él, y es la única victoria que se llevó a casa.\n\nLa lección era clara y a las seis de la tarde ya se le había olvidado. Enfrente había una Ahri que acabó con catorce asesinatos y casi cuatro mil de oro más que él. Fr4nux firmó un triple, la jugada del día, y volvió a morir nueve veces. En treinta y cinco minutos no le hizo ni un rasguño a una torre.\n\nLa última muerte llegó con la partida ya acabándose. Por si alguien pensaba que esta vez sí.",
+   "campeon": "Orianna",
+   "meme_arriba": "No puedo sentir dolor",
+   "meme_abajo": "Menos mal",
+   "pie": "Orianna, el sábado, esperando a que Fr4nux vuelva a encontrar el mismo sitio."
+  },
+  {
+   "angulo": "a25",
+   "peso": "grande",
+   "formato": "reportaje",
+   "hilo": "la-ley-de-las-piedras",
+   "seccion": "CIENCIA",
+   "player": "giroroo",
+   "headline": "Giroroo gana cuando pega a cosas que no tienen teclado",
+   "subtitulo": "El jueves publicamos que daba igual lo que hiciera en la jungla. Rectificamos: llevábamos meses mirando a quién pegaba, y era a quién no.",
+   "body": "En la Grieta hay dos clases de víctimas. Están las personas, que esquivan, contestan y a veces te matan ellas. Y están las torres, los dragones y el Barón, que esperan en su sitio a que llegues. La Academia de Piltover ha separado las dos cosas en las partidas de jungla de Giroroo, con sus cuentas de siempre, y ahora entiende el otoño entero.\n\nCuando a las segundas les hace más de treinta mil de daño, gana cuarenta y seis de cincuenta y siete. Cuando no llega a doce mil y la partida pasa del cuarto de hora, el recuento también es fácil. Lo ha hecho veintinueve veces. No ha ganado ninguna.\n\nEl sábado repitió el experimento durante doce horas, por si quedaban dudas.\n\nCon Wukong se llevó las larvas, el Heraldo, dos dragones y el Barón: todo lo que respira en el mapa y no cobra LP. En las peleas solo pegó menos que él la Janna de su equipo, que se dedica a soplar. Ganó. Pasada la medianoche, con Jarvan IV, una Elise le sacó dos mil de oro y acabó con doce asesinatos. Ella mataba gente y él mataba bichos. Ganó.\n\nEntre medias se acordó de que había gente. Con Shyvana fue el que más daño hizo de su equipo, la única vez en todo el día, y se rindieron a los veinticuatro minutos. Con Rek'Sai, casi a las once de la noche, terminó con cero de daño a objetivos. Ni una torre, ni una escama. El Barón Nashor preguntó si había hecho algo que le molestara.\n\nLa Academia admite que existe una explicación menos halagadora: los dragones se matan cuando ya vas ganando, y quizá Giroroo no gana por llevárselos, sino que se los lleva porque otros ya le han ganado la partida. Se ha votado no decírselo.\n\nLa recomendación final ocupa una línea. Si puede escribir en el chat, no le pegues.",
+   "meme": {
+    "plantilla": "exit",
+    "lineas": [
+     "Un rival a un solo golpe",
+     "Un dragón",
+     "Giroroo, si quiere ganar"
+    ]
+   },
+   "pie": "Academia de Piltover: representación del único camino conocido hacia la victoria."
+  },
+  {
+   "angulo": "a7",
+   "peso": "mediana",
+   "formato": "comunicado oficial",
+   "seccion": "POLÍTICA",
+   "headline": "Jarvan IV retira la denuncia, la vuelve a poner y la retira",
+   "body": "La Corte de Demacia informa sobre la denuncia que Su Alteza Jarvan IV puso esta semana en el Sindicato contra Giroroo, por usarle de adorno.\n\n12:40. Su Alteza retira la denuncia. Ha terminado con nueve asesinatos y ninguna muerte y entiende que todo fue un malentendido. El jungla rival era un Teemo que cayó diez veces. Su Alteza no ve qué importancia puede tener eso.\n\n13:20. Su Alteza vuelve a presentar la denuncia. Giroroo le ha sacado otra vez, sin preguntar, y ha muerto ocho veces, cuatro en el mismo sitio. Ruega que conste que el sitio no lo eligió él.\n\n13:23. Giroroo ha elegido a Rek'Sai. Su Alteza le desea suerte a la señora y se retira a descansar.\n\n00:40. Su Alteza ha sido despertado para una última partida. Ha ganado. Entre su Yone y su Locke mataron a treinta y siete mientras él, a petición de Giroroo, miraba de cerca un dragón. Retira la denuncia. Pide que no la tiren.\n\nLa Corte la guarda en el cajón de arriba.",
+   "campeon": "Jarvan IV",
+   "pie": "Su Alteza, entre la primera retirada y la segunda denuncia."
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "entrevista",
+   "hilo": "el-bar-n-le-debe-una-a-teemo",
+   "seccion": "SOCIEDAD",
+   "player": "giroroo",
+   "entrevistado": "Teemo",
+   "headline": "«El castigo dice con Teemo. No dice quién lo lleva»",
+   "body": "Giroroo acabó penúltimo el reto del grupo y se libró por un puesto del castigo: jugar con Teemo de soporte, que le tocó a grangalax. El sábado, a las once menos diez de la noche, le salió un Teemo en su equipo. Atiende a este periódico desde un arbusto.\n\n—¿Por qué va usted a la calle de arriba?\n—Estoy de prácticas. El titular está esperando a grangalax y no puede moverse de las setas. Yo cubro las sustituciones.\n—Empezó matando a Cassiopeia antes del minuto dos.\n—Ahí tenía que haberme ido.\n—Se quedó y murió trece veces.\n—Los dos trabajamos con veneno. Ella traía más.\n—Cero asistencias.\n—No me gusta meterme en las cosas de los demás.\n—¿Sabía que su jungla se había librado de usted por un puesto?\n—Por eso acepté el turno.\n—Giroroo ya se había cruzado con otro Teemo a mediodía. Le ganó.\n—Mi primo, el de la jungla. En casa no hablamos de la jungla.\n—¿Algún mensaje para grangalax?\n—Que no se ha vuelto a conectar desde que le toca. Que venga cuando quiera. Las setas caducan, pero las vamos cambiando.",
+   "campeon": "Teemo",
+   "pie": "El suplente, al terminar el turno. Giroroo perdió."
+  },
+  {
+   "angulo": null,
+   "peso": "mediana",
+   "formato": "noticia",
+   "hilo": "la-guerra-de-los-periodicos",
+   "seccion": "ECONOMÍA",
+   "headline": "Valeria Puñoférreo lee por fin lo que firmó",
+   "body": "La directora de La Gaceta nos quitó en Navidad a Barbanegra el Contable, que llevaba desde octubre cobrándole a nuestro director una corona por edición. Valeria firmó el mismo contrato de cuatro páginas sin pasar de la primera. Este sábado pasó.\n\nLa tercera dice que, si le despide, Barbanegra se queda con el periódico. La cuarta, que el trato solo se rompe el día en que no juegue nadie del grupo. Don Evaristo Plumanegra conocía las dos. No avisó. Se lo contó a un cajón y lo cerró riéndose.\n\nValeria hizo cuentas a las nueve de la mañana. Los diez llevaban la semana desganados y era el sábado después de Navidad. A mediodía seguían a cero. Mandó enfriar una botella.\n\nA las doce y catorce entró Giroroo. Salió pasadas las doce y media de la noche.\n\nEn Nochebuena, La Gaceta regalaba una suscripción al primero que jugara, para arruinar a Plumanegra. Anoche ofrecía dos al primero que lo dejara. Barbanegra ya ha puesto la manta en la acera de enfrente.\n\nPlumanegra le ha enviado a Giroroo una cesta de Navidad. La tarjeta solo dice: «No descanses».",
+   "stat": "Página 4",
+   "stat_label": "la que Valeria no leyó antes de firmar"
+  },
+  {
+   "angulo": "a40",
+   "peso": "mediana",
+   "formato": "parte policial",
+   "seccion": "SUCESOS",
+   "player": "saiko",
+   "headline": "Siete desaparecidos desde que se acabó el premio",
+   "body": "Comisaría de Piltover, domingo, 07:15. El comisario Ambrosio Cobretuerca denuncia la desaparición de siete jugadores. No hay partidas suyas desde la madrugada del miércoles, al cerrarse el reto con dinero de por medio.\n\ngrangalax. Visto a las 00:02 de ese día, terminando de perder una Lissandra que ya no contaba. Cobretuerca lleva desde octubre queriendo encerrarle y ahora que no le encuentra no duerme.\n\nRDV Canyon. Visto a las 00:16 con un Nautilus, también perdiendo, también fuera de plazo. Cobró el tercer premio. GSJoseador y TheTrevur, los otros dos. El móvil parece claro.\n\nSaiko. Nadie jugó más que él en el reto. Los agentes encontraron su silla vacía y tardaron en identificarla: nunca le habían visto el respaldo.\n\nWôlf. Quería llegar a Aspirante. Le faltan 498 puntos y no consta que haya salido a buscarlos.\n\nDierophant. No se le abre ficha. Esto lo hace siempre.\n\nA las nueve, una patrulla localizó a los siete. Estaban bien, sin signos de Blitzcrank. Ninguno preguntó cómo iba la cola.\n\nCaso cerrado. Se ruega a quien vea a Giroroo que le indique la salida.",
+   "stat": "7 de 10",
+   "stat_label": "sin una partida desde que se cerró el reto"
+  },
+  {
+   "angulo": "a33",
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "EL FARO DE LA ESPERANZA",
+   "headline": "Giroroo ficha a la que le atracó",
+   "body": "El miércoles una Gwen rival le sacó cincuenta súbditos a Giroroo en su propia jungla. El sábado la sacó él y ganó: nueve asesinatos, tres a solas, un Barón y más súbditos que en ninguna de sus otras ocho partidas. El becario Tobías Candil fue a celebrarlo con una vela de las caras. Luego miró el daño y vio que era el más bajo del equipo, soporte incluida. Ha puesto una de cumpleaños."
+  },
+  {
+   "angulo": null,
+   "player": "fr4nux",
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "ECONOMÍA",
+   "headline": "A Fr4nux ya no le queda nada que perder, salvo la división",
+   "body": "Fr4nux empezó el sábado con cinco puntos en Platino IV. Tres partidas después tiene cero. La Lonja de Aguasturbias agradece el número redondo, que ahorra tinta. Debajo está Oro, y entre Oro y él ya no hay ni una moneda. En su marcador constan 307 victorias y 300 derrotas. Seiscientas partidas para sacarle siete de ventaja a no haber empezado."
+  },
+  {
+   "angulo": "a32",
+   "peso": "breve",
+   "formato": "breve",
+   "seccion": "SOCIEDAD",
+   "headline": "Zac aguanta veintinueve minutos y se muere en el treinta",
+   "body": "Zac es un moco de Zaun que, si lo matan, se recompone. A las once y media de la noche, con Giroroo, no le hizo falta: pasó casi toda la partida entero, se llevó dos dragones y no cayó ni una vez. En el último minuto vio que el nexo no se salvaba y se dejó morir al lado. No se recompuso. Hay derrotas que uno prefiere que se las cuenten."
+  }
+ ],
+ "columna": {
+  "titulo": "Yo no tengo ni un arañazo",
+  "autor": "La Bola de Orianna",
+  "cuerpo": [
+   "Soy la bola. La gente cree que soy la mascota. Soy el arma, el escudo y la única razón por la que Orianna puede dedicarse a esto con ese vestido.",
+   "El oficio es fácil de explicar. Ella señala un sitio, yo voy. Si hay alguien, le hago daño. Si vuelve cabreado, me encuentra a mí, que soy de metal y no puedo morirme. Mientras tanto ella está lejos. Todo el invento consiste en eso: que vaya yo para que no tenga que ir nadie.",
+   "El sábado me tocó con Fr4nux. Me mandó por delante, como es debido. Y detrás vino él, a ver qué tal me iba.",
+   "La primera vez pensé que se había equivocado de tecla. A la cuarta, en el mismo sitio, ya le reconocí los pasos. Quise avisarle, pero no tengo boca. Tampoco tengo ojos, y aun así vi más que él: en la segunda partida puso un guardián en treinta y tres minutos. Uno. Espero que esté bien.",
+   "Reconozco que hubo un momento, por la tarde. Tres muertos seguidos y él de pie, yo delante y él detrás. Pensé: ya está, lo ha entendido. Antes de que acabara la partida ya había vuelto a venir a verme.",
+   "Me dicen que hoy puede volver a elegirnos. Yo iré donde me manden. Llevo tres partidas, veintitrés entierros y ni un arañazo. Estuve todo el rato donde tenía que haber estado él, pero al revés."
+  ]
+ },
+ "gaceta": {
+  "titular": "¡FR4NUX MATA MÁS QUE EL RESTO DE SU EQUIPO JUNTO Y EL RINCÓN LE CUENTA LAS MUERTES!",
+  "cuerpo": "CUATRO de SIETE. Esos asesinatos hizo Fr4nux en su primera partida con Orianna. Los otros cuatro valientes se repartieron TRES. ¿Y quién sale en portada como un delincuente? ¡ÉL! Dicen que cayó cuatro veces en el mismo sitio. En Noxus a eso lo llamamos DEFENDER UNA POSICIÓN. Aquí le habríamos puesto una estatua, justo ahí, para que la próxima vez tropiece ella.\n\nY OTRA COSA. Esta casa, que siempre ha velado por el jugador, recomienda DESCANSO. Hoy mismo. Los diez. Sobre todo GIROROO: nueve partidas en un sábado no se las pide nadie. Hay series. Hay parques. Este consejo no responde a NINGÚN motivo contractual y quien lea la página cuatro es un cotilla.",
+  "firma": "Valeria Puñoférreo"
+ },
+ "frase": "Morir en el mismo sitio cinco veces no es mala suerte. Es un domicilio.",
+ "tiempo": [
+  {
+   "jugador": "fr4nux",
+   "texto": "Chubascos en el carril central desde antes del minuto dos, siempre sobre la misma baldosa. No hace falta paraguas. Hace falta ponerse un metro más atrás, pero eso ya se le dijo ayer."
+  },
+  {
+   "jugador": "giroroo",
+   "texto": "Despejado hasta la una menos veinte del mediodía, hora a la que decidirá jugar otra. Por la noche soplarán dragones: si va hacia ellos, sale el sol. Si ve a una persona, que la salude y siga andando."
+  }
+ ],
+ "horoscopo": [
+  {
+   "signo": "Top",
+   "texto": "El sábado un Teemo subió a tu calle, dio la primera sangre y luego murió trece veces. Quédate con la estructura: lo bueno te va a pasar antes del minuto dos. Aprovéchalo y no hagas planes para después."
+  },
+  {
+   "signo": "Jungla",
+   "texto": "Te van a pedir ayuda por arriba, por abajo y por el centro. Hay un dragón solo que no ha pedido nada. Ve con él. Te insultarán igual, pero ganando."
+  },
+  {
+   "signo": "Mid",
+   "texto": "Tu campeón pega desde lejos. Es la única pista que te va a dar el juego y llevas tres partidas acercándote a leerla mejor."
+  },
+  {
+   "signo": "Tirador",
+   "texto": "Una Miss Fortune mató a diecisiete y ganó. Un Smolder mató a diecisiete y perdió. Los dos llevaban a Fr4nux en el centro. No mires tu inventario: mira quién va al centro."
+  },
+  {
+   "signo": "Soporte",
+   "texto": "Una Janna ganó el sábado con quince asistencias, sin matar a nadie y sin que nadie le diera las gracias. Queda dicho aquí, en un horóscopo. Es lo máximo a lo que puedes aspirar."
+  }
+ ],
+ "jurado": {
+  "pregunta": "¿Qué tiene que hacer Fr4nux con Orianna?",
+  "opciones": [
+   "Jubilarla ya, con honores",
+   "Otra más: ya conoce el sitio",
+   "Volver a tirador y que lo sufra otro",
+   "Quedarse la bola y soltar a la chica"
+  ],
+  "juicio": false
+ },
+ "manana": [
+  {
+   "texto": "Fr4nux está en Platino IV con cero puntos. ¿Caerá a Oro, subirá o se salvará por no jugar?"
+  },
+  {
+   "texto": "¿Ganará Giroroo alguna partida de jungla con menos de doce mil de daño a objetivos? Sería la primera de más de un cuarto de hora."
+  },
+  {
+   "texto": "¿Volverá alguno de los siete desaparecidos, o le regalarán a Valeria su día sin partidas?"
+  }
+ ],
+ "promesas": [],
+ "especial": null,
+ "canon": {
+  "hilos": [
+   {
+    "id": "carry-not-found",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "Fr4nux deja la calle de abajo y juega tres Oriannas seguidas en el centro de su cuenta principal, tras ganar una en el reto: 1–2, 23 muertes, dos primeras sangres entregadas. Se queda en Platino IV con 0 LP, al borde de Oro.",
+    "protagonistas": [
+     "fr4nux"
+    ]
+   },
+   {
+    "accion": "abrir",
+    "titulo": "La ley de las piedras",
+    "resumen": "La Academia de Piltover descubre que Giroroo, en la jungla, gana 46 de 57 cuando pasa de 30.000 de daño a objetivos y 0 de 29 cuando no llega a 12.000 en partidas de más de quince minutos (cuentas de siempre, sin el reto).",
+    "protagonistas": [
+     "giroroo"
+    ]
+   },
+   {
+    "id": "el-bar-n-le-debe-una-a-teemo",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "grangalax no juega desde que le toca el castigo. Giroroo, que se libró por un puesto, recibe un Teemo suplente en su equipo (3/13/0) y pierde; a mediodía había ganado a otro.",
+    "protagonistas": [
+     "grangalax",
+     "giroroo"
+    ]
+   },
+   {
+    "id": "la-guerra-de-los-periodicos",
+    "accion": "avanzar",
+    "estado": "escalando",
+    "resumen": "Valeria lee las páginas tres y cuatro del contrato: no puede despedir a Barbanegra y solo se libra el día en que no juegue nadie. Giroroo juega nueve el sábado; La Gaceta empieza a pedir a los diez que descansen y Plumanegra le manda una cesta a Giroroo."
+   }
+  ],
+  "personajes": {
+   "fr4nux": {
+    "apodo": "el que iba detrás de la bola",
+    "maldicion": "Orianna: 1–2 en su primera tarde en la cuenta principal, con veintitrés muertes",
+    "arco": {
+     "tipo": "caída",
+     "texto": "Cambia de rol después del reto y se queda a cero puntos en Platino IV: la siguiente derrota puede mandarle a Oro."
+    }
+   },
+   "giroroo": {
+    "apodo": "el amigo de los dragones",
+    "arco": {
+     "tipo": "redención",
+     "texto": "Nueve partidas en un sábado, 5–4, con seis campeones y ningún Kayn; gana las cinco en que se dedica a los objetivos."
+    }
+   }
+  },
+  "elenco": [
+   {
+    "nombre": "Valeria Puñoférreo",
+    "estado": "Atada al contrato de Barbanegra; necesita un día sin partidas del grupo y hace campaña para que descansen"
+   },
+   {
+    "nombre": "Barbanegra el Contable",
+    "estado": "Duerme en la acera de La Gaceta y cobra una corona por edición"
+   },
+   {
+    "nombre": "Don Evaristo Plumanegra",
+    "estado": "Sabía lo que decía el contrato y no avisó; le manda cestas a Giroroo para que siga jugando"
+   },
+   {
+    "nombre": "Comisario Ambrosio Cobretuerca",
+    "estado": "Dio por desaparecidos a siete jugadores que simplemente habían dejado de jugar; echa de menos a grangalax"
+   },
+   {
+    "nombre": "Un Teemo de Guardia",
+    "estado": "Sigue esperando a grangalax junto a las setas; ha puesto a un suplente para cubrir los turnos"
+   }
+  ],
+  "costumbres": [],
+  "chistes": [],
+  "sindicato": [
+   {
+    "campeon": "Orianna",
+    "jugador": "fr4nux",
+    "motivo": "Tres partidas seguidas y veintitrés muertes yendo detrás de su propia bola; dos veces entregó la primera sangre antes del minuto dos"
+   }
+  ]
+ },
+ "tarjetas": [
+  {
+   "id": "partidas-al-dia",
+   "tipo": "tabla",
+   "titulo": "¿Quién va al día?",
+   "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+   "sugerencia": 4,
+   "datos": {
+    "columnas": [
+     "Jugador",
+     "Jugadas",
+     "Frente a 104",
+     "Mínimo de 50",
+     "5 en los últimos 5 días"
+    ],
+    "filas": [
+     [
+      "Saiko",
+      "162",
+      "+58",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Fr4nux",
+      "110",
+      "+6",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "grangalax",
+      "106",
+      "+2",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "Dierophant",
+      "104",
+      "0",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Wôlf",
+      "104",
+      "0",
+      "Cumplido",
+      "No"
+     ],
+     [
+      "Giroroo",
+      "104",
+      "0",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "GSJoseador",
+      "102",
+      "−2",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "iPredatoRz",
+      "96",
+      "−8",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "TheTrevur",
+      "86",
+      "−18",
+      "Cumplido",
+      "Cumplido"
+     ],
+     [
+      "RDV Canyon",
+      "81",
+      "−23",
+      "Cumplido",
+      "Cumplido"
+     ]
+    ]
+   },
+   "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero."
+  }
+ ],
+ "sugerencias_tablon": [],
+ "eventos_usados": [],
+ "propuestas_descartadas": [],
+ "replicas_descartadas": [],
+ "estilo": {
+  "pautas_nuevas": [],
+  "pautas_retiradas": []
+ },
+ "firma": "Claude"
+}

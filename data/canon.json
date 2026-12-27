@@ -527,6 +527,10 @@
         {
           "fecha": "2026-12-11",
           "texto": "el de los nueve puntos"
+        },
+        {
+          "fecha": "2026-12-27",
+          "texto": "el que iba detrás de la bola"
         }
       ],
       "rasgos": [
@@ -553,6 +557,10 @@
         {
           "fecha": "2026-12-22",
           "texto": "Vel'Koz de tirador: 4/9/9 en su estreno, con cuatro de visión"
+        },
+        {
+          "fecha": "2026-12-27",
+          "texto": "Orianna: 1–2 en su primera tarde en la cuenta principal, con veintitrés muertes"
         }
       ],
       "rivales": [
@@ -660,6 +668,11 @@
           "tipo": "caída",
           "texto": "Encuentra el daño y pierde la vida en la misma esquina; en el reto, a un punto de volver a Platino.",
           "fecha": "2026-12-22"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Cambia de rol después del reto y se queda a cero puntos en Platino IV: la siguiente derrota puede mandarle a Oro.",
+          "fecha": "2026-12-27"
         }
       ]
     },
@@ -1255,6 +1268,10 @@
         {
           "fecha": "2026-12-24",
           "texto": "el que compitió solo"
+        },
+        {
+          "fecha": "2026-12-27",
+          "texto": "el amigo de los dragones"
         }
       ],
       "rasgos": [
@@ -1312,6 +1329,11 @@
           "tipo": "decadencia",
           "texto": "Único en jugar el día después del reto: 2–4 y cuarenta y cuatro puntos devueltos en la secundaria que acababa de subir a Esmeralda II.",
           "fecha": "2026-12-24"
+        },
+        {
+          "tipo": "redención",
+          "texto": "Nueve partidas en un sábado, 5–4, con seis campeones y ningún Kayn; gana las cinco en que se dedica a los objetivos.",
+          "fecha": "2026-12-27"
         }
       ]
     },
@@ -1536,6 +1558,11 @@
           "fecha": "2026-11-20",
           "campo": "estado",
           "texto": "La baldosa acordonada ya tiene seis siluetas de tiza; ha pedido más cinta"
+        },
+        {
+          "fecha": "2026-12-27",
+          "campo": "estado",
+          "texto": "Dio por desaparecidos a siete jugadores que simplemente habían dejado de jugar; echa de menos a grangalax"
         }
       ]
     },
@@ -1873,6 +1900,11 @@
           "fecha": "2026-12-25",
           "campo": "estado",
           "texto": "Ha dejado la acera con 74 coronas y ficha por La Gaceta de Noxus, a corona por edición y con el mismo contrato de cuatro páginas"
+        },
+        {
+          "fecha": "2026-12-27",
+          "campo": "estado",
+          "texto": "Duerme en la acera de La Gaceta y cobra una corona por edición"
         }
       ]
     },
@@ -2177,6 +2209,11 @@
           "fecha": "2026-12-25",
           "campo": "estado",
           "texto": "Libre de la deuda desde Nochebuena; sigue sacando el periódico y ya no puede decir que le obligan"
+        },
+        {
+          "fecha": "2026-12-27",
+          "campo": "estado",
+          "texto": "Sabía lo que decía el contrato y no avisó; le manda cestas a Giroroo para que siga jugando"
         }
       ]
     },
@@ -2279,6 +2316,11 @@
           "fecha": "2026-12-25",
           "campo": "estado",
           "texto": "Ha firmado el contrato de Barbanegra sin leer las páginas dos, tres y cuatro"
+        },
+        {
+          "fecha": "2026-12-27",
+          "campo": "estado",
+          "texto": "Atada al contrato de Barbanegra; necesita un día sin partidas del grupo y hace campaña para que descansen"
         }
       ]
     },
@@ -2413,6 +2455,11 @@
           "fecha": "2026-12-25",
           "campo": "estado",
           "texto": "Puso dos platos en Nochebuena; grangalax no apareció y las setas siguen puestas"
+        },
+        {
+          "fecha": "2026-12-27",
+          "campo": "estado",
+          "texto": "Sigue esperando a grangalax junto a las setas; ha puesto a un suplente para cubrir los turnos"
         }
       ]
     },
@@ -2961,6 +3008,10 @@
         {
           "fecha": "2026-12-15",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-27",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3179,6 +3230,13 @@
           "resumen": "Último día del reto: nueve partidas con nueve campeones distintos (4–5), a cero cuatro veces sin bajar; Fr4nux acaba octavo en Esmeralda IV con 38 y objetivo cumplido.",
           "titulares": [
             "Nueve llaves para una puerta"
+          ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "resumen": "Fr4nux deja la calle de abajo y juega tres Oriannas seguidas en el centro de su cuenta principal, tras ganar una en el reto: 1–2, 23 muertes, dos primeras sangres entregadas. Se queda en Platino IV con 0 LP, al borde de Oro.",
+          "titulares": [
+            "Fr4nux se trae a Orianna a casa y la mata veintitrés veces"
           ]
         }
       ]
@@ -3856,6 +3914,13 @@
           "titulares": [
             "«No se ponen de acuerdo ni para un dragón»"
           ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "resumen": "Valeria lee las páginas tres y cuatro del contrato: no puede despedir a Barbanegra y solo se libra el día en que no juegue nadie. Giroroo juega nueve el sábado; La Gaceta empieza a pedir a los diez que descansen y Plumanegra le manda una cesta a Giroroo.",
+          "titulares": [
+            "Valeria Puñoférreo lee por fin lo que firmó"
+          ]
         }
       ],
       "estados": [
@@ -3961,6 +4026,10 @@
         },
         {
           "fecha": "2026-12-25",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-27",
           "estado": "escalando"
         }
       ]
@@ -6392,6 +6461,7 @@
       "titulo": "El Barón le debe una a Teemo",
       "abierto": "2026-12-23",
       "protagonistas": [
+        "giroroo",
         "grangalax"
       ],
       "reparto": [],
@@ -6408,6 +6478,10 @@
         {
           "fecha": "2026-12-25",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-27",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6426,6 +6500,38 @@
           "resumen": "El Teemo pone dos platos en Nochebuena para grangalax, que no juega. Las setas se quedan puestas y la partida de soporte sigue sin fecha.",
           "titulares": [
             "El Teemo puso dos platos"
+          ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "resumen": "grangalax no juega desde que le toca el castigo. Giroroo, que se libró por un puesto, recibe un Teemo suplente en su equipo (3/13/0) y pierde; a mediodía había ganado a otro.",
+          "titulares": [
+            "«El castigo dice con Teemo. No dice quién lo lleva»"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "la-ley-de-las-piedras",
+      "titulo": "La ley de las piedras",
+      "abierto": "2026-12-27",
+      "protagonistas": [
+        "giroroo"
+      ],
+      "reparto": [],
+      "resumen": "La Academia de Piltover descubre que Giroroo, en la jungla, gana 46 de 57 cuando pasa de 30.000 de daño a objetivos y 0 de 29 cuando no llega a 12.000 en partidas de más de quince minutos (cuentas de siempre, sin el reto).",
+      "estados": [
+        {
+          "fecha": "2026-12-27",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-27",
+          "resumen": "La Academia de Piltover descubre que Giroroo, en la jungla, gana 46 de 57 cuando pasa de 30.000 de daño a objetivos y 0 de 29 cuando no llega a 12.000 en partidas de más de quince minutos (cuentas de siempre, sin el reto).",
+          "titulares": [
+            "Giroroo gana cuando pega a cosas que no tienen teclado"
           ]
         }
       ]
@@ -7456,6 +7562,12 @@
       "jugador": "giroroo",
       "motivo": "Dos partidas seguidas para hacer 6.469 y 6.460 de daño: pide saber para qué le hicieron ir a la segunda",
       "fecha": "2026-12-24"
+    },
+    {
+      "campeon": "Orianna",
+      "jugador": "fr4nux",
+      "motivo": "Tres partidas seguidas y veintitrés muertes yendo detrás de su propia bola; dos veces entregó la primera sangre antes del minuto dos",
+      "fecha": "2026-12-27"
     }
   ]
 }
