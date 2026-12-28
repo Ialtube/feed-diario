@@ -233,7 +233,7 @@ var rd=$("#rank-dialog"),rb=$("#rank-cuerpo");
 if(rd&&rb){
   function abrirRanking(t){var sec=$('#rankings [data-premio="'+t.getAttribute("data-premio")+'"]');if(!sec)return;
     rb.innerHTML=sec.innerHTML;if(rd.showModal)rd.showModal();else rd.setAttribute("open","")}
-  $$(".vitrina .tr[data-premio]").forEach(function(t){t.addEventListener("click",function(){abrirRanking(t)});
+  $$(".vitrina .tr[data-premio],.abre-rank[data-premio]").forEach(function(t){t.addEventListener("click",function(){abrirRanking(t)});
     t.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();abrirRanking(t)}})});
   $("#rank-cerrar").addEventListener("click",function(){rd.close()});
   rd.addEventListener("click",function(ev){if(ev.target===rd)rd.close()})}
