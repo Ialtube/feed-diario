@@ -85,7 +85,7 @@ class SugerenciasTest(unittest.TestCase):
         self.assertEqual(soloq.al_dia(31, r, 13 * day + 5)["debe"], -3)              # played ahead: negative
         self.assertEqual(soloq.al_dia(40, r, 29 * day)["esperadas"], 60)             # not capped at the minimum
         self.assertEqual(soloq.al_dia(86, r, 29 * day)["debe"], -26)                 # over the minimum: still shown
-        self.assertEqual(soloq.al_dia(50, r, 40 * day)["dia"], 30)                   # stops at the end of the race
+        self.assertIsNone(soloq.al_dia(50, r, 40 * day))                             # race over: nobody owes or is ahead any more
         self.assertIsNone(soloq.al_dia(0, dict(r, inicio_ms=None), 0))               # not started
 
 

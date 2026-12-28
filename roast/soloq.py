@@ -85,6 +85,14 @@ def fase(r, now_ms):
     return "finalizado" if r["fin_ms"] and now_ms >= r["fin_ms"] else "en_juego"
 
 
+def partidas_oficiales(r):
+    """The games the race allows to each player: ritmo_diario for every day of it (2 × 52 = 104). They are the
+    only ones the official table counts, whenever they are played. None while the race has no end."""
+    if not (r.get("inicio_ms") and r.get("fin_ms") and r.get("ritmo_diario")):
+        return None
+    return r["ritmo_diario"] * -(-(r["fin_ms"] - r["inicio_ms"]) // 86400000)
+
+
 def leer_control(cfg):
     """The admin's latest schedule from the board (table soloq_control, written only through the
     password-checked function soloq_programar), or None."""
@@ -390,8 +398,9 @@ def actualizar(client, datos, r, now_ms=None, known_matches=None, known_puuids=N
         log(f"  {'Nueva cuenta' if puuid else '! No existe en Riot'}: {c['riot_id']} ({c['apodo']})")
         changed = True
 
-    # games count from the starting gun to the end (plus a last pass to catch the final games)
-    playing = bool(r["inicio_ms"]) and r["inicio_ms"] <= now_ms < (r["fin_ms"] or now_ms + 1) + 2 * 3600 * 1000
+    # games are read from the starting gun on, also after the end: the board keeps following the accounts and
+    # whoever still owes official games (partidas_oficiales) may play them late
+    playing = bool(r["inicio_ms"]) and r["inicio_ms"] <= now_ms
     for key, c in activos(datos, r)[0]:
         puuid = c["puuid"]
         if now_ms - c.get("icono_ms", 0) >= ICON_EVERY_MS and hasattr(client, "summoner_by_puuid"):
@@ -467,15 +476,51 @@ def _otp(games, champs, minimum):
             "winrate": w / n}
 
 
-def _row(key, c, h, games_all, r, at_ms, ref_ms):
+LAG_MS = 120000     # the league may be read a couple of minutes around the end of a game
+
+
+def _liga_tras(h, games, n):
+    """The league right after the n-th game of `games` (oldest first, more played afterwards): (record, estimated).
+    It is the last one the robot saw before game n+1 ended. If it saw nothing between the two (it was off, or
+    had stopped at the end of the race), the step that holds them is shared out among its games, each win and
+    each loss weighing what they usually move for this player."""
+    last, nxt = games[n - 1], games[n]
+    i = max((i for i, x in enumerate(h) if x[0] < nxt["fin"]), default=None)
+    if i is None or last["fin"] <= h[i][0] + LAG_MS:
+        return (h[i] if i is not None else None), False
+    a, b = h[i], next((x for x in h[i + 1:] if value(x) is not None), None)
+    held = [g for g in games if a[0] < g["fin"] <= b[0]] if b else []
+    if value(a) is None or not held:
+        return a, False
+    steps = soloq_stats.lp_por_partida(h, value)
+    ups, downs = [lp for _, w, lp in steps if w and lp > 0], [lp for _, w, lp in steps if not w and lp < 0]
+    usual = {True: sum(ups) / len(ups) if ups else 20, False: sum(downs) / len(downs) if downs else -20}
+    rest = (value(b) - value(a) - sum(usual[g["win"]] for g in held)) / len(held)
+    mine = [g for g in held if g["fin"] <= last["fin"]]
+    v = value(a) + sum(usual[g["win"]] + rest for g in mine)
+    wins = sum(g["win"] for g in mine)
+    return _rec_of(round(v), last["fin"], a[4] + wins, a[5] + len(mine) - wins), True
+
+
+def _row(key, c, h, games_all, r, at_ms, ref_ms, tope=None, vivo=False):
+    """One player at at_ms. The games stop at the end of the race unless `vivo` (the board keeps following the
+    accounts afterwards). With `tope`, only his first `tope` games count and the league is the one he had
+    right after the last of them: the official table."""
+    ini = r["inicio_ms"]
+    end = at_ms if vivo else min(at_ms, r["fin_ms"] or at_ms)
+    games = [g for g in games_all if ini and ini <= g["fin"] <= end and not g.get("rem")] if ini else []
+    estimada = False
+    if tope and len(games) > tope:
+        cut, estimada = _liga_tras(h, games, tope)
+        at_ms = end = games[tope]["fin"] - 1
+        if estimada:
+            h = [x for x in h if x[0] < cut[0]] + [cut]
+        games = games[:tope]
     rec = _at(h, at_ms)
     if rec is None:
         return None
-    ini = r["inicio_ms"]
     base = (_at(h, ini) or h[0]) if ini and ini <= at_ms else h[0]
     before = _at(h, ref_ms) if ref_ms else None
-    end = min(at_ms, r["fin_ms"] or at_ms)
-    games = [g for g in games_all if ini and ini <= g["fin"] <= end and not g.get("rem")] if ini else []
     today = [g for g in games if ref_ms and g["fin"] > ref_ms]
     wins = sum(g["win"] for g in games)
     k, d, a = (sum(g[x] for g in games) for x in "kda")
@@ -522,7 +567,7 @@ def _row(key, c, h, games_all, r, at_ms, ref_ms):
         "objetivo": goal, "objetivo_es": TIER_ES.get(goal), "cumplido": reached,
         "falta": max(gv - v, 0) if gv is not None and v is not None and not reached else None,
         "serie": series + ([(at_ms, v)] if v is not None else []),
-        "desde": base[0],
+        "desde": base[0], "estimada": estimada,
     }
 
 
@@ -530,12 +575,11 @@ def al_dia(played, r, at_ms):
     """How a player is doing against the daily pace (suggestions 1 and 4 of the board): on day N of the race
     everyone should have played ritmo_diario × N games. `debe` is what they owe to be up to date (negative:
     games played ahead). It keeps counting past min_partidas (suggestions 5 and 6: the pace is the daily cap,
-    not the minimum, so players over 50 games still see it). None before the start."""
+    not the minimum, so players over 50 games still see it). None before the start and once the race is over."""
     ini, ritmo = r.get("inicio_ms"), r.get("ritmo_diario") or 0
-    if ini is None or not ritmo or at_ms < ini:
+    if ini is None or not ritmo or at_ms < ini or (r["fin_ms"] and at_ms >= r["fin_ms"]):
         return None
-    end = min(at_ms, (r["fin_ms"] or at_ms + 1) - 1)
-    dia = (end - ini) // 86400000 + 1
+    dia = (at_ms - ini) // 86400000 + 1
     esperadas = ritmo * dia
     return {"dia": dia, "esperadas": esperadas, "debe": esperadas - played}
 
@@ -545,12 +589,12 @@ def _order(row):
     return (not ranked, -(row["valor"] or 0), row["partidas"] if ranked else -row["partidas"], row["inscrito"] or "")
 
 
-def tabla(datos, r, at_ms, ref_ms=None):
-    """The standings at at_ms, each row with its position change and LP since ref_ms."""
+def tabla(datos, r, at_ms, ref_ms=None, tope=None, vivo=False):
+    """The standings at at_ms, each row with its position change and LP since ref_ms (`tope`, `vivo`: see _row)."""
     accs, _ = activos(datos, r)
 
     def rows_at(t, ref):
-        rows = [x for x in (_row(k, c, datos.historial.get(k) or [], datos.partidas.get(k) or [], r, t, ref)
+        rows = [x for x in (_row(k, c, datos.historial.get(k) or [], datos.partidas.get(k) or [], r, t, ref, tope, vivo)
                             for k, c in accs) if x]
         rows.sort(key=_order)
         for i, x in enumerate(rows, 1):
@@ -933,21 +977,34 @@ def reto_de(cfg, datos):
     return reto(cfg, datos.inscritos.get("reto"))
 
 
-def puesta_al_dia(datos, r, at_ms, ref_ms=None):
-    """The table at at_ms with the web's humour line on every row."""
-    at = min(at_ms, r["fin_ms"] or at_ms)
-    rows = tabla(datos, r, at, ref_ms)
+def puesta_al_dia(datos, r, at_ms, ref_ms=None, vivo=False):
+    """The table at at_ms with the web's humour line on every row. It stops at the end of the race (what the
+    newspaper and Discord tell) unless `vivo`: the board, which keeps following the accounts afterwards."""
+    at = at_ms if vivo else min(at_ms, r["fin_ms"] or at_ms)
+    rows = tabla(datos, r, at, ref_ms, vivo=vivo)
     day = datetime.fromtimestamp(at / 1000, r["tz"]).date().isoformat()
     for x in rows:
         x["veredicto"] = veredicto(x, rows, day)
     return rows
 
 
-def historial_global(datos, rows, r, at_ms, limit=None):
+def oficial(datos, r, at_ms):
+    """The official table: of each player only his first partidas_oficiales games count, played in the dates
+    or after them, with the league he had right after the last one. `quedan` are the ones he still owes."""
+    tope = partidas_oficiales(r)
+    rows = tabla(datos, r, at_ms, tope=tope, vivo=True)
+    day = datetime.fromtimestamp(at_ms / 1000, r["tz"]).date().isoformat()
+    for x in rows:
+        x["veredicto"] = veredicto(x, rows, day)
+        x["quedan"] = max(tope - x["partidas"], 0) if tope else None
+    return rows
+
+
+def historial_global(datos, rows, r, at_ms, limit=None, vivo=False):
     """The games of everybody in the race, newest first, with the LP each one moved when the history says it:
     ([{...game, key, nombre, jugador, lp}], total). All of them by default: the board filters by player and the
     sheets list each one's latest, so a cut here hides whoever played least (a cap of 300 did, from the 16th of November)."""
-    end = min(at_ms, r["fin_ms"] or at_ms)
+    end = at_ms if vivo else min(at_ms, r["fin_ms"] or at_ms)
     out = []
     for x in rows:
         mine = [g for g in datos.partidas.get(x["key"]) or [] if r["inicio_ms"] and r["inicio_ms"] <= g["fin"] <= end

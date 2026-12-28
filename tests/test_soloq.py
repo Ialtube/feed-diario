@@ -365,5 +365,89 @@ class SoloQTest(unittest.TestCase):
         self.assertNotIn("Así se verá el tablón", started)
 
 
+class TrasElFinalTest(unittest.TestCase):
+    """Once the last day is over the board keeps following the accounts, and the official table counts only
+    the games the race allowed to each player (ritmo_diario × its days), whenever they play them."""
+    CFG = dict(CFG, soloq={"min_partidas": 2, "min_final": 0, "inicio": "2026-11-01", "fin": "2026-11-02", "ritmo_diario": 2})
+    INI = T0 - 7 * HOUR             # midnight of the 1st
+    FIN = INI + 48 * HOUR           # two days: four official games each
+    NOW = FIN + 24 * HOUR
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.datos = soloq.Datos(Path(self.tmp.name))
+        for i, key in enumerate(("a#euw", "b#euw")):
+            self.datos.cuentas[key] = {"riot_id": key.upper(), "apodo": key[0].upper(), "jugador": None, "estado": "ok",
+                                       "puuid": "p-" + key[0], "inscrito": f"2026-10-30T10:0{i}:00+01:00"}
+        I, F, m = self.INI, self.FIN, 5 * 60000
+        # A: three games in the dates, his fourth after them, and two more that are no longer official
+        self.plays("a#euw", [(I + 10 * HOUR, 1), (I + 12 * HOUR, 1), (I + 30 * HOUR, 0), (F + 5 * HOUR, 1), (F + 7 * HOUR, 1),
+                             (F + 9 * HOUR, 1)])
+        self.datos.historial["a#euw"] = [
+            [I - HOUR, "GOLD", "IV", 0, 0, 0], [I + 10 * HOUR + m, "GOLD", "IV", 20, 1, 0], [I + 12 * HOUR + m, "GOLD", "IV", 40, 2, 0],
+            [I + 30 * HOUR + m, "GOLD", "IV", 25, 2, 1], [F + 5 * HOUR + m, "GOLD", "IV", 45, 3, 1],
+            [F + 7 * HOUR + m, "GOLD", "IV", 65, 4, 1], [F + 9 * HOUR + m, "GOLD", "III", 40, 5, 1]]
+        # B: two in the dates and one after them: he still owes one
+        self.plays("b#euw", [(I + 18 * HOUR, 0), (I + 19 * HOUR, 0), (F + 3 * HOUR, 1)])
+        self.datos.historial["b#euw"] = [[I - HOUR, "GOLD", "III", 50, 0, 0], [I + 20 * HOUR, "GOLD", "III", 10, 0, 2],
+                                         [F + 3 * HOUR + m, "GOLD", "III", 30, 1, 2]]
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def plays(self, key, games):
+        self.datos.partidas[key] = [{"id": f"{key}-{i}", "fin": fin, "dur": 1800, "champ": "Urgot", "cid": "Urgot", "win": bool(win),
+                                     "k": 3, "d": 7, "a": 4} for i, (fin, win) in enumerate(games)]
+
+    def r(self):
+        return soloq.reto_de(self.CFG, self.datos)
+
+    def test_the_live_table_keeps_counting_and_the_official_one_stops_at_the_allowed_games(self):
+        r = self.r()
+        self.assertEqual((soloq.fase(r, self.NOW), soloq.partidas_oficiales(r)), ("finalizado", 4))
+        vivo = {x["apodo"]: x for x in soloq.puesta_al_dia(self.datos, r, self.NOW, vivo=True)}
+        self.assertEqual([(x["puesto"], x["partidas"], x["victorias"], x["liga"]) for x in (vivo["A"], vivo["B"])],
+                         [(1, 6, 5, "Oro III · 40 LP"), (2, 3, 1, "Oro III · 30 LP")])
+        self.assertIsNone(vivo["A"]["al_dia"])                  # nobody owes or is ahead of anything any more
+        games, total = soloq.historial_global(self.datos, list(vivo.values()), r, self.NOW, vivo=True)
+        self.assertEqual(total, 9)
+        ofi = soloq.oficial(self.datos, r, self.NOW)
+        self.assertEqual([(x["apodo"], x["partidas"], x["victorias"], x["liga"], x["quedan"], x["estimada"]) for x in ofi],
+                         [("B", 3, 1, "Oro III · 30 LP", 1, False), ("A", 4, 3, "Oro IV · 45 LP", 0, False)])
+        # the newspaper and Discord keep the table as it was when the dates ran out
+        cerrada = {x["apodo"]: x for x in soloq.puesta_al_dia(self.datos, r, self.NOW)}
+        self.assertEqual((cerrada["A"]["partidas"], cerrada["A"]["liga"]), (3, "Oro IV · 25 LP"))
+
+    def test_a_league_nobody_saw_is_estimated_from_the_games_in_between(self):
+        # the robot was off while A played his last three wins: one step of 115 LP holds them (Oro IV 25 → Oro III 40),
+        # and the official game is the first of the three
+        h = self.datos.historial["a#euw"]
+        del h[4:6]
+        a = next(x for x in soloq.oficial(self.datos, self.r(), self.NOW) if x["apodo"] == "A")
+        self.assertEqual((a["partidas"], a["liga"], a["estimada"], a["temporada"]), (4, "Oro IV · 63 LP", True, [3, 1]))
+
+    def test_the_robot_keeps_reading_riot_after_the_end(self):
+        riot = FakeRiot()
+        riot.ladder = {"p-a": ("GOLD", "II", 10, 6, 1)}
+        riot.games = {"EUW1_900": ("p-a", self.NOW - HOUR, True)}
+        self.assertTrue(soloq.actualizar(riot, self.datos, self.r(), self.NOW, log=lambda *_: None))
+        self.assertEqual((len(self.datos.partidas["a#euw"]), self.datos.historial["a#euw"][-1][1:4]), (7, ["GOLD", "II", 10]))
+
+    def test_the_board_stays_live_and_opens_the_official_table(self):
+        html, _ = soloq_web.render(self.CFG, self.datos, self.NOW)
+        self.assertIn("Clasificación en vivo", html)
+        self.assertIn('data-premio="oficial"', html)
+        oficial = html.split('<section data-premio="oficial">')[1].split("</section>")[0]
+        self.assertLess(oficial.index(">B<"), oficial.index(">A<"))          # B leads the official one...
+        self.assertIn("Oro IV · 45 LP", oficial)
+        self.assertIn("4 de 4", oficial)
+        self.assertIn("le queda 1", oficial)
+        filas = html.split('class="cab"')[1]
+        self.assertLess(filas.index('data-key="a#euw"'), filas.index('data-key="b#euw"'))   # ...and A the live one
+        self.assertNotIn('class="nq', filas)                                  # no «−N partidas» after the end
+        campeon = html.split("Campeón del reto")[1][:900]
+        self.assertIn(">B<", campeon)                                         # the prizes follow the official table
+
+
 if __name__ == "__main__":
     unittest.main()

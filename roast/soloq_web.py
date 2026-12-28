@@ -794,7 +794,7 @@ var rd=$("#rank-dialog"),rb=$("#rank-cuerpo");
 if(rd&&rb){
   function abrirRanking(t){var sec=$('#rankings [data-premio="'+t.getAttribute("data-premio")+'"]');if(!sec)return;
     rb.innerHTML=sec.innerHTML;if(rd.showModal)rd.showModal();else rd.setAttribute("open","")}
-  $$(".vitrina .tr[data-premio]").forEach(function(t){t.addEventListener("click",function(){abrirRanking(t)});
+  $$(".vitrina .tr[data-premio],.abre-rank[data-premio]").forEach(function(t){t.addEventListener("click",function(){abrirRanking(t)});
     t.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();abrirRanking(t)}})});
   $("#rank-cerrar").addEventListener("click",function(){rd.close()});
   rd.addEventListener("click",function(ev){if(ev.target===rd)rd.close()})}
@@ -1407,9 +1407,31 @@ def _fichas(cfg, r, rows, ver, entries, rel_paper):
                  f'<div class="pestanas">{tabs}</div>{sheets}', "fichas", "fichas")
 
 
-def _rankings(trofeos, ranks):
+def _oficial(rows, r):
+    """The official table for the dialog: everybody's place counting only the games the race allowed."""
+    tope = soloq.partidas_oficiales(r)
+    lis = []
+    for x in rows:
+        liga = ("≈ " if x.get("estimada") else "") + x["liga"]
+        debe = x.get("quedan") or 0
+        nota = (f'Lleva {x["partidas"]} de {tope}: le {"queda" if debe == 1 else "quedan"} {debe}.' if debe else
+                "Liga estimada: el robot no vio la partida." if x.get("estimada") else None)
+        lis.append(f'<li class="{"lider" if x["puesto"] == 1 and x["valor"] is not None else ""}"><span class="n">{x["puesto"]}</span>'
+                   f'<div><a href="#ficha-{soloq.slug_key(x["key"])}" data-ficha="{soloq.slug_key(x["key"])}">{_e(x["nombre"])}</a>'
+                   f'<span class="d">{_e(liga)}</span><span class="d">{x["victorias"]}V {x["derrotas"]}D · {x["partidas"]} de {tope}</span>'
+                   + (f'<small>{_e(nota)}</small>' if nota else "") + "</div></li>")
+    pend = sum(1 for x in rows if x.get("quedan"))
+    sub = (f'Solo cuentan las {tope} partidas del reto de cada uno ({r["ritmo_diario"]} al día): la liga es la que tenía al '
+           f'acabar la última. Lo jugado de más no cuenta.'
+           + (f' Provisional: {"queda 1 jugador" if pend == 1 else f"quedan {pend} jugadores"} con partidas por jugar.' if pend else
+              " Definitiva: todos han jugado las suyas."))
+    return (f'<section data-premio="oficial"><h3 class="tit">🏆 Clasificación oficial</h3><p class="sub">{_e(sub)}</p>'
+            f'<ol class="rank">{"".join(lis)}</ol></section>')
+
+
+def _rankings(trofeos, ranks, extra=""):
     """What the prize dialog shows: for every prize, everybody's place. Hidden until a prize is clicked."""
-    secs = []
+    secs = [extra] if extra else []
     for t in trofeos:
         lst = ranks.get(t["premio"]) or []
         lead = next((i for i, e in enumerate(lst) if e["ok"]), None)
@@ -1569,20 +1591,27 @@ def render(cfg, datos, now_ms, roster=(), ver=None, rel_paper="../", editions=()
     `_ejemplo` is for that inner call: it brings the real clock and only the board comes back."""
     r = soloq.reto_de(cfg, datos)
     ph = soloq.fase(r, now_ms)
-    at = min(now_ms, r["fin_ms"] or now_ms)
-    ref = soloq.ultimo_corte(r, at) if ph == "en_juego" else None
-    rows = soloq.puesta_al_dia(datos, r, at, ref)
-    day = datetime.fromtimestamp(at / 1000, r["tz"]).date().isoformat()
+    # once the dates run out the board keeps following the accounts (the table, the chart, the history and the
+    # sheets are live) and the prizes go by the official table: only the games the race allowed to each one
+    at = now_ms
     started = ph != "inscripcion"
-    ranked = [x for x in rows if x["valor"] is not None] if started else []
+    ref = soloq.ultimo_corte(r, at) if started else None
+    rows = soloq.puesta_al_dia(datos, r, at, ref, vivo=True)
+    day = datetime.fromtimestamp(at / 1000, r["tz"]).date().isoformat()
+    tope = soloq.partidas_oficiales(r)
+    oficiales = soloq.oficial(datos, r, at) if ph == "finalizado" and tope else None
+    de_premio = oficiales or rows
+    ranked = [x for x in de_premio if x["valor"] is not None] if started else []
     ids = {x["key"]: "j-" + soloq.slug_key(x["key"]) for x in rows}
     awards = soloq.premios(rows) if started else []
-    premios = soloq.trofeos(rows, r, ph)
-    vitrina = _perg('<h3 class="tit">Premios</h3><p class="sub">Quién se lleva cada uno ahora mismo. Pulsa en uno para ver '
-                    f'cómo va su clasificación. Los principales piden {r["min_partidas"]} partidas en el reto y '
+    premios = soloq.trofeos(de_premio, r, ph)
+    vitrina = _perg('<h3 class="tit">Premios</h3><p class="sub">'
+                    + (f'Con la clasificación oficial: de cada uno solo cuentan sus {tope} partidas del reto. '
+                       if oficiales else 'Quién se lleva cada uno ahora mismo. ')
+                    + f'Pulsa en uno para ver cómo va su clasificación. Los principales piden {r["min_partidas"]} partidas en el reto y '
                     f'{r["min_final"]} en los últimos {r["dias_finales"]} días.</p>' + _vitrina(premios), "vitrina", "vitrina")
-    ranks = {t["premio"]: soloq.ranking_trofeo(t["premio"], rows, r, ph) for t in premios}
-    entries, total = soloq.historial_global(datos, rows, r, at) if started else ([], 0)
+    ranks = {t["premio"]: soloq.ranking_trofeo(t["premio"], de_premio, r, ph) for t in premios}
+    entries, total = soloq.historial_global(datos, rows, r, at, vivo=True) if started else ([], 0)
     moves = soloq.movimientos(datos, r, (r["inicio_ms"] or 0) - 7 * 86400000, at, limit=12)
     _, rejected = soloq.activos(datos, r)
     title = r["nombre"]
@@ -1638,8 +1667,16 @@ def render(cfg, datos, now_ms, roster=(), ver=None, rel_paper="../", editions=()
                 '<span class="c-ult" style="text-align:right">Últimas</span></div>')
         body = "".join(_fila(cfg, r, x, ver, rel_paper, ids[x["key"]], news) for x in rows) or (
             '<p class="vacia">Nadie en la tabla. Ni para hacer el ridículo ha venido nadie.</p>')
-        sheet = (f'<h2 class="tit">Clasificación oficial</h2><p class="sub">Manda la liga, luego la división y luego los LP. '
-                 f'Pulsa en un jugador para ver su ficha. {when}</p>{head}{body}'
+        if oficiales:
+            intro = (f'<h2 class="tit">Clasificación en vivo</h2><p class="sub">El reto acabó el {_e(_dia(r["fin_ms"] - 1, r))}, '
+                     'pero el tablón sigue mirando las cuentas: la liga, las victorias y las derrotas de ahora mismo. '
+                     f'Los premios van por la oficial, que solo cuenta las {tope} partidas del reto de cada uno. '
+                     '<button class="boton sec refrescar abre-rank" type="button" data-premio="oficial">🏆 Ver la clasificación oficial'
+                     f'</button></p><p class="sub">Pulsa en un jugador para ver su ficha. {when}</p>')
+        else:
+            intro = ('<h2 class="tit">Clasificación oficial</h2><p class="sub">Manda la liga, luego la división y luego los LP. '
+                     f'Pulsa en un jugador para ver su ficha. {when}</p>')
+        sheet = (f'{intro}{head}{body}'
                  '<p class="leyenda-fila">± = puestos ganados o perdidos desde las 07:00 · «Hoy» = LP desde las 07:00</p>')
         chart = _big_chart(rows, r, at, ids)
     else:
@@ -1678,7 +1715,7 @@ def render(cfg, datos, now_ms, roster=(), ver=None, rel_paper="../", editions=()
         historial, _slot(3, "o4")]
     grid = (f'<div class="grid"><div class="col izq">{"".join(left)}</div><div class="col centro">{"".join(centre)}</div>'
             f'<div class="col der">{"".join(right)}</div></div>{_slot(4, "ancho")}{fichas}{_slot(5, "ancho")}'
-            f'{_rankings(premios, ranks)}')
+            f'{_rankings(premios, ranks, _oficial(oficiales, r) if oficiales else "")}')
     if _ejemplo:
         return grid
     if ph == "inscripcion" and r.get("ejemplo"):

@@ -277,14 +277,13 @@ def cmd_soloq(args):
         nuevas = soloq.sincronizar(datos, filas, r, friends, {p["slug"] for p in roster}, now_ms)
         if nuevas:
             datos.inscritos["actualizado"] = now_ms
-        # Riot is asked while taking sign-ups (to check the accounts) and during the race, plus a last
-        # pass after the end to catch the final games; afterwards the table stays frozen
-        if not r["fin_ms"] or now_ms < r["fin_ms"] + 2 * HOUR_MS:
-            known = {rid.lower(): st["puuid"] for rid, st in store.state.get("players", {}).items() if st.get("puuid")}
-            try:
-                soloq.actualizar(_client(cfg), datos, r, now_ms, store.matches(), known)
-            except RiotError as e:
-                print(f"  ! Error con la API de Riot: {e}")
+        # Riot is asked while taking sign-ups (to check the accounts), during the race and after it: the board
+        # keeps following the accounts, and the official table counts the games that were still owed
+        known = {rid.lower(): st["puuid"] for rid, st in store.state.get("players", {}).items() if st.get("puuid")}
+        try:
+            soloq.actualizar(_client(cfg), datos, r, now_ms, store.matches(), known)
+        except RiotError as e:
+            print(f"  ! Error con la API de Riot: {e}")
         ver = soloq.ddragon_version()
         if ver and ver != datos.inscritos.get("ddragon"):
             datos.inscritos["ddragon"] = ver
