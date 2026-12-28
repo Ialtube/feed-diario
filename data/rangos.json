@@ -24452,19 +24452,19 @@
       "slug": "thetrevur",
       "alias": "TheTrevur",
       "principal": true,
-      "flex": {
-        "tier": "EMERALD",
-        "rank": "I",
-        "lp": 75,
-        "wins": 79,
-        "losses": 65
-      },
       "solo": {
         "tier": "EMERALD",
         "rank": "I",
         "lp": 59,
         "wins": 74,
         "losses": 72
+      },
+      "flex": {
+        "tier": "EMERALD",
+        "rank": "I",
+        "lp": 75,
+        "wins": 79,
+        "losses": 65
       }
     },
     "wôlf172#1075": {
@@ -24634,10 +24634,10 @@
       "principal": false,
       "solo": {
         "tier": "EMERALD",
-        "rank": "II",
-        "lp": 27,
+        "rank": "III",
+        "lp": 85,
         "wins": 261,
-        "losses": 233
+        "losses": 235
       },
       "flex": {
         "tier": "EMERALD",
