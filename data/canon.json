@@ -958,6 +958,10 @@
         {
           "fecha": "2026-12-07",
           "texto": "el pluriempleado"
+        },
+        {
+          "fecha": "2026-12-28",
+          "texto": "el de una toma cada tres minutos"
         }
       ],
       "rasgos": [
@@ -1073,6 +1077,11 @@
           "tipo": "redención",
           "texto": "Del domingo en bucle de catorce partidas al fin de semana de dos: invicto y a cuatro puntos de subir de división.",
           "fecha": "2026-12-13"
+        },
+        {
+          "tipo": "en pausa",
+          "texto": "En la principal cae de 94 a 10 puntos de Diamante IV en ocho días; en la secundaria gana con Kai'Sa, con la que va cinco de seis, y no la saca.",
+          "fecha": "2026-12-28"
         }
       ]
     },
@@ -1141,6 +1150,10 @@
         {
           "fecha": "2026-12-25",
           "texto": "el Saiko de Esmeralda II"
+        },
+        {
+          "fecha": "2026-12-28",
+          "texto": "el del felpudo de Diamante"
         }
       ],
       "rasgos": [
@@ -1213,6 +1226,11 @@
           "tipo": "villano",
           "texto": "Muere con el nombre de Saiko y cobra con la cuenta del reto; la copia está una división por encima de la principal del original.",
           "fecha": "2026-12-25"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Pierde Diamante en noviembre sin jugar y lo recupera el 27 de diciembre ganando dos y perdiendo dos, con cero puntos.",
+          "fecha": "2026-12-28"
         }
       ]
     },
@@ -1272,6 +1290,10 @@
         {
           "fecha": "2026-12-27",
           "texto": "el amigo de los dragones"
+        },
+        {
+          "fecha": "2026-12-28",
+          "texto": "el que suelta lo que funciona"
         }
       ],
       "rasgos": [
@@ -1334,6 +1356,11 @@
           "tipo": "redención",
           "texto": "Nueve partidas en un sábado, 5–4, con seis campeones y ningún Kayn; gana las cinco en que se dedica a los objetivos.",
           "fecha": "2026-12-27"
+        },
+        {
+          "tipo": "decadencia",
+          "texto": "Gana tres seguidas con tres campeones, vuelve a Kayn y pierde contra los que acababa de soltar. 42 partidas en la semana, 24–18.",
+          "fecha": "2026-12-28"
         }
       ]
     },
@@ -1732,6 +1759,11 @@
           "fecha": "2026-12-25",
           "campo": "estado",
           "texto": "Pasó Nochebuena sin un solo cadáver y le hizo la autopsia a un langostino"
+        },
+        {
+          "fecha": "2026-12-28",
+          "campo": "estado",
+          "texto": "Con la mitad de muertes que la semana anterior, pregunta cómo se pide el paro"
         }
       ]
     },
@@ -1905,6 +1937,11 @@
           "fecha": "2026-12-27",
           "campo": "estado",
           "texto": "Duerme en la acera de La Gaceta y cobra una corona por edición"
+        },
+        {
+          "fecha": "2026-12-28",
+          "campo": "estado",
+          "texto": "Vendió una tirada entera de La Gaceta al peso y sigue cobrando su corona"
         }
       ]
     },
@@ -2321,6 +2358,11 @@
           "fecha": "2026-12-27",
           "campo": "estado",
           "texto": "Atada al contrato de Barbanegra; necesita un día sin partidas del grupo y hace campaña para que descansen"
+        },
+        {
+          "fecha": "2026-12-28",
+          "campo": "estado",
+          "texto": "Intentó librarse del contrato publicando el día de los Inocentes que no había jugado nadie; perdió la tirada y pagó igual"
         }
       ]
     },
@@ -2413,6 +2455,11 @@
           "fecha": "2026-12-23",
           "campo": "estado",
           "texto": "Investiga quién filtró su propio informe sobre las filtraciones; ha pedido una semana más"
+        },
+        {
+          "fecha": "2026-12-28",
+          "campo": "estado",
+          "texto": "Busca en el archivo qué campeones les funcionan y no usan; empezó por la Kai'Sa de iPredatoRz"
         }
       ]
     },
@@ -2482,6 +2529,14 @@
       "institucion": "La guadaña de Kayn",
       "fecha": "2026-12-12",
       "cambios": []
+    },
+    {
+      "nombre": "La madre de Smolder",
+      "cargo": "Columnista invitada",
+      "deseo": "Que los junglas dejen en paz a los dragones",
+      "rasgo": "Espera a su hijo cerca de la calle y echa fuego si la llama",
+      "institucion": "El Foso del Dragón",
+      "fecha": "2026-12-28"
     }
   ],
   "hilos": [
@@ -3921,6 +3976,13 @@
           "titulares": [
             "Valeria Puñoférreo lee por fin lo que firmó"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "resumen": "El 28 de diciembre La Gaceta publica que no jugó nadie para romper el contrato. Barbanegra le da la razón, declara que entonces no es una edición y vende la tirada al peso; Valeria rectifica y paga la corona.",
+          "titulares": [
+            "La Gaceta anuncia que no jugó nadie y se queda sin periódico"
+          ]
         }
       ],
       "estados": [
@@ -4030,6 +4092,10 @@
         },
         {
           "fecha": "2026-12-27",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-28",
           "estado": "escalando"
         }
       ]
@@ -5131,6 +5197,7 @@
       "protagonistas": [
         "dierophant",
         "fr4nux",
+        "giroroo",
         "grangalax",
         "gsjoseador",
         "ipredatorz",
@@ -5162,6 +5229,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-28",
           "estado": "escalando"
         }
       ],
@@ -5287,6 +5358,13 @@
           "resumen": "Irelia denuncia al Barón: tres veces elegida, tres derrotas y treinta y cuatro muertes; pide una orden de alejamiento.",
           "titulares": [
             "«Ganaba con todo menos conmigo, y volvía»"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "resumen": "Giroroo gana con Shyvana, Jarvan IV y Wukong; vuelve a Kayn y pierde contra una Shyvana; coge a Shyvana y pierde contra un Jarvan IV 1/4/16.",
+          "titulares": [
+            "Giroroo gana con Shyvana y con Jarvan IV, los suelta y le ganan los dos"
           ]
         }
       ]
@@ -6524,6 +6602,10 @@
         {
           "fecha": "2026-12-27",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-28",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6532,6 +6614,41 @@
           "resumen": "La Academia de Piltover descubre que Giroroo, en la jungla, gana 46 de 57 cuando pasa de 30.000 de daño a objetivos y 0 de 29 cuando no llega a 12.000 en partidas de más de quince minutos (cuentas de siempre, sin el reto).",
           "titulares": [
             "Giroroo gana cuando pega a cosas que no tienen teclado"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "resumen": "La ley aguanta: tres partidas por encima de 30.000 a objetivos (una por 92) y tres victorias; las otras tres, derrotas. Va 49 de 60 por encima y 0 de 30 por debajo de 12.000.",
+          "titulares": [
+            "La ley de Giroroo aguanta por noventa y dos puntos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-piso-de-diamante-iv",
+      "titulo": "El piso de Diamante IV",
+      "abierto": "2026-12-28",
+      "protagonistas": [
+        "giroroo",
+        "ipredatorz",
+        "rdv-canyon"
+      ],
+      "reparto": [],
+      "resumen": "RDV Canyon, expulsado de Diamante en noviembre por inactividad, vuelve con 2–2 y cero puntos. Comparte Diamante IV con iPredatoRz (10) y Giroroo (1): once puntos entre los tres. GSJoseador, en Maestro con uno.",
+      "estados": [
+        {
+          "fecha": "2026-12-28",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2026-12-28",
+          "resumen": "RDV Canyon, expulsado de Diamante en noviembre por inactividad, vuelve con 2–2 y cero puntos. Comparte Diamante IV con iPredatoRz (10) y Giroroo (1): once puntos entre los tres. GSJoseador, en Maestro con uno.",
+          "titulares": [
+            "RDV Canyon pierde dos de cuatro y le devuelven Diamante",
+            "Se busca cuarto inquilino para Diamante IV"
           ]
         }
       ]
@@ -7568,6 +7685,12 @@
       "jugador": "fr4nux",
       "motivo": "Tres partidas seguidas y veintitrés muertes yendo detrás de su propia bola; dos veces entregó la primera sangre antes del minuto dos",
       "fecha": "2026-12-27"
+    },
+    {
+      "campeon": "Alistar",
+      "jugador": "rdv-canyon",
+      "motivo": "Llamado dos veces seguidas cuando Braum y Leona acababan de ganar; dos derrotas y noventa y ocho pings",
+      "fecha": "2026-12-28"
     }
   ]
 }
