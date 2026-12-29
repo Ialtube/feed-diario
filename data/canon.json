@@ -318,6 +318,11 @@
           "tipo": "caída",
           "texto": "Farolillo rojo definitivo del reto: prometió Maestro, acabó en Platino I y debe una ronda y una partida con Teemo.",
           "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "en pausa",
+          "texto": "Reaparece el 28 de diciembre con una sola Flex, la gana y se va. Sigue debiendo la partida de soporte con Teemo.",
+          "fecha": "2026-12-29"
         }
       ]
     },
@@ -346,6 +351,10 @@
         {
           "fecha": "2026-12-11",
           "texto": "el cangrejo de Flex"
+        },
+        {
+          "fecha": "2026-12-29",
+          "texto": "el subcampeón del gorro"
         }
       ],
       "rasgos": [
@@ -364,6 +373,10 @@
         {
           "fecha": "2026-11-12",
           "texto": "Urgot: 0/8/2 ante un Jax y cincuenta y nueve súbditos por debajo"
+        },
+        {
+          "fecha": "2026-12-29",
+          "texto": "Teemo: el primero que la hemeroteca le registra enfrente le saca 93 súbditos y le gana"
         }
       ],
       "rivales": [],
@@ -415,6 +428,11 @@
           "tipo": "redención",
           "texto": "De farolillo rojo a principios de diciembre a subcampeón, con Urgot en 84 de 86 partidas.",
           "fecha": "2026-12-23"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Recupera Diamante IV en Flex con 2–2 y dos puntos, y pierde contra un Teemo cinco días después de cobrar el segundo premio.",
+          "fecha": "2026-12-29"
         }
       ]
     },
@@ -1154,6 +1172,10 @@
         {
           "fecha": "2026-12-28",
           "texto": "el del felpudo de Diamante"
+        },
+        {
+          "fecha": "2026-12-29",
+          "texto": "el que juega mejor sin amigos"
         }
       ],
       "rasgos": [
@@ -1231,6 +1253,11 @@
           "tipo": "ascenso",
           "texto": "Pierde Diamante en noviembre sin jugar y lo recupera el 27 de diciembre ganando dos y perdiendo dos, con cero puntos.",
           "fecha": "2026-12-28"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "El 28 de diciembre sube 147 puntos de Flex, de Esmeralda I a Diamante III: 3–2 con el grupo y 3–0 solo.",
+          "fecha": "2026-12-29"
         }
       ]
     },
@@ -1590,6 +1617,11 @@
           "fecha": "2026-12-27",
           "campo": "estado",
           "texto": "Dio por desaparecidos a siete jugadores que simplemente habían dejado de jugar; echa de menos a grangalax"
+        },
+        {
+          "fecha": "2026-12-29",
+          "campo": "estado",
+          "texto": "Encontró a grangalax y tuvo que soltarlo porque ganó; el director le ha visto la cuenta de Plata en el cajón"
         }
       ]
     },
@@ -2251,6 +2283,11 @@
           "fecha": "2026-12-27",
           "campo": "estado",
           "texto": "Sabía lo que decía el contrato y no avisó; le manda cestas a Giroroo para que siga jugando"
+        },
+        {
+          "fecha": "2026-12-29",
+          "campo": "estado",
+          "texto": "Busca al que filtra portadas a La Gaceta y le ha dado las gracias al sospechoso"
         }
       ]
     },
@@ -2363,6 +2400,11 @@
           "fecha": "2026-12-28",
           "campo": "estado",
           "texto": "Intentó librarse del contrato publicando el día de los Inocentes que no había jugado nadie; perdió la tirada y pagó igual"
+        },
+        {
+          "fecha": "2026-12-29",
+          "campo": "estado",
+          "texto": "Publicó la portada del Rincón una hora antes, con la nota «Que esto no lo vea Valeria» incluida"
         }
       ]
     },
@@ -2460,6 +2502,11 @@
           "fecha": "2026-12-28",
           "campo": "estado",
           "texto": "Busca en el archivo qué campeones les funcionan y no usan; empezó por la Kai'Sa de iPredatoRz"
+        },
+        {
+          "fecha": "2026-12-29",
+          "campo": "estado",
+          "texto": "Una gota de su cera ha aparecido en el original que robó La Gaceta; la encontró él y la estaba limpiando"
         }
       ]
     },
@@ -2536,7 +2583,8 @@
       "deseo": "Que los junglas dejen en paz a los dragones",
       "rasgo": "Espera a su hijo cerca de la calle y echa fuego si la llama",
       "institucion": "El Foso del Dragón",
-      "fecha": "2026-12-28"
+      "fecha": "2026-12-28",
+      "cambios": []
     }
   ],
   "hilos": [
@@ -3067,6 +3115,10 @@
         {
           "fecha": "2026-12-27",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-29",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3292,6 +3344,13 @@
           "resumen": "Fr4nux deja la calle de abajo y juega tres Oriannas seguidas en el centro de su cuenta principal, tras ganar una en el reto: 1–2, 23 muertes, dos primeras sangres entregadas. Se queda en Platino IV con 0 LP, al borde de Oro.",
           "titulares": [
             "Fr4nux se trae a Orianna a casa y la mata veintitrés veces"
+          ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "Fr4nux no juega el lunes; el martes por la mañana pierde dos y baja de Platino IV a Oro I con 3 LP en su cuenta principal.",
+          "titulares": [
+            "Fr4nux pierde lo único que le quedaba"
           ]
         }
       ]
@@ -3983,6 +4042,13 @@
           "titulares": [
             "La Gaceta anuncia que no jugó nadie y se queda sin periódico"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "La Gaceta roba la portada del Rincón y la publica una hora antes, con una nota manuscrita del director incluida. El original aparece con una gota de cera; Tobías Candil la encuentra y la rasca. Plumanegra le da las gracias.",
+          "titulares": [
+            "La Gaceta publica nuestra portada una hora antes que nosotros"
+          ]
         }
       ],
       "estados": [
@@ -4096,6 +4162,10 @@
         },
         {
           "fecha": "2026-12-28",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-29",
           "estado": "escalando"
         }
       ]
@@ -5234,6 +5304,10 @@
         {
           "fecha": "2026-12-28",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-29",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5365,6 +5439,13 @@
           "resumen": "Giroroo gana con Shyvana, Jarvan IV y Wukong; vuelve a Kayn y pierde contra una Shyvana; coge a Shyvana y pierde contra un Jarvan IV 1/4/16.",
           "titulares": [
             "Giroroo gana con Shyvana y con Jarvan IV, los suelta y le ganan los dos"
+          ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "Kayn declara sobre Giroroo: cuarta derrota seguida con él el lunes; después gana con Jarvan IV y Rek'Sai. Kayn avisa de que volverá.",
+          "titulares": [
+            "«Que no se encariñen. Volverá conmigo»"
           ]
         }
       ]
@@ -6540,7 +6621,8 @@
       "abierto": "2026-12-23",
       "protagonistas": [
         "giroroo",
-        "grangalax"
+        "grangalax",
+        "thetrevur"
       ],
       "reparto": [],
       "resumen": "grangalax, farolillo rojo del SoloQ Challenge, tiene pendientes la primera ronda de la próxima quedada y una partida entera de soporte con Teemo.",
@@ -6559,6 +6641,10 @@
         },
         {
           "fecha": "2026-12-27",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-29",
           "estado": "escalando"
         }
       ],
@@ -6586,6 +6672,14 @@
           "titulares": [
             "«El castigo dice con Teemo. No dice quién lo lleva»"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "grangalax reaparece el lunes 28: una Flex con Ekko, la gana y se va sin pagar el Teemo. Esa noche TheTrevur, segundo del reto, pierde su calle y la partida contra un Teemo rival.",
+          "titulares": [
+            "El subcampeón del reto pierde contra el castigo",
+            "Cobretuerca encuentra por fin a grangalax y tiene que soltarlo por ganar"
+          ]
         }
       ]
     },
@@ -6606,6 +6700,10 @@
         {
           "fecha": "2026-12-28",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-29",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6622,6 +6720,13 @@
           "titulares": [
             "La ley de Giroroo aguanta por noventa y dos puntos"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "Aguanta también el lunes: Jarvan IV y Rek'Sai pasan de 30.000 a objetivos y ganan; Kayn no llega a 12.000 y pierde. Va 51 de 62 por encima y 0 de 31 por debajo.",
+          "titulares": [
+            "La Academia confirma que Giroroo gana si no ve a nadie"
+          ]
         }
       ]
     },
@@ -6632,7 +6737,8 @@
       "protagonistas": [
         "giroroo",
         "ipredatorz",
-        "rdv-canyon"
+        "rdv-canyon",
+        "thetrevur"
       ],
       "reparto": [],
       "resumen": "RDV Canyon, expulsado de Diamante en noviembre por inactividad, vuelve con 2–2 y cero puntos. Comparte Diamante IV con iPredatoRz (10) y Giroroo (1): once puntos entre los tres. GSJoseador, en Maestro con uno.",
@@ -6640,6 +6746,10 @@
         {
           "fecha": "2026-12-28",
           "estado": "abierto"
+        },
+        {
+          "fecha": "2026-12-29",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6649,6 +6759,14 @@
           "titulares": [
             "RDV Canyon pierde dos de cuatro y le devuelven Diamante",
             "Se busca cuarto inquilino para Diamante IV"
+          ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "resumen": "En SoloQ no se mueve nadie: siguen once puntos entre tres. RDV Canyon se va a la Flex y sube de Esmeralda I a Diamante III (6–2), con tres victorias en sus tres primeras Flex sin nadie del grupo. TheTrevur entra en Diamante IV de Flex con dos puntos.",
+          "titulares": [
+            "RDV Canyon prueba a jugar sin amigos y no vuelve a perder",
+            "El cuarto inquilino de Diamante IV se equivoca de portal"
           ]
         }
       ]
@@ -7691,6 +7809,12 @@
       "jugador": "rdv-canyon",
       "motivo": "Llamado dos veces seguidas cuando Braum y Leona acababan de ganar; dos derrotas y noventa y ocho pings",
       "fecha": "2026-12-28"
+    },
+    {
+      "campeon": "Kai'Sa",
+      "jugador": "ipredatorz",
+      "motivo": "Le dio cinco victorias de seis y un quadra el domingo; al día siguiente eligió a Lucian y ella murió diecisiete veces enfrente",
+      "fecha": "2026-12-29"
     }
   ]
 }
