@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "finalizado",
- "actualizado": 1798543015495,
+ "actualizado": 1798548247370,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -23,10 +23,10 @@
    "riot_id": "smilesdeath#6859",
    "liga": "Diamante II · 81 LP",
    "lp_hoy": 0,
-   "partidas": 119,
+   "partidas": 120,
    "victorias": 67,
-   "derrotas": 52,
-   "racha": 1
+   "derrotas": 53,
+   "racha": -1
   },
   {
    "puesto": 2,
