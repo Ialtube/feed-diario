@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "finalizado",
- "actualizado": 1798552304663,
+ "actualizado": 1798554638135,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -21,12 +21,12 @@
    "nombre": "Dierophant",
    "apodo": "Intilteable",
    "riot_id": "smilesdeath#6859",
-   "liga": "Diamante II · 83 LP",
-   "lp_hoy": 2,
-   "partidas": 122,
+   "liga": "Diamante II · 64 LP",
+   "lp_hoy": -17,
+   "partidas": 123,
    "victorias": 68,
-   "derrotas": 54,
-   "racha": 1
+   "derrotas": 55,
+   "racha": -1
   },
   {
    "puesto": 2,
