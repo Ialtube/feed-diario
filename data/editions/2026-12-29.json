@@ -65,7 +65,7 @@
       "imagen": "memes/2026-12-29-2.jpg",
       "campeon": null,
       "entrevistado": null,
-      "pie": "La calle superior, el lunes a las diez y pico de la noche. A la derecha, el subcampeón.",
+      "pie": "La calle superior, el lunes a las diez y pico de la noche. A la izquierda, el subcampeón.",
       "meme_arriba": "",
       "meme_abajo": "",
       "lector": null,
@@ -76,8 +76,8 @@
       "meme": {
         "plantilla": "slap",
         "lineas": [
-          "Medio metro y un gorro",
-          "Seis patas y seis escopetas"
+          "Seis patas y seis escopetas",
+          "Medio metro y un gorro"
         ]
       },
       "saga": {
@@ -2716,8 +2716,8 @@
     }
   ],
   "ai": {
-    "version": 2,
-    "updated_at": 1798544987073,
+    "version": 3,
+    "updated_at": 1798545040650,
     "firma": "Claude",
     "stale": false,
     "formato": 2
