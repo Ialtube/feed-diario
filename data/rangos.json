@@ -24854,19 +24854,19 @@
       "slug": "fr4nux",
       "alias": "Fr4nux",
       "principal": true,
-      "solo": {
-        "tier": "GOLD",
-        "rank": "I",
-        "lp": 3,
-        "wins": 307,
-        "losses": 302
-      },
       "flex": {
         "tier": "PLATINUM",
         "rank": "IV",
         "lp": 55,
         "wins": 117,
         "losses": 98
+      },
+      "solo": {
+        "tier": "GOLD",
+        "rank": "II",
+        "lp": 77,
+        "wins": 308,
+        "losses": 304
       }
     },
     "gsjoseador#2711": {
@@ -24936,10 +24936,10 @@
       "principal": false,
       "solo": {
         "tier": "PLATINUM",
-        "rank": "II",
-        "lp": 17,
+        "rank": "III",
+        "lp": 97,
         "wins": 42,
-        "losses": 37
+        "losses": 38
       },
       "flex": {
         "tier": "PLATINUM",
@@ -24954,19 +24954,19 @@
       "slug": "rdv-canyon",
       "alias": "RDV Canyon",
       "principal": true,
-      "flex": {
-        "tier": "DIAMOND",
-        "rank": "III",
-        "lp": 22,
-        "wins": 75,
-        "losses": 67
-      },
       "solo": {
         "tier": "DIAMOND",
         "rank": "IV",
         "lp": 0,
         "wins": 82,
         "losses": 73
+      },
+      "flex": {
+        "tier": "DIAMOND",
+        "rank": "III",
+        "lp": 22,
+        "wins": 75,
+        "losses": 67
       }
     },
     "giroroo#rdv": {
@@ -24994,19 +24994,19 @@
       "slug": "giroroo",
       "alias": "Giroroo",
       "principal": false,
-      "solo": {
-        "tier": "EMERALD",
-        "rank": "II",
-        "lp": 2,
-        "wins": 263,
-        "losses": 236
-      },
       "flex": {
         "tier": "EMERALD",
         "rank": "IV",
         "lp": 29,
         "wins": 29,
         "losses": 17
+      },
+      "solo": {
+        "tier": "EMERALD",
+        "rank": "II",
+        "lp": 0,
+        "wins": 264,
+        "losses": 237
       }
     },
     "killuasatoru#6257": {
