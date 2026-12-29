@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "finalizado",
- "actualizado": 1798584308867,
+ "actualizado": 1798586619532,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -129,12 +129,12 @@
    "nombre": "grangalax",
    "apodo": "Showmanco",
    "riot_id": "nandaris#6071",
-   "liga": "Platino I · 13 LP",
-   "lp_hoy": 36,
-   "partidas": 114,
-   "victorias": 50,
+   "liga": "Platino I · 32 LP",
+   "lp_hoy": 55,
+   "partidas": 115,
+   "victorias": 51,
    "derrotas": 64,
-   "racha": -1
+   "racha": 1
   }
  ]
 }
