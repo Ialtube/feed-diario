@@ -932,14 +932,14 @@
         "principal": true,
         "desde": "2026-12-29",
         "solo": {
-          "posicion": "Oro II · 73 LP",
-          "lp": 73,
-          "delta": -4,
+          "posicion": "Oro II · 45 LP",
+          "lp": 45,
+          "delta": -32,
           "cambio": null,
           "antes": "Oro II · 77 LP",
-          "partidas": 2,
-          "victorias": 309,
-          "derrotas": 305
+          "partidas": 5,
+          "victorias": 310,
+          "derrotas": 307
         },
         "flex": {
           "posicion": "Platino IV · 55 LP",
