@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "finalizado",
- "actualizado": 1798659157547,
+ "actualizado": 1798660877416,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -42,18 +42,6 @@
   },
   {
    "puesto": 3,
-   "nombre": "Wôlf",
-   "apodo": "Barro",
-   "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda I · 10 LP",
-   "lp_hoy": -17,
-   "partidas": 115,
-   "victorias": 59,
-   "derrotas": 56,
-   "racha": -2
-  },
-  {
-   "puesto": 4,
    "nombre": "TheTrevur",
    "apodo": "Urgod",
    "riot_id": "Grred#6577",
@@ -63,6 +51,18 @@
    "victorias": 50,
    "derrotas": 43,
    "racha": -1
+  },
+  {
+   "puesto": 4,
+   "nombre": "Wôlf",
+   "apodo": "Barro",
+   "riot_id": "Theossichi#9248",
+   "liga": "Esmeralda II · 92 LP",
+   "lp_hoy": -35,
+   "partidas": 116,
+   "victorias": 59,
+   "derrotas": 57,
+   "racha": -3
   },
   {
    "puesto": 5,
