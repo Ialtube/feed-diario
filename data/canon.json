@@ -323,6 +323,11 @@
           "tipo": "en pausa",
           "texto": "Reaparece el 28 de diciembre con una sola Flex, la gana y se va. Sigue debiendo la partida de soporte con Teemo.",
           "fecha": "2026-12-29"
+        },
+        {
+          "tipo": "villano",
+          "texto": "Diciembre: 62 de 99 fuera del reto y último dentro. Juzgado por ganar donde no se cobraba; sigue debiendo la partida con Teemo.",
+          "fecha": "2026-12-31"
         }
       ]
     },
@@ -355,6 +360,10 @@
         {
           "fecha": "2026-12-29",
           "texto": "el subcampeón del gorro"
+        },
+        {
+          "fecha": "2026-12-31",
+          "texto": "el de una sola camisa"
         }
       ],
       "rasgos": [
@@ -880,6 +889,10 @@
         {
           "fecha": "2026-12-13",
           "texto": "Vi: 1/6/5 en su estreno, tres muertes en nueve minutos ante una Bel'Veth 6/0/5"
+        },
+        {
+          "fecha": "2026-12-31",
+          "texto": "Sylas: 4/14/2 en Flex, nueve muertes en los últimos ocho minutos y cuatro en la misma baldosa"
         }
       ],
       "rivales": [],
@@ -1334,6 +1347,10 @@
         {
           "fecha": "2026-11-19",
           "texto": "Kayn: mata al Barón dos veces en una tarde y pierde las dos; diez muertes ante una Kindred 19/7/10"
+        },
+        {
+          "fecha": "2026-12-31",
+          "texto": "Seraphine: 0/13/2 en su primera partida de soporte, récord personal de muertes"
         }
       ],
       "rivales": [],
@@ -1729,6 +1746,11 @@
           "fecha": "2026-12-22",
           "campo": "estado",
           "texto": "Tiene la tercera página del acta fundacional, la de la cláusula"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Acusa a grangalax en el Juicio del Mes; firma las sentencias en blanco la víspera"
         }
       ]
     },
@@ -1974,6 +1996,11 @@
           "fecha": "2026-12-28",
           "campo": "estado",
           "texto": "Vendió una tirada entera de La Gaceta al peso y sigue cobrando su corona"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Vende a dos coronas quién apuesta por La Gaceta"
         }
       ]
     },
@@ -2288,6 +2315,11 @@
           "fecha": "2026-12-29",
           "campo": "estado",
           "texto": "Busca al que filtra portadas a La Gaceta y le ha dado las gracias al sospechoso"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Un tal E. P. apuesta cada noche a que La Gaceta saldrá antes; él dice que hay muchos"
         }
       ]
     },
@@ -2314,6 +2346,11 @@
           "fecha": "2026-12-14",
           "campo": "estado",
           "texto": "Por primera vez en su carrera, va ganando algo"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Presentó la mejor defensa de su carrera y se sentó encima de una seta"
         }
       ]
     },
@@ -2507,6 +2544,11 @@
           "fecha": "2026-12-29",
           "campo": "estado",
           "texto": "Una gota de su cera ha aparecido en el original que robó La Gaceta; la encontró él y la estaba limpiando"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Guardaba la sentencia en blanco que publicó La Gaceta; le han subido el sueldo"
         }
       ]
     },
@@ -2554,6 +2596,11 @@
           "fecha": "2026-12-27",
           "campo": "estado",
           "texto": "Sigue esperando a grangalax junto a las setas; ha puesto a un suplente para cubrir los turnos"
+        },
+        {
+          "fecha": "2026-12-31",
+          "campo": "estado",
+          "texto": "Testigo de cargo contra grangalax; dejó una seta en la silla de los testigos"
         }
       ]
     },
@@ -2732,6 +2779,10 @@
         },
         {
           "fecha": "2026-12-23",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "escalando"
         }
       ],
@@ -2991,6 +3042,13 @@
           "titulares": [
             "grangalax cae ante un Teemo tres horas antes de que le condenen a jugar con uno"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "Juicio del Mes de diciembre: grangalax gana 62 de 99 fuera del reto, el mejor porcentaje del grupo, y 19 de 51 en el reto, donde queda último. Su Flex va 104–104. Veredicto pendiente del jurado.",
+          "titulares": [
+            "grangalax va a juicio por tener un buen mes"
+          ]
         }
       ]
     },
@@ -3118,6 +3176,10 @@
         },
         {
           "fecha": "2026-12-29",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "escalando"
         }
       ],
@@ -3352,6 +3414,13 @@
           "titulares": [
             "Fr4nux pierde lo único que le quedaba"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "Fr4nux gana 51 puntos en SoloQ (3–2, Caitlyn 15/4/5) y hora y veinte después hace 0/10/2 con Sivir en la Flex del grupo.",
+          "titulares": [
+            "Fr4nux aparece a las cuatro y a las cinco y veinte ya no está"
+          ]
         }
       ]
     },
@@ -3387,6 +3456,10 @@
         },
         {
           "fecha": "2026-12-11",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "escalando"
         }
       ],
@@ -3432,6 +3505,13 @@
           "resumen": "La plantilla juega dos Flex de cinco un jueves y gana las dos: Fr4nux gana con el Corki denunciado y el Barón con la Diana de su primera maldición; TheTrevur, el peor en las dos.",
           "titulares": [
             "El jueves que no se rompió"
+          ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "Miércoles 30: tres partidas contra los mismos cinco (siglas TCO), sin repetir campeón: gana la primera y pierde las otras dos. En cinco noches así desde noviembre, 5 de 5 en la primera y 2 de 6 después; TheTrevur y grangalax, en todas.",
+          "titulares": [
+            "El grupo gana a cualquiera hasta que le piden otra"
           ]
         }
       ]
@@ -4049,6 +4129,13 @@
           "titulares": [
             "La Gaceta publica nuestra portada una hora antes que nosotros"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "La Gaceta publica la absolución de grangalax antes de que vote el jurado, con una sentencia firmada en blanco que guardaba Candil. Barbanegra revela que un tal E. P. apuesta cada noche a que La Gaceta saldrá antes. Al sospechoso le suben el sueldo.",
+          "titulares": [
+            "La Gaceta da la sentencia del Barón antes de que vote el jurado"
+          ]
         }
       ],
       "estados": [
@@ -4166,6 +4253,10 @@
         },
         {
           "fecha": "2026-12-29",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "escalando"
         }
       ]
@@ -5308,6 +5399,10 @@
         {
           "fecha": "2026-12-29",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -5446,6 +5541,13 @@
           "resumen": "Kayn declara sobre Giroroo: cuarta derrota seguida con él el lunes; después gana con Jarvan IV y Rek'Sai. Kayn avisa de que volverá.",
           "titulares": [
             "«Que no se encariñen. Volverá conmigo»"
+          ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "Galio declara: el miércoles lo despiertan Fr4nux en el centro y RDV Canyon de soporte, y pierde con los dos con siete muertes en cada una.",
+          "titulares": [
+            "«Duermo años enteros y me despertaron dos veces para esto»"
           ]
         }
       ]
@@ -6646,6 +6748,10 @@
         {
           "fecha": "2026-12-29",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2026-12-31",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6680,6 +6786,11 @@
             "El subcampeón del reto pierde contra el castigo",
             "Cobretuerca encuentra por fin a grangalax y tiene que soltarlo por ganar"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "resumen": "El Teemo declara contra grangalax en el Juicio del Mes y deja una seta en la silla, que se la lleva el abogado Leguleyo. La fiscal pide que la partida se pague en Nochevieja.",
+          "titulares": []
         }
       ]
     },
@@ -6960,6 +7071,10 @@
     {
       "fecha": "2026-12-25",
       "texto": "En Nochebuena no juega nadie: en 2026 fue el primer día sin partidas desde que existe el periódico."
+    },
+    {
+      "fecha": "2026-12-31",
+      "texto": "Cuando el grupo juega varias seguidas contra los mismos cinco, gana siempre la primera (5 de 5 hasta el 30 de diciembre) y se cae después (2 de 6)."
     }
   ],
   "chistes": [
@@ -7014,9 +7129,10 @@
         "2026-10-22",
         "2026-10-28",
         "2026-11-16",
-        "2026-11-19"
+        "2026-11-19",
+        "2026-12-31"
       ],
-      "usos": 5,
+      "usos": 6,
       "semilla": true
     },
     {
@@ -7102,9 +7218,10 @@
         "2026-12-08",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-15"
+        "2026-12-15",
+        "2026-12-31"
       ],
-      "usos": 5
+      "usos": 6
     },
     {
       "texto": "Locke en negativo",
@@ -7815,6 +7932,18 @@
       "jugador": "ipredatorz",
       "motivo": "Le dio cinco victorias de seis y un quadra el domingo; al día siguiente eligió a Lucian y ella murió diecisiete veces enfrente",
       "fecha": "2026-12-29"
+    },
+    {
+      "campeon": "Seraphine",
+      "jugador": "giroroo",
+      "motivo": "Contratada de estreno para la calle inferior: trece muertes, ningún asesinato y la gira cancelada",
+      "fecha": "2026-12-31"
+    },
+    {
+      "campeon": "Galio",
+      "jugador": "fr4nux",
+      "motivo": "Despertado al mediodía para morir cuatro veces en los diez primeros minutos ante un Twisted Fate que no necesitó hacer trampas",
+      "fecha": "2026-12-31"
     }
   ]
 }

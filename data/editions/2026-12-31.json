@@ -8,425 +8,359 @@
   ],
   "items": [
     {
-      "id": 0,
-      "kind": "portada",
-      "section": "PORTADA",
-      "desk": "",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "Giroroo, peor jugador del día: 0–1 y 13 muertes en 1 partidas",
-      "body": "Con un KDA de 0,15 y muy poco daño, Giroroo se corona hoy como lastre oficial del grupo. Fuentes cercanas confirman que ya está en cola para la siguiente.",
-      "stat": "0–1",
-      "stat_label": "victorias–derrotas",
-      "severity": 100,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 1,
-        "wl": "0–1",
-        "d": 13,
-        "kda": "0,15",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Seraphine",
-        "champs": "Seraphine",
-        "hours": "0,4"
-      }
-    },
-    {
       "id": 1,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "dierophant",
-      "alias": "Dierophant",
-      "headline": "Dierophant muere 14 veces en una sola partida y la policía de Piltover abre una investigación",
-      "body": "Sylas, 4/14/2, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
-      "stat": "14",
-      "stat_label": "muertes en una partida",
-      "severity": 6.6,
-      "facts": {
-        "alias": "Dierophant",
-        "games": 4,
-        "wl": "1–3",
-        "d": 14,
-        "kda": "1,81",
-        "dmg_txt": "el 21,6 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
-        "champ": "Sylas",
-        "champs": "Sylas, Wukong y Jarvan IV",
-        "hours": "2,0",
-        "kdas": "4/14/2",
-        "queue": "Ranked Flex",
-        "mins": 23,
-        "every": "1:41",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "crónica deportiva",
+      "clave": "premade:EUW1_8092647435",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "El grupo gana a cualquiera hasta que le piden otra",
+      "subtitulo": "Cinco noches, cinco equipos distintos y cinco victorias en la primera partida. De la segunda en adelante, dos de seis.",
+      "body": "El miércoles, a las seis y cuarto de la tarde, el grupo se sentó a jugar tres seguidas contra los mismos cinco, todos con las mismas siglas en el nombre. Olía a torneo. Y en estas noches pasa algo que a los nuestros les sienta como una denuncia: el campeón que ya ha salido no vuelve a salir. Ni el tuyo ni el de enfrente.\n\nLa primera fue preciosa. TheTrevur sacó a Urgot. Dierophant, a Wukong. grangalax, a Syndra. Cada uno llegó con lo que se sabe de memoria y ganaron en media hora.\n\nLuego hubo que jugar la segunda.\n\nTheTrevur llevó a Urgot en ochenta y cuatro de las ochenta y seis partidas del reto. Es un hombre con una sola camisa, y la acababa de manchar. Salió con Cho'Gath, un monstruo que crece cada vez que se come a alguien. Se quedó bajito. Dierophant, ya sin Wukong, cogió a Jarvan IV y trabajó como un mulo: dos dragones, el Heraldo y las larvas. Perdieron con todo eso en la mochila.\n\nPara la tercera quedaba el fondo del armario. grangalax eligió a Xerath, que mata desde otra provincia, y no mató desde ninguna. RDV Canyon, con Galio, tampoco. Entre los cinco hicieron siete asesinatos. El Xin Zhao de enfrente hizo nueve él solo y se fue a casa sin haberse muerto.\n\nNo fue mala suerte. La hemeroteca guarda cinco noches así desde noviembre, todas con TheTrevur y grangalax en el equipo. La primera partida la ganaron siempre. Después, dos de seis.\n\nLos rivales no mejoran. En la primera ven lo que el grupo sabe hacer. En la segunda, el resto.\n\nLas otras dos noches torcidas acabaron en empate porque nadie pidió la tercera. El miércoles la jugaron.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-31-1.jpg",
+      "campeon": "Galio",
+      "entrevistado": null,
+      "pie": "La pizarra del equipo, el miércoles a las siete y cuarto. Sigue sin borrarse.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 1000,
+      "facts": {},
+      "hilo": "el-rincon-del-viciado",
+      "replica": null,
+      "meme": {
+        "plantilla": "gru",
+        "lineas": [
+          "Ganar la primera con lo que sabemos jugar",
+          "No se puede repetir campeón",
+          "Jugar la segunda con lo que no sabemos",
+          "Jugar la segunda con lo que no sabemos"
+        ]
+      },
+      "saga": {
+        "id": "el-rincon-del-viciado",
+        "titulo": "El Rincón del Viciado vuelve a la ACE League",
+        "capitulo": 7,
+        "estado": "escalando"
       }
     },
     {
       "id": 2,
-      "kind": "desaparecido",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": "giroroo",
-      "alias": "Giroroo",
-      "headline": "Giroroo, desaparecido en combate: 18,2 % de participación en kills",
-      "body": "De cada diez kills de su equipo, en más de seis no estaba. Fuentes cercanas apuntan a una larga relación con los súbditos de su línea.",
-      "stat": "18 %",
-      "stat_label": "participación en kills",
-      "severity": 6.36,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 1,
-        "wl": "0–1",
-        "d": 13,
-        "kda": "0,15",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Seraphine",
-        "champs": "Seraphine",
-        "hours": "0,4",
-        "kp": "18,2 %"
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "juicio",
+      "clave": null,
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "grangalax va a juicio por tener un buen mes",
+      "subtitulo": "El líder de la General ha ganado en diciembre 62 de 99 partidas, el mejor porcentaje del grupo. En ninguna de las 99 había dinero.",
+      "body": "Último día del mes, Juicio del Mes. En el banquillo, grangalax, el Barón de la Moneda, que encabeza la General de la Vergüenza. Acusa la fiscal Hexwick. Defiende Gaspar Leguleyo, que cobra en LP prestados.\n\nLa fiscal venía a por un manco y se encontró con el expediente de un señor que gana. Más a menudo que cualquiera de sus amigos. Hubo murmullos. Un ujier pidió que se comprobara el nombre.\n\n«Ahora enseñen la otra cuenta», dijo Hexwick.\n\nLa otra es la del SoloQ Challenge, el reto del grupo, donde el primero cobraba treinta euros y el último pagaba una ronda. Mismo mes y mismas manos: diecinueve victorias en cincuenta y una partidas. Quedó último.\n\n«Un inútil me daría pena», expuso la fiscal. «Este sabe jugar y lo hace a escondidas.»\n\nLeguleyo se levantó con un solo papel: la Flex de su cliente en toda la temporada. Ciento cuatro ganadas y ciento cuatro perdidas. «Señoría, doscientas ocho partidas y el mundo está exactamente donde estaba. Mi cliente no ha hecho nada.» Es la mejor defensa que ha presentado en su carrera, y consiste en que el acusado da igual.\n\nEl testigo de cargo fue un Teemo. Declaró desde una silla con dos cojines que grangalax le debe, por quedar último, una partida entera de soporte. Lleva esperándola desde el día 23. Al bajarse dejó algo en el asiento. La fiscal lo vio. El abogado, no.\n\nHexwick pide que la deuda se pague esta misma noche. Leguleyo pide la absolución y, si puede ser, cobrar.\n\nEl veredicto es cosa del jurado popular, que son ustedes.\n\nLa vista se suspendió diez minutos para atender al abogado.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2026-12-31-2.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "Prueba de cargo número uno. La defensa ha pedido una copia para enmarcarla.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 599,
+      "facts": {},
+      "hilo": "la-moneda",
+      "replica": null,
+      "meme": {
+        "plantilla": "rollsafe",
+        "lineas": [
+          "No puedes perder dinero jugando bien",
+          "si solo juegas bien donde no hay dinero"
+        ]
+      },
+      "saga": {
+        "id": "la-moneda",
+        "titulo": "La moneda de grangalax",
+        "capitulo": 37,
+        "estado": "escalando"
       }
     },
     {
       "id": 3,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "crónica",
+      "clave": "estreno:giroroo:Seraphine",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
       "player": "giroroo",
       "alias": "Giroroo",
-      "headline": "Giroroo muere 13 veces en una sola partida y la policía de Piltover abre una investigación",
-      "body": "Seraphine, 0/13/2, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
-      "stat": "13",
-      "stat_label": "muertes en una partida",
-      "severity": 6.2,
-      "facts": {
-        "alias": "Giroroo",
-        "games": 1,
-        "wl": "0–1",
-        "d": 13,
-        "kda": "0,15",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Seraphine",
-        "champs": "Seraphine",
-        "hours": "0,4",
-        "kdas": "0/13/2",
-        "queue": "Ranked Flex",
-        "mins": 23,
-        "every": "1:48",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
-      }
+      "headline": "Giroroo estrena a Seraphine y la retiran del escenario trece veces",
+      "subtitulo": "",
+      "body": "Seraphine es cantante. Oye el alma de la gente y le pone música. El miércoles, a las 17:21, la contrató Giroroo, que vive en la jungla y al que no le constaba ni una partida de soporte en este periódico.\n\nEl público lo puso el equipo rival y vino con cuchillos. Katarina hizo veinticinco asesinatos, más del doble que nuestros cinco juntos.\n\nSeraphine salió trece veces y las trece la sacaron en camilla. Es el récord de Giroroo. El anterior eran once, con Darius, que por lo menos lleva un hacha. No mató a nadie. Dio dos asistencias en veinticuatro minutos: se sabía el estribillo.\n\nEl coro tampoco ayudó. Entre los cinco sumaron cincuenta y nueve muertes. Al grupo ya le había pasado en octubre, pero entonces tardó treinta y ocho minutos. Se ve que han ensayado.\n\nEn la siguiente partida, Giroroo ya no estaba. Ocupó su sitio RDV Canyon y ganaron.\n\nLa gira queda cancelada. Seraphine dice que oye el alma de todo el mundo y que la de su calle pedía socorro.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Seraphine",
+      "entrevistado": null,
+      "pie": "Seraphine, antes del concierto. No hay fotos de después.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 398,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     },
     {
       "id": 4,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "La Lonja de Aguasturbias congela los fondos de Fr4nux: 26,5 % del oro, 19,3 % del daño",
-      "body": "Con Corki cobró 7,1 puntos más de oro que de daño. En Aguasturbias han colgado a gente por estafas más pequeñas.",
-      "stat": "−7,1",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 5.86,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 9,
-        "wl": "4–5",
-        "d": 55,
-        "kda": "2,11",
-        "dmg_txt": "el 23,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 23,0 % del daño de su equipo de media",
-        "champ": "Corki",
-        "champs": "Corki, Caitlyn y Galio",
-        "hours": "4,5",
-        "gold": "26,5 %",
-        "share": "19,3 %",
-        "gap": "7,1"
-      }
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "parte policial",
+      "clave": "mismo_sitio:dierophant:EUW1_8092454928",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "dierophant",
+      "alias": "Dierophant",
+      "headline": "Sylas se fuga catorce veces en una tarde y no llega a ningún sitio",
+      "subtitulo": "",
+      "body": "Comisaría de Piltover. Sylas pasó quince años encadenado en una celda de Demacia. El miércoles lo sacó Dierophant, que acabó primero en la tabla del reto y se quedó sin corona por no jugar los últimos cinco días.\n\n17:28. Primera fuga. El sujeto sale de la base y es devuelto a ella.\n\n17:31. Tercera. El agente de guardia deja la puerta abierta para no levantarse más.\n\n17:35. Quinta. Se observa que varias detenciones se producen en la misma baldosa. Acabarán siendo cuatro. El comisario Cobretuerca ordena vigilarla y luego retira al agente: el sospechoso acude solo.\n\n17:37. Empieza lo gordo. Nueve fugas en ocho minutos. No da tiempo a rellenar el impreso y se le abre una ficha de cliente.\n\nConsta que en una de las salidas mató a tres seguidos. Se le anotó como atenuante mientras se le volvía a detener.\n\n17:45. Cae el Nexo. El sujeto queda en libertad por falta de base a la que devolverlo.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Sylas",
+      "entrevistado": null,
+      "pie": "El fugado. Las cadenas son suyas; se las trae de casa.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 397,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     },
     {
       "id": 5,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "grangalax",
-      "alias": "grangalax",
-      "headline": "Récord de grangalax: 12 muertes en 23 minutos",
-      "body": "Con Aurelion Sol murió cada 1:57 de media. Derrota, claro. El contador de muertes pidió una pausa.",
-      "stat": "12",
-      "stat_label": "muertes en una partida",
-      "severity": 5.8,
-      "facts": {
-        "alias": "grangalax",
-        "games": 4,
-        "wl": "1–3",
-        "d": 12,
-        "kda": "1,07",
-        "dmg_txt": "el 24,9 % del daño de su equipo",
-        "dmg_txt_cap": "El 24,9 % del daño de su equipo de media",
-        "champ": "Aurelion Sol",
-        "champs": "Aurelion Sol, Syndra y Viktor",
-        "hours": "2,0",
-        "kdas": "3/12/0",
-        "queue": "Ranked Flex",
-        "mins": 23,
-        "every": "1:57",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "entrevista",
+      "clave": "estreno:fr4nux:Galio",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "«Duermo años enteros y me despertaron dos veces para esto»",
+      "subtitulo": "",
+      "body": "Galio es una estatua. Demacia lo talló para que la defendiera y solo despierta cuando hay magia cerca. Entre guerra y guerra pasa años de pie, viendo hacer lo suyo a las palomas. El miércoles lo despertaron dos personas distintas y perdió con las dos.\n\n—¿Quién fue el primero?\n\n—Fr4nux. A la una menos seis de la tarde.\n\n—No le había sacado nunca, que nos conste.\n\n—A los tres minutos ya me había matado. Yo en tres minutos no he terminado de abrir los ojos.\n\n—Y por la noche, RDV Canyon.\n\n—De soporte. Me hicieron para proteger un reino y me puso a cuidar de un Corki.\n\n—Con él había ganado usted siete de diez.\n\n—Por eso me levanté.\n\n—Siete muertes. Con Fr4nux, otras siete.\n\n—Las palomas son menos puntuales.\n\n—¿Y asesinatos?\n\n—Con RDV Canyon, ninguno. Tampoco los hizo el Braum de enfrente, pero él repartió veinte asistencias y cayó una vez. Lleva una puerta a cuestas y la usa.\n\n—¿Piensa volver a dormirse?\n\n—¿Ha visto usted la partida? No me había despertado.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Galio",
+      "entrevistado": "Galio",
+      "pie": "Galio, durante la entrevista. O no. No hay forma de saberlo.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 396,
+      "facts": {},
+      "hilo": "el-sindicato-cambia-de-bando",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-sindicato-cambia-de-bando",
+        "titulo": "El Sindicato cambia de bando",
+        "capitulo": 21,
+        "estado": "escalando"
       }
     },
     {
       "id": 6,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "Detenido Fr4nux por alimentar al enemigo: 11 muertes con Ekko",
-      "body": "Los hechos ocurrieron en una Ranked Solo/Dúo de 29 minutos. Resultado: 5/11/10. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
-      "stat": "11",
-      "stat_label": "muertes en una partida",
-      "severity": 5.4,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 9,
-        "wl": "4–5",
-        "d": 11,
-        "kda": "2,11",
-        "dmg_txt": "el 23,0 % del daño de su equipo",
-        "dmg_txt_cap": "El 23,0 % del daño de su equipo de media",
-        "champ": "Ekko",
-        "champs": "Corki, Caitlyn y Galio",
-        "hours": "4,5",
-        "kdas": "5/11/10",
-        "queue": "Ranked Solo/Dúo",
-        "mins": 29,
-        "every": "2:38",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "noticia",
+      "clave": null,
+      "section": "COMUNICACIÓN",
+      "desk": "Radio Zaun",
+      "player": null,
+      "alias": null,
+      "headline": "La Gaceta da la sentencia del Barón antes de que vote el jurado",
+      "subtitulo": "",
+      "body": "El juicio a grangalax que publicamos hoy no tiene veredicto: lo deciden los lectores, y la votación se abre con esta edición. La Gaceta, el periódico rival, lo ha dado a las seis de la mañana. Absuelto.\n\nTraía la firma de la fiscal Hexwick, y es auténtica. La fiscal firma las sentencias en blanco la víspera, para ir adelantando. El papel dormía en un cajón de esta redacción. La llave la tiene Tobías Candil, el aprendiz que hace dos días encontró su propia cera en otra portada robada.\n\nEl director le ha preguntado si sabía algo. Candil ha dicho que no. Llevaba un ejemplar de La Gaceta debajo del brazo, dedicado.\n\nLe han subido el sueldo.\n\nLa explicación la tiene Barbanegra, el corredor de la Lonja, y la vende a dos coronas. Todas las noches entra una apuesta a que La Gaceta sacará la noticia antes que nosotros. Siempre gana. La firma un tal E. P.\n\nNuestro director se llama Evaristo Plumanegra. Dice que hay muchos.",
+      "stat": "06:00",
+      "stat_label": "hora de una sentencia que aún no existe",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 395,
+      "facts": {},
+      "hilo": "la-guerra-de-los-periodicos",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-guerra-de-los-periodicos",
+        "titulo": "La guerra de los periódicos",
+        "capitulo": 47,
+        "estado": "escalando"
       }
     },
     {
       "id": 7,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
-      "player": "thetrevur",
-      "alias": "TheTrevur",
-      "headline": "Detenido TheTrevur por alimentar al enemigo: 10 muertes con Dr. Mundo",
-      "body": "Los hechos ocurrieron en una Ranked Flex de 23 minutos. Resultado: 4/10/0. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
-      "stat": "10",
-      "stat_label": "muertes en una partida",
-      "severity": 5.0,
-      "facts": {
-        "alias": "TheTrevur",
-        "games": 4,
-        "wl": "1–3",
-        "d": 10,
-        "kda": "0,96",
-        "dmg_txt": "el 22,3 % del daño de su equipo",
-        "dmg_txt_cap": "El 22,3 % del daño de su equipo de media",
-        "champ": "Dr. Mundo",
-        "champs": "Dr. Mundo, Urgot y Cho'Gath",
-        "hours": "2,0",
-        "kdas": "4/10/0",
-        "queue": "Ranked Flex",
-        "mins": 23,
-        "every": "2:21",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
-      }
-    },
-    {
-      "id": 8,
-      "kind": "duo",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": null,
-      "alias": null,
-      "headline": "Sociedad limitada: TheTrevur + grangalax se van 1–3",
-      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
-      "stat": "1–3",
-      "stat_label": "juntos",
-      "severity": 5,
-      "facts": {
-        "a": "TheTrevur",
-        "b": "grangalax",
-        "w": 1,
-        "l": 3
-      }
-    },
-    {
-      "id": 9,
-      "kind": "duo",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": null,
-      "alias": null,
-      "headline": "Fr4nux y TheTrevur, dúo del desastre: 1–3 juntos",
-      "body": "Juntos suman más derrotas que victorias. Por separado, al menos, pierden en partidas distintas.",
-      "stat": "1–3",
-      "stat_label": "juntos",
-      "severity": 5,
-      "facts": {
-        "a": "Fr4nux",
-        "b": "TheTrevur",
-        "w": 1,
-        "l": 3
-      }
-    },
-    {
-      "id": 10,
-      "kind": "maldito",
-      "section": "CULTURA",
-      "desk": "Biblioteca de Shurima",
-      "player": "thetrevur",
-      "alias": "TheTrevur",
-      "headline": "TheTrevur insiste con Dr. Mundo: 2 partidas, 2 derrotas",
-      "body": "La definición de locura es repetir lo mismo esperando otro resultado. TheTrevur lo repitió 2 veces.",
-      "stat": "0–2",
-      "stat_label": "con Dr. Mundo",
-      "severity": 4.5,
-      "facts": {
-        "alias": "TheTrevur",
-        "games": 4,
-        "wl": "1–3",
-        "d": 24,
-        "kda": "0,96",
-        "dmg_txt": "el 22,3 % del daño de su equipo",
-        "dmg_txt_cap": "El 22,3 % del daño de su equipo de media",
-        "champ": "Dr. Mundo",
-        "champs": "Dr. Mundo, Urgot y Cho'Gath",
-        "hours": "2,0",
-        "n": 2
-      }
-    },
-    {
-      "id": 11,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "grangalax",
-      "alias": "grangalax",
-      "headline": "Previsión para grangalax: gris durante 13 minutos",
-      "body": "Hoy pasó 13 minutos muerto, el 11,3 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
-      "stat": "13 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.86,
-      "facts": {
-        "alias": "grangalax",
-        "games": 4,
-        "wl": "1–3",
-        "d": 27,
-        "kda": "1,07",
-        "dmg_txt": "el 24,9 % del daño de su equipo",
-        "dmg_txt_cap": "El 24,9 % del daño de su equipo de media",
-        "champ": "Aurelion Sol",
-        "champs": "Aurelion Sol, Syndra y Viktor",
-        "hours": "2,0",
-        "dead_mins": 13,
-        "dead_pct": "11,3 %"
-      }
-    },
-    {
-      "id": 12,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "dierophant",
-      "alias": "Dierophant",
-      "headline": "Dierophant se pasa 12 minutos en la pantalla gris",
-      "body": "El 10,8 % de su día en la Grieta lo pasó mirando el contador de reaparición. Ya se sabe de memoria el mapa en blanco y negro.",
-      "stat": "12 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 3.8,
-      "facts": {
-        "alias": "Dierophant",
-        "games": 4,
-        "wl": "1–3",
-        "d": 26,
-        "kda": "1,81",
-        "dmg_txt": "el 21,6 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
-        "champ": "Sylas",
-        "champs": "Sylas, Wukong y Jarvan IV",
-        "hours": "2,0",
-        "dead_mins": 12,
-        "dead_pct": "10,8 %"
-      }
-    },
-    {
-      "id": 13,
-      "kind": "gris",
-      "section": "SOCIEDAD",
-      "desk": "Ecos de Jonia",
-      "player": "rdv-canyon",
-      "alias": "RDV Canyon",
-      "headline": "Día anodino para RDV Canyon (1–2), lo cual para él ya es un éxito",
-      "body": "Sin escándalos, sin hazañas. La redacción se ha quedado sin material, que es lo más cerca que estará de un elogio.",
-      "stat": "1–2",
-      "stat_label": "victorias–derrotas",
-      "severity": 1,
-      "facts": {
-        "alias": "RDV Canyon",
-        "games": 3,
-        "wl": "1–2",
-        "d": 19,
-        "kda": "1,58",
-        "dmg_txt": "muy poco daño",
-        "dmg_txt_cap": "Muy poco daño de media",
-        "champ": "Galio",
-        "champs": "Blitzcrank, Karma y Galio",
-        "hours": "1,6"
-      }
-    },
-    {
-      "id": 14,
-      "kind": "mencion",
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "exhibicion:dierophant",
       "section": "EL FARO DE LA ESPERANZA",
       "desk": "Centinelas de la Luz",
       "player": "dierophant",
       "alias": "Dierophant",
-      "headline": "El Faro de la Esperanza ilumina hoy a Dierophant: 1–3",
-      "body": "Mientras la Niebla Negra cubría al resto del grupo, Dierophant aguantó con un KDA de 1,81. Los Centinelas de la Luz no van a reclutarle, pero hoy al menos no se ha perdido en la Ruina.",
-      "stat": "1–3",
-      "stat_label": "victorias–derrotas",
-      "severity": 0.5,
-      "facts": {
-        "alias": "Dierophant",
-        "games": 4,
-        "wl": "1–3",
-        "d": 26,
-        "kda": "1,81",
-        "dmg_txt": "el 21,6 % del daño de su equipo",
-        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
-        "champ": "Sylas",
-        "champs": "Sylas, Wukong y Jarvan IV",
-        "hours": "2,0"
+      "headline": "Dierophant gana una y ya se sabe cuál de los dos era",
+      "subtitulo": "",
+      "body": "Una hora después de morirse catorce veces con Sylas, Dierophant sacó a Wukong y mató a once, cayó dos y se llevó el Barón. Fue la única que ganaron juntos en toda la tarde. Wukong pelea con un clon de sí mismo que engaña al rival. El Faro ha revisado las dos partidas y ya tiene claro que a la primera mandó al clon.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 194,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 8,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "muertes:grangalax",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "El Barón se toma las doce uvas un día antes y a muerte por uva",
+      "subtitulo": "",
+      "body": "grangalax murió doce veces con Aurelion Sol el miércoles por la tarde, una cada dos minutos, con una Katarina marcando los cuartos. Aurelion Sol forja estrellas y mide el tiempo en eras. Ese día lo midió en súbditos: su rival le sacó cincuenta y siete. Dice la tradición que quien se acaba las doce tiene suerte todo el año. Luego jugó tres más y perdió dos.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 193,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 9,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "vision:thetrevur",
+      "section": "CIENCIA",
+      "desk": "Academia de Piltover",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "Un guardián en veinticuatro minutos y TheTrevur no estaba debajo",
+      "subtitulo": "",
+      "body": "El Dr. Mundo va donde le place. Con TheTrevur fue diez veces al mismo cementerio y solo encendió una luz en todo el camino. Para comparar, la Academia de Piltover ha mirado a RDV Canyon: ciento treinta y siete guardianes en tres partidas y diecinueve muertes. Conclusión provisional: uno se muere a oscuras y el otro sale mejor en la foto.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 192,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 10,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "carry:fr4nux",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Fr4nux aparece a las cuatro y a las cinco y veinte ya no está",
+      "subtitulo": "",
+      "body": "El Instituto Hextech lleva desde octubre buscando el daño de Fr4nux. El miércoles lo encontró en SoloQ: quince asesinatos con Caitlyn y casi el cuarenta por ciento de su equipo. Hora y veinte después quedó con los amigos, cogió a Sivir y no mató a nadie en diez vidas. Solo, ganó cincuenta y un puntos. En la Flex, con el grupo, perdió quince. El Instituto ya no busca el daño. Busca a los testigos.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 191,
+      "facts": {},
+      "hilo": "carry-not-found",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "carry-not-found",
+        "titulo": "En busca del daño perdido de Fr4nux",
+        "capitulo": 34,
+        "estado": "escalando"
       }
     },
     {
-      "id": 15,
-      "kind": "ausentes",
-      "section": "AUSENTES",
-      "desk": "Perdidos en el Vacío",
-      "player": null,
+      "id": 11,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": null,
+      "section": "SOLOQ CHALLENGE",
+      "desk": "",
+      "player": "wolf",
       "alias": null,
-      "headline": "Desaparecidos del día: GSJoseador, Wôlf, Saiko y iPredatoRz",
-      "body": "Ni una partida. La Grieta respira tranquila por un día.",
-      "stat": "4",
-      "stat_label": "no jugaron",
-      "severity": 0.2,
-      "facts": {
-        "names": "GSJoseador, Wôlf, Saiko y iPredatoRz"
-      }
+      "headline": "Wôlf no estaba en el equipo y perdió catorce segundos después",
+      "subtitulo": "",
+      "body": "El reto se acabó el día 23, pero Wôlf sigue yendo. El miércoles, mientras cinco amigos suyos perdían la última de la noche, él perdía por su cuenta con Gragas: ningún asesinato, seis muertes y de Esmeralda I a Esmeralda II. Ellos cayeron a las 20:53:55. Él, a las 20:54:09. Hay quien está cuando se le necesita. Wôlf está en otra partida, pero acompaña en el sentimiento.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 190,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     }
   ],
-  "frase": "Hay dos tipos de jugadores: los que farmean y los de este grupo.",
+  "frase": "Todo el mundo te respeta hasta la segunda partida.",
   "ranking": [
     {
       "slug": "giroroo",
@@ -2235,5 +2169,782 @@
     "acertantes": [],
     "votos": {},
     "estado": "ok"
-  }
+  },
+  "items_plantilla": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo, peor jugador del día: 0–1 y 13 muertes en 1 partidas",
+      "body": "Con un KDA de 0,15 y muy poco daño, Giroroo se corona hoy como lastre oficial del grupo. Fuentes cercanas confirman que ya está en cola para la siguiente.",
+      "stat": "0–1",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 1,
+        "wl": "0–1",
+        "d": 13,
+        "kda": "0,15",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Seraphine",
+        "champs": "Seraphine",
+        "hours": "0,4"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "dierophant",
+      "alias": "Dierophant",
+      "headline": "Dierophant muere 14 veces en una sola partida y la policía de Piltover abre una investigación",
+      "body": "Sylas, 4/14/2, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
+      "stat": "14",
+      "stat_label": "muertes en una partida",
+      "severity": 6.6,
+      "facts": {
+        "alias": "Dierophant",
+        "games": 4,
+        "wl": "1–3",
+        "d": 14,
+        "kda": "1,81",
+        "dmg_txt": "el 21,6 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
+        "champ": "Sylas",
+        "champs": "Sylas, Wukong y Jarvan IV",
+        "hours": "2,0",
+        "kdas": "4/14/2",
+        "queue": "Ranked Flex",
+        "mins": 23,
+        "every": "1:41",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 2,
+      "kind": "desaparecido",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo, desaparecido en combate: 18,2 % de participación en kills",
+      "body": "De cada diez kills de su equipo, en más de seis no estaba. Fuentes cercanas apuntan a una larga relación con los súbditos de su línea.",
+      "stat": "18 %",
+      "stat_label": "participación en kills",
+      "severity": 6.36,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 1,
+        "wl": "0–1",
+        "d": 13,
+        "kda": "0,15",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Seraphine",
+        "champs": "Seraphine",
+        "hours": "0,4",
+        "kp": "18,2 %"
+      }
+    },
+    {
+      "id": 3,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "giroroo",
+      "alias": "Giroroo",
+      "headline": "Giroroo muere 13 veces en una sola partida y la policía de Piltover abre una investigación",
+      "body": "Seraphine, 0/13/2, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
+      "stat": "13",
+      "stat_label": "muertes en una partida",
+      "severity": 6.2,
+      "facts": {
+        "alias": "Giroroo",
+        "games": 1,
+        "wl": "0–1",
+        "d": 13,
+        "kda": "0,15",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Seraphine",
+        "champs": "Seraphine",
+        "hours": "0,4",
+        "kdas": "0/13/2",
+        "queue": "Ranked Flex",
+        "mins": 23,
+        "every": "1:48",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "La Lonja de Aguasturbias congela los fondos de Fr4nux: 26,5 % del oro, 19,3 % del daño",
+      "body": "Con Corki cobró 7,1 puntos más de oro que de daño. En Aguasturbias han colgado a gente por estafas más pequeñas.",
+      "stat": "−7,1",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 5.86,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 9,
+        "wl": "4–5",
+        "d": 55,
+        "kda": "2,11",
+        "dmg_txt": "el 23,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 23,0 % del daño de su equipo de media",
+        "champ": "Corki",
+        "champs": "Corki, Caitlyn y Galio",
+        "hours": "4,5",
+        "gold": "26,5 %",
+        "share": "19,3 %",
+        "gap": "7,1"
+      }
+    },
+    {
+      "id": 5,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Récord de grangalax: 12 muertes en 23 minutos",
+      "body": "Con Aurelion Sol murió cada 1:57 de media. Derrota, claro. El contador de muertes pidió una pausa.",
+      "stat": "12",
+      "stat_label": "muertes en una partida",
+      "severity": 5.8,
+      "facts": {
+        "alias": "grangalax",
+        "games": 4,
+        "wl": "1–3",
+        "d": 12,
+        "kda": "1,07",
+        "dmg_txt": "el 24,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 24,9 % del daño de su equipo de media",
+        "champ": "Aurelion Sol",
+        "champs": "Aurelion Sol, Syndra y Viktor",
+        "hours": "2,0",
+        "kdas": "3/12/0",
+        "queue": "Ranked Flex",
+        "mins": 23,
+        "every": "1:57",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 6,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Detenido Fr4nux por alimentar al enemigo: 11 muertes con Ekko",
+      "body": "Los hechos ocurrieron en una Ranked Solo/Dúo de 29 minutos. Resultado: 5/11/10. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
+      "stat": "11",
+      "stat_label": "muertes en una partida",
+      "severity": 5.4,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 9,
+        "wl": "4–5",
+        "d": 11,
+        "kda": "2,11",
+        "dmg_txt": "el 23,0 % del daño de su equipo",
+        "dmg_txt_cap": "El 23,0 % del daño de su equipo de media",
+        "champ": "Ekko",
+        "champs": "Corki, Caitlyn y Galio",
+        "hours": "4,5",
+        "kdas": "5/11/10",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 29,
+        "every": "2:38",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 7,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "Detenido TheTrevur por alimentar al enemigo: 10 muertes con Dr. Mundo",
+      "body": "Los hechos ocurrieron en una Ranked Flex de 23 minutos. Resultado: 4/10/0. Derrota, claro. El rival ya le ha enviado una cesta de agradecimiento.",
+      "stat": "10",
+      "stat_label": "muertes en una partida",
+      "severity": 5.0,
+      "facts": {
+        "alias": "TheTrevur",
+        "games": 4,
+        "wl": "1–3",
+        "d": 10,
+        "kda": "0,96",
+        "dmg_txt": "el 22,3 % del daño de su equipo",
+        "dmg_txt_cap": "El 22,3 % del daño de su equipo de media",
+        "champ": "Dr. Mundo",
+        "champs": "Dr. Mundo, Urgot y Cho'Gath",
+        "hours": "2,0",
+        "kdas": "4/10/0",
+        "queue": "Ranked Flex",
+        "mins": 23,
+        "every": "2:21",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 8,
+      "kind": "duo",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "Sociedad limitada: TheTrevur + grangalax se van 1–3",
+      "body": "La sinergia de este dúo es la de una tostadora en la bañera.",
+      "stat": "1–3",
+      "stat_label": "juntos",
+      "severity": 5,
+      "facts": {
+        "a": "TheTrevur",
+        "b": "grangalax",
+        "w": 1,
+        "l": 3
+      }
+    },
+    {
+      "id": 9,
+      "kind": "duo",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": null,
+      "alias": null,
+      "headline": "Fr4nux y TheTrevur, dúo del desastre: 1–3 juntos",
+      "body": "Juntos suman más derrotas que victorias. Por separado, al menos, pierden en partidas distintas.",
+      "stat": "1–3",
+      "stat_label": "juntos",
+      "severity": 5,
+      "facts": {
+        "a": "Fr4nux",
+        "b": "TheTrevur",
+        "w": 1,
+        "l": 3
+      }
+    },
+    {
+      "id": 10,
+      "kind": "maldito",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "thetrevur",
+      "alias": "TheTrevur",
+      "headline": "TheTrevur insiste con Dr. Mundo: 2 partidas, 2 derrotas",
+      "body": "La definición de locura es repetir lo mismo esperando otro resultado. TheTrevur lo repitió 2 veces.",
+      "stat": "0–2",
+      "stat_label": "con Dr. Mundo",
+      "severity": 4.5,
+      "facts": {
+        "alias": "TheTrevur",
+        "games": 4,
+        "wl": "1–3",
+        "d": 24,
+        "kda": "0,96",
+        "dmg_txt": "el 22,3 % del daño de su equipo",
+        "dmg_txt_cap": "El 22,3 % del daño de su equipo de media",
+        "champ": "Dr. Mundo",
+        "champs": "Dr. Mundo, Urgot y Cho'Gath",
+        "hours": "2,0",
+        "n": 2
+      }
+    },
+    {
+      "id": 11,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "grangalax",
+      "alias": "grangalax",
+      "headline": "Previsión para grangalax: gris durante 13 minutos",
+      "body": "Hoy pasó 13 minutos muerto, el 11,3 % de su tiempo en partida. Probabilidad de respawn: alta. Probabilidad de servir de algo: baja.",
+      "stat": "13 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.86,
+      "facts": {
+        "alias": "grangalax",
+        "games": 4,
+        "wl": "1–3",
+        "d": 27,
+        "kda": "1,07",
+        "dmg_txt": "el 24,9 % del daño de su equipo",
+        "dmg_txt_cap": "El 24,9 % del daño de su equipo de media",
+        "champ": "Aurelion Sol",
+        "champs": "Aurelion Sol, Syndra y Viktor",
+        "hours": "2,0",
+        "dead_mins": 13,
+        "dead_pct": "11,3 %"
+      }
+    },
+    {
+      "id": 12,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "dierophant",
+      "alias": "Dierophant",
+      "headline": "Dierophant se pasa 12 minutos en la pantalla gris",
+      "body": "El 10,8 % de su día en la Grieta lo pasó mirando el contador de reaparición. Ya se sabe de memoria el mapa en blanco y negro.",
+      "stat": "12 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 3.8,
+      "facts": {
+        "alias": "Dierophant",
+        "games": 4,
+        "wl": "1–3",
+        "d": 26,
+        "kda": "1,81",
+        "dmg_txt": "el 21,6 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
+        "champ": "Sylas",
+        "champs": "Sylas, Wukong y Jarvan IV",
+        "hours": "2,0",
+        "dead_mins": 12,
+        "dead_pct": "10,8 %"
+      }
+    },
+    {
+      "id": 13,
+      "kind": "gris",
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "rdv-canyon",
+      "alias": "RDV Canyon",
+      "headline": "Día anodino para RDV Canyon (1–2), lo cual para él ya es un éxito",
+      "body": "Sin escándalos, sin hazañas. La redacción se ha quedado sin material, que es lo más cerca que estará de un elogio.",
+      "stat": "1–2",
+      "stat_label": "victorias–derrotas",
+      "severity": 1,
+      "facts": {
+        "alias": "RDV Canyon",
+        "games": 3,
+        "wl": "1–2",
+        "d": 19,
+        "kda": "1,58",
+        "dmg_txt": "muy poco daño",
+        "dmg_txt_cap": "Muy poco daño de media",
+        "champ": "Galio",
+        "champs": "Blitzcrank, Karma y Galio",
+        "hours": "1,6"
+      }
+    },
+    {
+      "id": 14,
+      "kind": "mencion",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "dierophant",
+      "alias": "Dierophant",
+      "headline": "El Faro de la Esperanza ilumina hoy a Dierophant: 1–3",
+      "body": "Mientras la Niebla Negra cubría al resto del grupo, Dierophant aguantó con un KDA de 1,81. Los Centinelas de la Luz no van a reclutarle, pero hoy al menos no se ha perdido en la Ruina.",
+      "stat": "1–3",
+      "stat_label": "victorias–derrotas",
+      "severity": 0.5,
+      "facts": {
+        "alias": "Dierophant",
+        "games": 4,
+        "wl": "1–3",
+        "d": 26,
+        "kda": "1,81",
+        "dmg_txt": "el 21,6 % del daño de su equipo",
+        "dmg_txt_cap": "El 21,6 % del daño de su equipo de media",
+        "champ": "Sylas",
+        "champs": "Sylas, Wukong y Jarvan IV",
+        "hours": "2,0"
+      }
+    },
+    {
+      "id": 15,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Desaparecidos del día: GSJoseador, Wôlf, Saiko y iPredatoRz",
+      "body": "Ni una partida. La Grieta respira tranquila por un día.",
+      "stat": "4",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "GSJoseador, Wôlf, Saiko y iPredatoRz"
+      }
+    }
+  ],
+  "canon_cambios": {
+    "hilos": [
+      {
+        "id": "el-rincon-del-viciado",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Miércoles 30: tres partidas contra los mismos cinco (siglas TCO), sin repetir campeón: gana la primera y pierde las otras dos. En cinco noches así desde noviembre, 5 de 5 en la primera y 2 de 6 después; TheTrevur y grangalax, en todas.",
+        "protagonistas": [
+          "thetrevur",
+          "grangalax",
+          "dierophant",
+          "fr4nux",
+          "rdv-canyon"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "la-moneda",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Juicio del Mes de diciembre: grangalax gana 62 de 99 fuera del reto, el mejor porcentaje del grupo, y 19 de 51 en el reto, donde queda último. Su Flex va 104–104. Veredicto pendiente del jurado.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "el-bar-n-le-debe-una-a-teemo",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "El Teemo declara contra grangalax en el Juicio del Mes y deja una seta en la silla, que se la lleva el abogado Leguleyo. La fiscal pide que la partida se pague en Nochevieja.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "la-guerra-de-los-periodicos",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "La Gaceta publica la absolución de grangalax antes de que vote el jurado, con una sentencia firmada en blanco que guardaba Candil. Barbanegra revela que un tal E. P. apuesta cada noche a que La Gaceta saldrá antes. Al sospechoso le suben el sueldo.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "el-sindicato-cambia-de-bando",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Galio declara: el miércoles lo despiertan Fr4nux en el centro y RDV Canyon de soporte, y pierde con los dos con siete muertes en cada una.",
+        "protagonistas": [
+          "fr4nux",
+          "rdv-canyon"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "carry-not-found",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Fr4nux gana 51 puntos en SoloQ (3–2, Caitlyn 15/4/5) y hora y veinte después hace 0/10/2 con Sivir en la Flex del grupo.",
+        "protagonistas": [
+          "fr4nux"
+        ],
+        "reparto": []
+      }
+    ],
+    "personajes": {
+      "giroroo": {
+        "maldicion": "Seraphine: 0/13/2 en su primera partida de soporte, récord personal de muertes"
+      },
+      "grangalax": {
+        "arco": {
+          "tipo": "villano",
+          "texto": "Diciembre: 62 de 99 fuera del reto y último dentro. Juzgado por ganar donde no se cobraba; sigue debiendo la partida con Teemo."
+        }
+      },
+      "thetrevur": {
+        "apodo": "el de una sola camisa"
+      },
+      "dierophant": {
+        "maldicion": "Sylas: 4/14/2 en Flex, nueve muertes en los últimos ocho minutos y cuatro en la misma baldosa"
+      }
+    },
+    "elenco": [
+      {
+        "nombre": "Tobías Candil",
+        "actualizar": true,
+        "estado": "Guardaba la sentencia en blanco que publicó La Gaceta; le han subido el sueldo"
+      },
+      {
+        "nombre": "Don Evaristo Plumanegra",
+        "actualizar": true,
+        "estado": "Un tal E. P. apuesta cada noche a que La Gaceta saldrá antes; él dice que hay muchos"
+      },
+      {
+        "nombre": "Fiscal Lucrecia Hexwick",
+        "actualizar": true,
+        "estado": "Acusa a grangalax en el Juicio del Mes; firma las sentencias en blanco la víspera"
+      },
+      {
+        "nombre": "Gaspar Leguleyo",
+        "actualizar": true,
+        "estado": "Presentó la mejor defensa de su carrera y se sentó encima de una seta"
+      },
+      {
+        "nombre": "Un Teemo de Guardia",
+        "actualizar": true,
+        "estado": "Testigo de cargo contra grangalax; dejó una seta en la silla de los testigos"
+      },
+      {
+        "nombre": "Barbanegra el Contable",
+        "actualizar": true,
+        "estado": "Vende a dos coronas quién apuesta por La Gaceta"
+      }
+    ],
+    "costumbres": [
+      "Cuando el grupo juega varias seguidas contra los mismos cinco, gana siempre la primera (5 de 5 hasta el 30 de diciembre) y se cae después (2 de 6)."
+    ],
+    "chistes": [
+      "la moneda",
+      "CARRY NOT FOUND"
+    ],
+    "sindicato": [
+      {
+        "campeon": "Seraphine",
+        "jugador": "giroroo",
+        "motivo": "Contratada de estreno para la calle inferior: trece muertes, ningún asesinato y la gira cancelada"
+      },
+      {
+        "campeon": "Galio",
+        "jugador": "fr4nux",
+        "motivo": "Despertado al mediodía para morir cuatro veces en los diez primeros minutos ante un Twisted Fate que no necesitó hacer trampas"
+      }
+    ]
+  },
+  "tiempo": [
+    {
+      "jugador": "giroroo",
+      "texto": "Chaparrón de trece gotas y todas sobre la misma cantante. Mañana, vuelta a la jungla: tampoco escampa, pero hay árboles y nadie ha pagado entrada."
+    },
+    {
+      "jugador": "thetrevur",
+      "texto": "Despejado mientras dure Urgot. En cuanto Urgot se pone, noche cerrada. Lo demás del armario no abriga: ya salió con Cho'Gath y con Mundo y volvió empapado."
+    },
+    {
+      "jugador": "grangalax",
+      "texto": "Sol donde no se cobra y granizo donde hay dinero. Esta noche sonarán doce campanadas. Si a la séptima nota algo blando bajo la silla, no es una uva: es una seta."
+    },
+    {
+      "jugador": "rdv-canyon",
+      "texto": "Visibilidad perfecta en todo el mapa. Se le verá morir desde cualquier punto, con todos los focos puestos por él mismo y sin una sola sombra."
+    },
+    {
+      "jugador": "fr4nux",
+      "texto": "Nueve partidas de temporal y cincuenta y cinco rayos, todos en el mismo árbol. Abre a mediodía si va solo. En cuanto lleguen los amigos, a cubierto."
+    },
+    {
+      "jugador": "dierophant",
+      "texto": "Cambio brusco a las seis: de catorce muertes a dos en una hora. Madame Niebla no lo vio venir, pero ya lo ha apuntado como acierto."
+    }
+  ],
+  "angulos_usados": [
+    "premade:EUW1_8092647435",
+    "estreno:giroroo:Seraphine",
+    "mismo_sitio:dierophant:EUW1_8092454928",
+    "estreno:fr4nux:Galio",
+    "exhibicion:dierophant",
+    "muertes:grangalax",
+    "vision:thetrevur",
+    "carry:fr4nux"
+  ],
+  "horoscopo": [
+    {
+      "signo": "Top",
+      "texto": "Un Ornn mató a tres, no se murió ni una vez y ganó en veinte minutos. Es la primera noticia que tienes de él. Hoy lo harás igual de bien y se enterará la misma gente."
+    },
+    {
+      "signo": "Jungla",
+      "texto": "Un Jarvan IV mató a diecisiete y perdió. Su truco es encerrarse en un círculo de piedra con el peligro. Se equivocó de lado: el peligro llevaba su mismo color y esperaba fuera."
+    },
+    {
+      "signo": "Mid",
+      "texto": "Un Fizz se murió trece veces y ganó. Si hoy te va fatal, no te rindas todavía. Mira quién tienes enfrente. Igual es Fr4nux con Ekko."
+    },
+    {
+      "signo": "Tirador",
+      "texto": "Jhin lo hace todo de cuatro en cuatro. El miércoles uno murió doce veces, tres cuartetos perfectos, y mató a trece. Perdió. Todavía está buscando al que sobraba."
+    },
+    {
+      "signo": "Soporte",
+      "texto": "Un Zilean, un anciano con un reloj a la espalda, mató a cinco. Ninguno del grupo llegó a tantos en esa partida. Cuando te digan que tú solo pongas guardianes, enséñales la barba."
+    }
+  ],
+  "template_frase": "Hay dos tipos de jugadores: los que farmean y los de este grupo.",
+  "columna": {
+    "titulo": "No me hizo falta la carta de la manga",
+    "autor": "Twisted Fate",
+    "cuerpo": [
+      "Me llamo Twisted Fate y vivo de hacer trampas a las cartas. Lo digo como otro dice que es fontanero. Llevo un as en la manga, otro en el sombrero y un barco esperando en Aguasturbias por si alguien los cuenta.",
+      "El miércoles a la una menos seis me senté en la calle central. Enfrente estaba Fr4nux con una estatua. Barajé despacio, que es cuando el primo se confía, y al levantar la vista ya se había muerto. Todavía no había repartido. Volvió, se sentó y se murió otra vez. A los diez minutos llevaba cuatro.",
+      "Al final conté la mesa: le había sacado casi diez mil de oro. Por bastante menos dejé yo a un socio en la cárcel, y le tenía cariño. Me miré la manga y el as seguía allí, sin estrenar. No sé si saben lo que es eso para un profesional. Entras a robar en una casa, te abren la puerta y te ayudan a bajar la tele.",
+      "Por la tarde me cambié de mesa. Me fui abajo, de tirador, para que no me reconociera. A las cinco y veintiuno se sentó enfrente una Sivir. Era él. Se murió diez veces y no mató a nadie. Yo hice doce y volví a casa con el as intacto.",
+      "Hay tahúres que se pasan la vida buscando a uno así. Yo lo encontré dos veces en un día y no duermo. Como se corra la voz de que a esto se puede ganar honradamente, me quedo sin oficio.",
+      "Fr4nux, la próxima vez mírame las manos. Aunque sea por educación."
+    ]
+  },
+  "especial": null,
+  "gaceta": {
+    "titular": "¡EL BARÓN, ABSUELTO! ¡LO SUPIMOS ANTES QUE EL JURADO!",
+    "cuerpo": "Sesenta y dos victorias en un mes y el Rincón le monta un JUICIO. En Noxus, al que gana tanto se le pone una estatua. En el Rincón, a la estatua le hacen una entrevista para que hable mal de sus amigos.\n\n¿Que el veredicto no existe todavía? Los periódicos LENTOS cuentan lo que ha pasado. Y basta ya con las cincuenta y nueve muertes de la Flex. Eran CINCO. ¡Tocan a menos de doce! Repartido entre amigos no es una masacre, ¡es una CENA!\n\nEn cuanto a ese tal E. P., no le conocemos. Le deseamos feliz año y que no cambie la cerradura.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "jurado": {
+    "pregunta": "El Juicio del Mes: grangalax, el mejor porcentaje donde no se cobra y último donde se cobraba. ¿Veredicto?",
+    "opciones": [
+      "Culpable: que juegue con Teemo ya",
+      "Inocente: 104–104, no ha hecho nada",
+      "Culpable, y que Teemo elija la silla"
+    ],
+    "juicio": true
+  },
+  "jurado_veredicto": null,
+  "manana": [
+    {
+      "texto": "¿Pagará grangalax la partida con Teemo antes de que se acabe el año?"
+    },
+    {
+      "texto": "¿Habrá alguien del grupo en partida cuando suenen las doce campanadas?"
+    },
+    {
+      "texto": "¿Acertará La Gaceta un veredicto que publicó antes del juicio?"
+    }
+  ],
+  "promesas": [],
+  "tablon": [],
+  "sugerencias_tablon": [],
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia",
+      "tipo": "tabla",
+      "titulo": "¿Quién va al día?",
+      "datos": {
+        "columnas": [
+          "Jugador",
+          "Jugadas",
+          "Frente a 104",
+          "Mínimo de 50",
+          "5 en los últimos 5 días"
+        ],
+        "filas": [
+          [
+            "Saiko",
+            "162",
+            "+58",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Fr4nux",
+            "110",
+            "+6",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "grangalax",
+            "106",
+            "+2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "Dierophant",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Wôlf",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Giroroo",
+            "104",
+            "0",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "GSJoseador",
+            "102",
+            "−2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "iPredatoRz",
+            "96",
+            "−8",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "TheTrevur",
+            "86",
+            "−18",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "RDV Canyon",
+            "81",
+            "−23",
+            "Cumplido",
+            "Cumplido"
+          ]
+        ]
+      },
+      "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+      "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero.",
+      "sugerencia": 4
+    }
+  ],
+  "ai": {
+    "version": 4,
+    "updated_at": 1798727573111,
+    "firma": "Claude",
+    "stale": false,
+    "formato": 2
+  },
+  "written_by": "Claude",
+  "lectores_ayer": {
+    "edicion": "2026-12-30",
+    "mas_reaccionadas": [],
+    "comentarios": []
+  },
+  "jurado_ayer": null,
+  "quien_fue_ayer": {
+    "edicion": "2026-12-30",
+    "solucion": "TheTrevur",
+    "campeon": "Lux",
+    "jugaron": 0,
+    "acertaron": [],
+    "fallaron": 0,
+    "estado": "ok"
+  },
+  "cotillas": []
 }
