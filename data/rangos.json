@@ -26040,19 +26040,19 @@
       "slug": "rdv-canyon",
       "alias": "RDV Canyon",
       "principal": true,
-      "solo": {
-        "tier": "DIAMOND",
-        "rank": "IV",
-        "lp": 0,
-        "wins": 82,
-        "losses": 73
-      },
       "flex": {
         "tier": "DIAMOND",
         "rank": "III",
         "lp": 22,
         "wins": 75,
         "losses": 67
+      },
+      "solo": {
+        "tier": "DIAMOND",
+        "rank": "IV",
+        "lp": 0,
+        "wins": 82,
+        "losses": 73
       }
     },
     "giroroo#rdv": {
