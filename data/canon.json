@@ -558,6 +558,10 @@
         {
           "fecha": "2026-12-27",
           "texto": "el que iba detrás de la bola"
+        },
+        {
+          "fecha": "2027-01-01",
+          "texto": "el segundo soporte"
         }
       ],
       "rasgos": [
@@ -739,6 +743,10 @@
         {
           "fecha": "2026-12-17",
           "texto": "el notario de Diamante"
+        },
+        {
+          "fecha": "2027-01-01",
+          "texto": "el de la vajilla buena"
         }
       ],
       "rasgos": [
@@ -993,6 +1001,10 @@
         {
           "fecha": "2026-12-28",
           "texto": "el de una toma cada tres minutos"
+        },
+        {
+          "fecha": "2027-01-01",
+          "texto": "el de los cincuenta"
         }
       ],
       "rasgos": [
@@ -1018,6 +1030,10 @@
         {
           "fecha": "2026-12-14",
           "texto": "Xayah: 1/12/4 ante una Samira 23/4/3, con 9.379 de oro de diferencia"
+        },
+        {
+          "fecha": "2027-01-01",
+          "texto": "Lucian: 0–6 en Nochevieja con cincuenta asesinatos, después de siete victorias seguidas"
         }
       ],
       "rivales": [],
@@ -1113,6 +1129,11 @@
           "tipo": "en pausa",
           "texto": "En la principal cae de 94 a 10 puntos de Diamante IV en ocho días; en la secundaria gana con Kai'Sa, con la que va cinco de seis, y no la saca.",
           "fecha": "2026-12-28"
+        },
+        {
+          "tipo": "caída",
+          "texto": "Gana las calles y pierde las partidas: seis derrotas seguidas en dos cuentas secundarias el último día del año.",
+          "fecha": "2027-01-01"
         }
       ]
     },
@@ -1639,6 +1660,11 @@
           "fecha": "2026-12-29",
           "campo": "estado",
           "texto": "Encontró a grangalax y tuvo que soltarlo porque ganó; el director le ha visto la cuenta de Plata en el cajón"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Tiene requisada la única corona que movía los dos periódicos"
         }
       ]
     },
@@ -1751,6 +1777,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Acusa a grangalax en el Juicio del Mes; firma las sentencias en blanco la víspera"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Ha perdido su primer juicio por una sentencia que firmó en blanco"
         }
       ]
     },
@@ -2320,6 +2351,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Un tal E. P. apuesta cada noche a que La Gaceta saldrá antes; él dice que hay muchos"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Se sabe que E. P. paga con sus apuestas el sueldo del filtrador; sigue diciendo que hay muchos"
         }
       ]
     },
@@ -2351,6 +2387,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Presentó la mejor defensa de su carrera y se sentó encima de una seta"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "En la enfermería, boca abajo; reclama la absolución como victoria propia"
         }
       ]
     },
@@ -2442,6 +2483,11 @@
           "fecha": "2026-12-29",
           "campo": "estado",
           "texto": "Publicó la portada del Rincón una hora antes, con la nota «Que esto no lo vea Valeria» incluida"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Sin la corona marcada no puede pagar a Barbanegra"
         }
       ]
     },
@@ -2549,6 +2595,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Guardaba la sentencia en blanco que publicó La Gaceta; le han subido el sueldo"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Se gastó el aumento en un ejemplar de La Gaceta con la portada que había robado"
         }
       ]
     },
@@ -2601,6 +2652,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Testigo de cargo contra grangalax; dejó una seta en la silla de los testigos"
+        },
+        {
+          "fecha": "2027-01-01",
+          "campo": "estado",
+          "texto": "Espera al lado del teléfono y pide el plano de mesas de la quedada"
         }
       ]
     },
@@ -2783,6 +2839,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-01",
           "estado": "escalando"
         }
       ],
@@ -3049,6 +3109,13 @@
           "titulares": [
             "grangalax va a juicio por tener un buen mes"
           ]
+        },
+        {
+          "fecha": "2027-01-01",
+          "resumen": "Juicio de diciembre: nadie vota y grangalax queda absuelto porque la única sentencia firmada es la que publicó La Gaceta antes de la vista.",
+          "titulares": [
+            "grangalax queda absuelto porque nadie fue a votar"
+          ]
         }
       ]
     },
@@ -3180,6 +3247,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-01",
           "estado": "escalando"
         }
       ],
@@ -3420,6 +3491,13 @@
           "resumen": "Fr4nux gana 51 puntos en SoloQ (3–2, Caitlyn 15/4/5) y hora y veinte después hace 0/10/2 con Sivir en la Flex del grupo.",
           "titulares": [
             "Fr4nux aparece a las cuatro y a las cinco y veinte ya no está"
+          ]
+        },
+        {
+          "fecha": "2027-01-01",
+          "resumen": "Nochevieja: Fr4nux gana dos de tres con Ashe. En una, su soporte Xerath hace casi siete mil más de daño que él y lo cuenta en una entrevista.",
+          "titulares": [
+            "«Yo iba de soporte. Ella también, pero nadie se lo había dicho»"
           ]
         }
       ]
@@ -4136,6 +4214,13 @@
           "titulares": [
             "La Gaceta da la sentencia del Barón antes de que vote el jurado"
           ]
+        },
+        {
+          "fecha": "2027-01-01",
+          "resumen": "Cobretuerca marca una corona y la sigue: Valeria paga a Barbanegra, este paga la apuesta a E. P., E. P. le sube el sueldo a Candil y Candil la gasta en La Gaceta. Por eso el director protege a Barbanegra. El comisario requisa la corona, la única que había; La Gaceta publica la noticia antes.",
+          "titulares": [
+            "Una sola corona mantiene a dos periódicos, un corredor de apuestas y un becario"
+          ]
         }
       ],
       "estados": [
@@ -4257,6 +4342,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-01",
           "estado": "escalando"
         }
       ]
@@ -4385,6 +4474,10 @@
         {
           "fecha": "2026-12-23",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-01",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4496,6 +4589,13 @@
           "resumen": "iPredatoRz gana las dos del último día del reto y aun así pierde el podio: RDV Canyon juega catorce, pierde ocho, sube 130 puntos y le saca cuarenta y tres.",
           "titulares": [
             "RDV Canyon pierde ocho, gana seis y le quita el podio a uno que no perdió ninguna"
+          ]
+        },
+        {
+          "fecha": "2027-01-01",
+          "resumen": "Nochevieja: iPredatoRz pierde las seis con Lucian matando a cincuenta. Pasa de 21–15 a 21–21 con él en la hemeroteca y cambia de cuenta tras la primera derrota en vez de cambiar de campeón.",
+          "titulares": [
+            "iPredatoRz mata a cincuenta en Nochevieja y no gana ni una"
           ]
         }
       ]
@@ -6752,6 +6852,10 @@
         {
           "fecha": "2026-12-31",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-01",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6791,6 +6895,13 @@
           "fecha": "2026-12-31",
           "resumen": "El Teemo declara contra grangalax en el Juicio del Mes y deja una seta en la silla, que se la lleva el abogado Leguleyo. La fiscal pide que la partida se pague en Nochevieja.",
           "titulares": []
+        },
+        {
+          "fecha": "2027-01-01",
+          "resumen": "El año acaba sin que grangalax pague la partida con Teemo. Un Teemo ajeno gana en Nochevieja con Fr4nux. El acreedor pregunta quién se sienta en cada sitio de la quedada.",
+          "titulares": [
+            "Un Teemo despide el año ganando y otro, mirando el teléfono"
+          ]
         }
       ]
     },
@@ -7944,6 +8055,18 @@
       "jugador": "fr4nux",
       "motivo": "Despertado al mediodía para morir cuatro veces en los diez primeros minutos ante un Twisted Fate que no necesitó hacer trampas",
       "fecha": "2026-12-31"
+    },
+    {
+      "campeon": "Lucian",
+      "jugador": "ipredatorz",
+      "motivo": "Cincuenta asesinatos en seis partidas y ni una victoria; pide saber para qué los mató",
+      "fecha": "2027-01-01"
+    },
+    {
+      "campeon": "Xerath",
+      "jugador": "fr4nux",
+      "motivo": "Contratado de soporte, hizo casi siete mil más de daño que la tiradora y cobró cuatro mil menos",
+      "fecha": "2027-01-01"
     }
   ]
 }

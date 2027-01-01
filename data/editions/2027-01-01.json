@@ -8,207 +8,330 @@
   ],
   "items": [
     {
-      "id": 0,
-      "kind": "portada",
-      "section": "PORTADA",
-      "desk": "",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "Última hora: iPredatoRz confirma que sigue sin saber jugar (0–6)",
-      "body": "Tras 6 partidas, el veredicto es unánime: 35 muertes y un KDA de 2,20. Su campeón más sufrido hoy: Lucian.",
-      "stat": "0–6",
-      "stat_label": "victorias–derrotas",
-      "severity": 100,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 6,
-        "wl": "0–6",
-        "d": 35,
-        "kda": "2,20",
-        "dmg_txt": "el 31,3 % del daño de su equipo",
-        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
-        "champ": "Lucian",
-        "champs": "Lucian",
-        "hours": "2,3"
-      }
-    },
-    {
       "id": 1,
-      "kind": "sucesos",
-      "section": "SUCESOS",
-      "desk": "Comisaría de Piltover",
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "crónica",
+      "clave": "dia_negro:ipredatorz",
+      "section": "DEPORTES",
+      "desk": "Arena de Noxus",
       "player": "ipredatorz",
       "alias": "iPredatoRz",
-      "headline": "iPredatoRz muere 13 veces en una sola partida y la policía de Piltover abre una investigación",
-      "body": "Lucian, 16/13/5, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
-      "stat": "13",
-      "stat_label": "muertes en una partida",
-      "severity": 6.2,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 6,
-        "wl": "0–6",
-        "d": 13,
-        "kda": "2,20",
-        "dmg_txt": "el 31,3 % del daño de su equipo",
-        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
-        "champ": "Lucian",
-        "champs": "Lucian",
-        "hours": "2,3",
-        "kdas": "16/13/5",
-        "queue": "Ranked Solo/Dúo",
-        "mins": 33,
-        "every": "2:33",
-        "res": "derrota",
-        "res_cap": "Derrota, claro"
+      "headline": "iPredatoRz mata a cincuenta en Nochevieja y no gana ni una",
+      "subtitulo": "Jugó seis veces con Lucian. Empezó el día con seis victorias de ventaja con él y las entregó de una en una, como quien da de comer a las palomas.",
+      "body": "Hay que tener mucho talento para matar a cincuenta personas en un día y que te recuerden por inútil. iPredatoRz lo consiguió el jueves, último día del año.\n\nEmpezó a las doce y siete del mediodía con Lucian, con el que venía de ganar siete seguidas. Se comió la calle. Siete asesinatos en catorce minutos y un tercio del oro de su equipo en el bolsillo. Su equipo se rindió.\n\nUn hombre razonable habría cambiado de campeón. Él cambió de cuenta.\n\nCerró una secundaria, abrió otra y volvió a elegir a Lucian, como si la mala suerte fuera con la contraseña. Lo que vino después es peor que jugar mal. Al rival de su calle le sacó súbditos las seis veces. Las seis veces lo vio celebrar.\n\nLa escena del día es la de las cuatro y siete de la tarde. Enfrente tenía a Miss Fortune, que es cazarrecompensas y no se mueve si no hay dinero. El primer muerto de la partida lo puso él. Acabó matando a dieciséis. Ella, a quince. Pero ella, entre muerto y muerto, pegaba a las torres y a los dragones, y les hizo casi seis veces más daño que él.\n\niPredatoRz volvió de la guerra con un collar de orejas. Miss Fortune volvió con las escrituras.\n\nLas cuatro últimas le costaron treinta y siete puntos a la segunda cuenta, que no había hecho nada. Y hubo una más, que no sale en las tablas. A las 16:44 entró otra vez con Lucian y la partida se anuló antes de los dos minutos.\n\nEs la única del día que no perdió.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2027-01-01-1.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "Protocolo de emergencia de iPredatoRz, activado el jueves a las doce y veintiuno.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 1000,
+      "facts": {},
+      "hilo": "el-regreso-del-fantasma",
+      "replica": null,
+      "meme": {
+        "plantilla": "panik-kalm-panik",
+        "lineas": [
+          "Pierdo con Lucian",
+          "Me cambio de cuenta",
+          "En esta también juego yo"
+        ]
+      },
+      "saga": {
+        "id": "el-regreso-del-fantasma",
+        "titulo": "El regreso del Fantasma",
+        "capitulo": 17,
+        "estado": "escalando"
       }
     },
     {
       "id": 2,
-      "kind": "economia",
-      "section": "ECONOMÍA",
-      "desk": "Lonja de Aguasturbias",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "Fr4nux, el fichaje más caro y el que menos rinde: 20,0 % del oro, 13,6 % del daño",
-      "body": "Partida con Ashe: 6,4 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
-      "stat": "−6,4",
-      "stat_label": "puntos entre oro y daño",
-      "severity": 5.57,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 3,
-        "wl": "2–1",
-        "d": 13,
-        "kda": "3,62",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Ashe",
-        "champs": "Ashe",
-        "hours": "1,5",
-        "gold": "20,0 %",
-        "share": "13,6 %",
-        "gap": "6,4"
-      }
+      "kind": "ia",
+      "peso": "grande",
+      "formato": "ranking",
+      "clave": null,
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
+      "player": "giroroo",
+      "alias": null,
+      "headline": "Sesenta horas para quedar una por encima: los premios de diciembre",
+      "subtitulo": "Cinco galardones y ningún discurso. Cuentan las cuentas habituales; el SoloQ Challenge ya repartió los suyos, y en dinero.",
+      "body": "Hubo alguien del grupo jugando treinta de los treinta y un días de diciembre. El otro fue Nochebuena. Con ese material, el jurado ha fallado. Los premiados, también.\n\n5. Nobel de la Paz: Wôlf. Treinta partidas, quince ganadas y quince perdidas. Pasó por diciembre sin alterar el resultado. Talon, que salió cuatro veces y perdió las cuatro, no ha querido posar.\n\n4. Premio al Alumbrado Público: RDV Canyon. Plantó 2.301 guardianes y murió 535 veces. Lo ve venir todo. Luego se pone delante.\n\n3. Premio a la Vajilla Buena: GSJoseador. El día 21, poco antes de la medianoche, llegó a Maestro con un punto. No ha vuelto a jugar una SoloQ con esa cuenta. Tiene el rango en la vitrina, no deja que lo toque nadie y come en plato de plástico con la otra.\n\n2. Premio al Fondo de Armario: TheTrevur. Con Urgot ganó cinco de ocho. Con los otros trece campeones que se puso, cuatro de dieciséis. Hay gente que entra en una tienda, se prueba trece pantalones y sale a la calle en calzoncillos.\n\n1. Gran Premio a la Constancia: Giroroo. Ciento veintitrés partidas y más de sesenta horas dentro de la Grieta. Ganó sesenta y dos. Perdió sesenta y una.\n\nUn mes entero para sacar una partida de ventaja. Esa ventaja ya la tenía el día 4, a los treinta y ocho minutos, cuando ganó la primera.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Kayn",
+      "entrevistado": null,
+      "pie": "Kayn fue a trabajar con Giroroo treinta y nueve veces en diciembre. Ganó diecisiete. No ha recogido ningún premio.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 599,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     },
     {
       "id": 3,
-      "kind": "dano",
-      "section": "DAÑO",
-      "desk": "Instituto Hextech de Piltover",
-      "player": "fr4nux",
-      "alias": "Fr4nux",
-      "headline": "Investigación: ¿dónde está el daño de Fr4nux? Último en daño 1 veces",
-      "body": "Con Ashe firmó un 13,6 % del daño de su equipo (17.381). Repartiendo a partes iguales le tocaba un 20 %. Ni eso.",
-      "stat": "1/3",
-      "stat_label": "partidas como el que menos daño de su equipo",
-      "severity": 5.0,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 3,
-        "wl": "2–1",
-        "d": 13,
-        "kda": "3,62",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Ashe",
-        "champs": "Ashe",
-        "hours": "1,5",
-        "n": 1,
-        "g": 3,
-        "kdas": "7/6/11",
-        "dmg": "17.381",
-        "share": "13,6 %"
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "juicio",
+      "clave": null,
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": "grangalax",
+      "alias": null,
+      "headline": "grangalax queda absuelto porque nadie fue a votar",
+      "subtitulo": "",
+      "body": "El jueves juzgamos a grangalax, líder de la General, por tener en diciembre el mejor porcentaje de victorias donde no había premio y quedar último en el SoloQ Challenge, donde lo había. El veredicto era cosa de los lectores. Al cierre se abrió la urna.\n\nDentro había una seta.\n\nSin votos no hay sentencia, y sin sentencia tocaba repetir el juicio. Entonces alguien recordó que una sí existía. La sacó La Gaceta, el periódico rival, a las seis de la mañana del mismo jueves, antes de empezar la vista. Iba en un folio que Lucrecia Hexwick, la fiscal, había dejado firmado en blanco para ir adelantando.\n\nPone «absuelto». El sello es bueno y la firma también. Hexwick llevaba toda la carrera sin perder un juicio, y el primero se lo ha ganado un periódico.\n\nLeguleyo, el abogado defensor, lo supo en la enfermería, boca abajo, por lo de la otra seta. Lo cuenta como victoria suya.\n\nLa deuda sigue en pie. Por quedar último, grangalax debe una partida de soporte con Teemo, y el año se acabó sin que la jugara.\n\nTeemo no ha recurrido. Ha pedido el plano de mesas de la próxima quedada.",
+      "stat": "0",
+      "stat_label": "votos en la urna, sin contar la seta",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 398,
+      "facts": {},
+      "hilo": "la-moneda",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "la-moneda",
+        "titulo": "La moneda de grangalax",
+        "capitulo": 38,
+        "estado": "escalando"
       }
     },
     {
       "id": 4,
-      "kind": "rendicion",
-      "section": "POLÍTICA",
-      "desk": "Corte de Demacia",
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "noticia",
+      "clave": null,
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
       "player": null,
       "alias": null,
-      "headline": "Bandera blanca: iPredatoRz se rindió 3 veces hoy",
-      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
-      "stat": "3",
-      "stat_label": "partidas rendidas",
-      "severity": 5,
-      "facts": {
-        "names": "iPredatoRz",
-        "verb": "se rindió",
-        "n_txt": "3 veces"
+      "headline": "Una sola corona mantiene a dos periódicos, un corredor de apuestas y un becario",
+      "subtitulo": "",
+      "body": "La Gaceta de Noxus publica nuestras noticias antes que nosotros, y todas las noches un tal E. P. apuesta a que volverá a pasar. El director, Evaristo Plumanegra, dice que no cae.\n\nEl comisario Cobretuerca quiso saber de dónde salía el dinero. En Nochevieja le hizo una muesca a una corona y se fue detrás de ella.\n\nSalió del bolso de Valeria Puñoférreo, la directora de La Gaceta, que por contrato le paga una a Barbanegra cada vez que sale su periódico. Barbanegra, que lleva las apuestas, se la pagó a E. P. por acertar. E. P. la metió en un sobre donde ponía «aumento» y se la dio a Tobías Candil, nuestro becario. Candil robó la portada, la llevó a Noxus y se gastó la corona en una Gaceta, para ver cómo había quedado.\n\nLa corona volvió al bolso de Valeria. Eran las seis y cuarto.\n\nPor eso el director protege a Barbanegra. Si se va el corredor, la corona se para, y habría que ponerse a vender periódicos.\n\nCobretuerca la ha requisado como prueba. No había otra.\n\nHoy, por tanto, no ha cobrado nadie. La Gaceta ha sacado esta misma noticia a las seis. Se ve que ya lo hacen por vicio.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": "memes/2027-01-01-4.jpg",
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "Don Evaristo Plumanegra, reunido con la comisión de investigación.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 397,
+      "facts": {},
+      "hilo": "la-guerra-de-los-periodicos",
+      "replica": null,
+      "meme": {
+        "plantilla": "spiderman",
+        "lineas": [
+          "El que busca al filtrador",
+          "El que le sube el sueldo"
+        ]
+      },
+      "saga": {
+        "id": "la-guerra-de-los-periodicos",
+        "titulo": "La guerra de los periódicos",
+        "capitulo": 48,
+        "estado": "escalando"
       }
     },
     {
       "id": 5,
-      "kind": "tiempo",
-      "section": "EL TIEMPO",
-      "desk": "Islas de la Sombra",
-      "player": "ipredatorz",
-      "alias": "iPredatoRz",
-      "headline": "Previsión para iPredatoRz: Niebla Negra durante 18 minutos",
-      "body": "Las Islas de la Sombra reclamaron a iPredatoRz durante 18 minutos, el 12,8 % de su tiempo en partida. Se esperan claros mañana, pero nadie lo garantiza.",
-      "stat": "18 min",
-      "stat_label": "en la pantalla gris",
-      "severity": 4.3,
-      "facts": {
-        "alias": "iPredatoRz",
-        "games": 6,
-        "wl": "0–6",
-        "d": 35,
-        "kda": "2,20",
-        "dmg_txt": "el 31,3 % del daño de su equipo",
-        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
-        "champ": "Lucian",
-        "champs": "Lucian",
-        "hours": "2,3",
-        "dead_mins": 18,
-        "dead_pct": "12,8 %"
+      "kind": "ia",
+      "peso": "mediana",
+      "formato": "entrevista",
+      "clave": "ultimo_dano:fr4nux",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "«Yo iba de soporte. Ella también, pero nadie se lo había dicho»",
+      "subtitulo": "",
+      "body": "Xerath fue esclavo en Shurima, robó el poder de un dios y hoy es un rayo con mal carácter dentro de un sarcófago roto. El jueves, a las dos y cuarto de la tarde, le tocó cuidar de la Ashe de Fr4nux. Ganaron.\n\n—¿Cómo se lleva pasar de dios a soporte?\n\n—Se nota en la nómina. Ella cobró cuatro mil más que yo.\n\n—Es que la tiradora era ella.\n\n—Eso ponía en la puerta.\n\n—Usted hizo casi siete mil más de daño.\n\n—Y pagando los guardianes de mi bolsillo.\n\n—Pero Fr4nux mató a siete y usted a uno.\n\n—Yo los dejaba hechos. Ella les ponía el perejil.\n\n—En el Instituto Hextech hay gente buscando el daño de Fr4nux desde hace meses.\n\n—Que apaguen las linternas. Lo estaba haciendo yo.\n\n—Algo haría bien. Ganaron la partida.\n\n—La ganaron el de arriba, el de la jungla y la del centro, que mataron a treinta y tres. Abajo estábamos ella y yo, guardando los abrigos.\n\n—¿Repetiría con Fr4nux?\n\n—Mire, yo he pasado siglos encerrado en una tumba con un cocodrilo que me quería matar.\n\n—¿Y qué tiene que ver?\n\n—Que el cocodrilo pegaba.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": "Xerath",
+      "entrevistado": "Xerath",
+      "pie": "Xerath, con el uniforme de soporte. No le quedaba otra talla.",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 396,
+      "facts": {},
+      "hilo": "carry-not-found",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "carry-not-found",
+        "titulo": "En busca del daño perdido de Fr4nux",
+        "capitulo": 35,
+        "estado": "escalando"
       }
     },
     {
       "id": 6,
-      "kind": "mencion",
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "faro:fr4nux",
       "section": "EL FARO DE LA ESPERANZA",
       "desk": "Centinelas de la Luz",
       "player": "fr4nux",
       "alias": "Fr4nux",
-      "headline": "Desde el Faro, una señal: Fr4nux sobrevive al día (2–1)",
-      "body": "El mejor del grupo, que no es decir mucho. Los Centinelas de la Luz lo anotan en su diario con letra pequeña, por si acaso.",
-      "stat": "2–1",
-      "stat_label": "victorias–derrotas",
-      "severity": 0.5,
-      "facts": {
-        "alias": "Fr4nux",
-        "games": 3,
-        "wl": "2–1",
-        "d": 13,
-        "kda": "3,62",
-        "dmg_txt": "el 15,1 % del daño de su equipo",
-        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
-        "champ": "Ashe",
-        "champs": "Ashe",
-        "hours": "1,5"
-      }
+      "headline": "Fr4nux gana dos de tres y el Faro lo alumbra con una cerilla",
+      "subtitulo": "",
+      "body": "Lo mejor del jueves fue Fr4nux con Ashe. También es verdad que solo jugaron dos, y el otro era iPredatoRz. En la última, él mató a cuatro y el Hwei de su equipo, a diecinueve. Ashe dispara flechas que frenan al enemigo para que lo remate otro. Fr4nux lleva desde octubre jugando así con todos los demás campeones. Por fin ha encontrado a una a la que no se le nota.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 195,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     },
     {
       "id": 7,
-      "kind": "ausentes",
-      "section": "AUSENTES",
-      "desk": "Perdidos en el Vacío",
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "carry:ipredatorz",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Katarina vuelve de una misión con los cuchillos limpios y la partida ganada",
+      "subtitulo": "",
+      "body": "Katarina asesina por encargo de Noxus. El jueves a mediodía la mandaron a la calle inferior contra el Lucian de iPredatoRz y no consiguió matar ni a uno. Él hizo siete, puso el 39 % del daño de su equipo y le sacó cuatro mil de oro. A los catorce minutos había ganado ella. El informe que entregó a sus superiores tiene una línea: «Le dejé ganar la calle y esperé».",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 194,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 8,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": "mismo_sitio:fr4nux:EUW1_8093333909",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Fr4nux escoge un rincón por partida y se muere en él tres veces",
+      "subtitulo": "",
+      "body": "La Comisaría de Piltover ha vuelto a sacar la cinta. En la partida de las 13:37, tres de las cuatro muertes de Fr4nux cayeron en un palmo de terreno. En la de las 14:16, tres de seis, también amontonadas. En la de las 14:58 no repitió sitio ni una vez. Los agentes lo consideran desorientado.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 193,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
+    },
+    {
+      "id": 9,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "breve",
+      "clave": null,
+      "section": "SOCIEDAD",
+      "desk": "Ecos de Jonia",
+      "player": "grangalax",
+      "alias": null,
+      "headline": "Un Teemo despide el año ganando y otro, mirando el teléfono",
+      "subtitulo": "",
+      "body": "El jueves, poco antes de las tres de la tarde, un Teemo jugó en la calle superior y ganó, en el equipo de Fr4nux. No era el que grangalax tiene pendiente como castigo del SoloQ Challenge. Ese lleva peinado desde el 23 de diciembre, sentado al lado del teléfono. El que ganó ha subido fotos. El otro las ha visto todas.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 192,
+      "facts": {},
+      "hilo": "el-bar-n-le-debe-una-a-teemo",
+      "replica": null,
+      "meme": null,
+      "saga": {
+        "id": "el-bar-n-le-debe-una-a-teemo",
+        "titulo": "El Barón le debe una a Teemo",
+        "capitulo": 7,
+        "estado": "escalando"
+      }
+    },
+    {
+      "id": 10,
+      "kind": "ia",
+      "peso": "breve",
+      "formato": "hace una semana",
+      "clave": "hemeroteca:2026-12-25",
+      "section": "CULTURA",
+      "desk": "Biblioteca de Shurima",
       "player": null,
       "alias": null,
-      "headline": "Desaparecidos del día: Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko, grangalax y RDV Canyon",
-      "body": "Ni una partida. La Grieta respira tranquila por un día.",
-      "stat": "8",
-      "stat_label": "no jugaron",
-      "severity": 0.2,
-      "facts": {
-        "names": "Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko, grangalax y RDV Canyon"
-      }
+      "headline": "Hace una semana el grupo cerró una jornada sin una sola derrota",
+      "subtitulo": "",
+      "body": "Fue en Nochebuena. Diez jugadores, ninguna muerte, ningún segundo en gris y ninguna partida perdida. Tampoco hubo partidas. Este periódico lo contó entonces como una desgracia. Visto lo que han hecho desde que volvieron, el archivo ha movido la noticia a la carpeta de éxitos deportivos.",
+      "stat": "",
+      "stat_label": "",
+      "imagen": null,
+      "campeon": null,
+      "entrevistado": null,
+      "pie": "",
+      "meme_arriba": "",
+      "meme_abajo": "",
+      "lector": null,
+      "severity": 191,
+      "facts": {},
+      "hilo": null,
+      "replica": null,
+      "meme": null
     }
   ],
-  "frase": "Quien con Flash no salta, en el gris se acaba.",
+  "frase": "Se puede ganar la calle y perder el barrio.",
   "ranking": [
     {
       "slug": "ipredatorz",
@@ -1537,5 +1660,570 @@
     "acertantes": [],
     "votos": {},
     "estado": "ok"
-  }
+  },
+  "items_plantilla": [
+    {
+      "id": 0,
+      "kind": "portada",
+      "section": "PORTADA",
+      "desk": "",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Última hora: iPredatoRz confirma que sigue sin saber jugar (0–6)",
+      "body": "Tras 6 partidas, el veredicto es unánime: 35 muertes y un KDA de 2,20. Su campeón más sufrido hoy: Lucian.",
+      "stat": "0–6",
+      "stat_label": "victorias–derrotas",
+      "severity": 100,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 6,
+        "wl": "0–6",
+        "d": 35,
+        "kda": "2,20",
+        "dmg_txt": "el 31,3 % del daño de su equipo",
+        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
+        "champ": "Lucian",
+        "champs": "Lucian",
+        "hours": "2,3"
+      }
+    },
+    {
+      "id": 1,
+      "kind": "sucesos",
+      "section": "SUCESOS",
+      "desk": "Comisaría de Piltover",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "iPredatoRz muere 13 veces en una sola partida y la policía de Piltover abre una investigación",
+      "body": "Lucian, 16/13/5, derrota. Testigos aseguran que lo vieron entrar solo a la jungla enemiga una y otra vez.",
+      "stat": "13",
+      "stat_label": "muertes en una partida",
+      "severity": 6.2,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 6,
+        "wl": "0–6",
+        "d": 13,
+        "kda": "2,20",
+        "dmg_txt": "el 31,3 % del daño de su equipo",
+        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
+        "champ": "Lucian",
+        "champs": "Lucian",
+        "hours": "2,3",
+        "kdas": "16/13/5",
+        "queue": "Ranked Solo/Dúo",
+        "mins": 33,
+        "every": "2:33",
+        "res": "derrota",
+        "res_cap": "Derrota, claro"
+      }
+    },
+    {
+      "id": 2,
+      "kind": "economia",
+      "section": "ECONOMÍA",
+      "desk": "Lonja de Aguasturbias",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Fr4nux, el fichaje más caro y el que menos rinde: 20,0 % del oro, 13,6 % del daño",
+      "body": "Partida con Ashe: 6,4 puntos de diferencia entre lo que cobró y lo que aportó. Hacienda investiga.",
+      "stat": "−6,4",
+      "stat_label": "puntos entre oro y daño",
+      "severity": 5.57,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 3,
+        "wl": "2–1",
+        "d": 13,
+        "kda": "3,62",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Ashe",
+        "champs": "Ashe",
+        "hours": "1,5",
+        "gold": "20,0 %",
+        "share": "13,6 %",
+        "gap": "6,4"
+      }
+    },
+    {
+      "id": 3,
+      "kind": "dano",
+      "section": "DAÑO",
+      "desk": "Instituto Hextech de Piltover",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Investigación: ¿dónde está el daño de Fr4nux? Último en daño 1 veces",
+      "body": "Con Ashe firmó un 13,6 % del daño de su equipo (17.381). Repartiendo a partes iguales le tocaba un 20 %. Ni eso.",
+      "stat": "1/3",
+      "stat_label": "partidas como el que menos daño de su equipo",
+      "severity": 5.0,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 3,
+        "wl": "2–1",
+        "d": 13,
+        "kda": "3,62",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Ashe",
+        "champs": "Ashe",
+        "hours": "1,5",
+        "n": 1,
+        "g": 3,
+        "kdas": "7/6/11",
+        "dmg": "17.381",
+        "share": "13,6 %"
+      }
+    },
+    {
+      "id": 4,
+      "kind": "rendicion",
+      "section": "POLÍTICA",
+      "desk": "Corte de Demacia",
+      "player": null,
+      "alias": null,
+      "headline": "Bandera blanca: iPredatoRz se rindió 3 veces hoy",
+      "body": "Votar sí antes de tiempo también es una forma de jugar. No la mejor.",
+      "stat": "3",
+      "stat_label": "partidas rendidas",
+      "severity": 5,
+      "facts": {
+        "names": "iPredatoRz",
+        "verb": "se rindió",
+        "n_txt": "3 veces"
+      }
+    },
+    {
+      "id": 5,
+      "kind": "tiempo",
+      "section": "EL TIEMPO",
+      "desk": "Islas de la Sombra",
+      "player": "ipredatorz",
+      "alias": "iPredatoRz",
+      "headline": "Previsión para iPredatoRz: Niebla Negra durante 18 minutos",
+      "body": "Las Islas de la Sombra reclamaron a iPredatoRz durante 18 minutos, el 12,8 % de su tiempo en partida. Se esperan claros mañana, pero nadie lo garantiza.",
+      "stat": "18 min",
+      "stat_label": "en la pantalla gris",
+      "severity": 4.3,
+      "facts": {
+        "alias": "iPredatoRz",
+        "games": 6,
+        "wl": "0–6",
+        "d": 35,
+        "kda": "2,20",
+        "dmg_txt": "el 31,3 % del daño de su equipo",
+        "dmg_txt_cap": "El 31,3 % del daño de su equipo de media",
+        "champ": "Lucian",
+        "champs": "Lucian",
+        "hours": "2,3",
+        "dead_mins": 18,
+        "dead_pct": "12,8 %"
+      }
+    },
+    {
+      "id": 6,
+      "kind": "mencion",
+      "section": "EL FARO DE LA ESPERANZA",
+      "desk": "Centinelas de la Luz",
+      "player": "fr4nux",
+      "alias": "Fr4nux",
+      "headline": "Desde el Faro, una señal: Fr4nux sobrevive al día (2–1)",
+      "body": "El mejor del grupo, que no es decir mucho. Los Centinelas de la Luz lo anotan en su diario con letra pequeña, por si acaso.",
+      "stat": "2–1",
+      "stat_label": "victorias–derrotas",
+      "severity": 0.5,
+      "facts": {
+        "alias": "Fr4nux",
+        "games": 3,
+        "wl": "2–1",
+        "d": 13,
+        "kda": "3,62",
+        "dmg_txt": "el 15,1 % del daño de su equipo",
+        "dmg_txt_cap": "El 15,1 % del daño de su equipo de media",
+        "champ": "Ashe",
+        "champs": "Ashe",
+        "hours": "1,5"
+      }
+    },
+    {
+      "id": 7,
+      "kind": "ausentes",
+      "section": "AUSENTES",
+      "desk": "Perdidos en el Vacío",
+      "player": null,
+      "alias": null,
+      "headline": "Desaparecidos del día: Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko, grangalax y RDV Canyon",
+      "body": "Ni una partida. La Grieta respira tranquila por un día.",
+      "stat": "8",
+      "stat_label": "no jugaron",
+      "severity": 0.2,
+      "facts": {
+        "names": "Dierophant, TheTrevur, Giroroo, GSJoseador, Wôlf, Saiko, grangalax y RDV Canyon"
+      }
+    }
+  ],
+  "canon_cambios": {
+    "hilos": [
+      {
+        "id": "el-regreso-del-fantasma",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Nochevieja: iPredatoRz pierde las seis con Lucian matando a cincuenta. Pasa de 21–15 a 21–21 con él en la hemeroteca y cambia de cuenta tras la primera derrota en vez de cambiar de campeón.",
+        "protagonistas": [
+          "ipredatorz"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "la-moneda",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Juicio de diciembre: nadie vota y grangalax queda absuelto porque la única sentencia firmada es la que publicó La Gaceta antes de la vista.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "el-bar-n-le-debe-una-a-teemo",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "El año acaba sin que grangalax pague la partida con Teemo. Un Teemo ajeno gana en Nochevieja con Fr4nux. El acreedor pregunta quién se sienta en cada sitio de la quedada.",
+        "protagonistas": [
+          "grangalax"
+        ],
+        "reparto": []
+      },
+      {
+        "id": "la-guerra-de-los-periodicos",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Cobretuerca marca una corona y la sigue: Valeria paga a Barbanegra, este paga la apuesta a E. P., E. P. le sube el sueldo a Candil y Candil la gasta en La Gaceta. Por eso el director protege a Barbanegra. El comisario requisa la corona, la única que había; La Gaceta publica la noticia antes.",
+        "protagonistas": [],
+        "reparto": []
+      },
+      {
+        "id": "carry-not-found",
+        "accion": "avanzar",
+        "titulo": null,
+        "estado": "escalando",
+        "resumen": "Nochevieja: Fr4nux gana dos de tres con Ashe. En una, su soporte Xerath hace casi siete mil más de daño que él y lo cuenta en una entrevista.",
+        "protagonistas": [
+          "fr4nux"
+        ],
+        "reparto": []
+      }
+    ],
+    "personajes": {
+      "ipredatorz": {
+        "apodo": "el de los cincuenta",
+        "maldicion": "Lucian: 0–6 en Nochevieja con cincuenta asesinatos, después de siete victorias seguidas",
+        "arco": {
+          "tipo": "caída",
+          "texto": "Gana las calles y pierde las partidas: seis derrotas seguidas en dos cuentas secundarias el último día del año."
+        }
+      },
+      "fr4nux": {
+        "apodo": "el segundo soporte"
+      },
+      "gsjoseador": {
+        "apodo": "el de la vajilla buena"
+      }
+    },
+    "elenco": [
+      {
+        "nombre": "Comisario Ambrosio Cobretuerca",
+        "actualizar": true,
+        "estado": "Tiene requisada la única corona que movía los dos periódicos"
+      },
+      {
+        "nombre": "Don Evaristo Plumanegra",
+        "actualizar": true,
+        "estado": "Se sabe que E. P. paga con sus apuestas el sueldo del filtrador; sigue diciendo que hay muchos"
+      },
+      {
+        "nombre": "Fiscal Lucrecia Hexwick",
+        "actualizar": true,
+        "estado": "Ha perdido su primer juicio por una sentencia que firmó en blanco"
+      },
+      {
+        "nombre": "Gaspar Leguleyo",
+        "actualizar": true,
+        "estado": "En la enfermería, boca abajo; reclama la absolución como victoria propia"
+      },
+      {
+        "nombre": "Tobías Candil",
+        "actualizar": true,
+        "estado": "Se gastó el aumento en un ejemplar de La Gaceta con la portada que había robado"
+      },
+      {
+        "nombre": "Valeria Puñoférreo",
+        "actualizar": true,
+        "estado": "Sin la corona marcada no puede pagar a Barbanegra"
+      },
+      {
+        "nombre": "Un Teemo de Guardia",
+        "actualizar": true,
+        "estado": "Espera al lado del teléfono y pide el plano de mesas de la quedada"
+      }
+    ],
+    "costumbres": [],
+    "chistes": [],
+    "sindicato": [
+      {
+        "campeon": "Lucian",
+        "jugador": "ipredatorz",
+        "motivo": "Cincuenta asesinatos en seis partidas y ni una victoria; pide saber para qué los mató"
+      },
+      {
+        "campeon": "Xerath",
+        "jugador": "fr4nux",
+        "motivo": "Contratado de soporte, hizo casi siete mil más de daño que la tiradora y cobró cuatro mil menos"
+      }
+    ]
+  },
+  "tiempo": [
+    {
+      "jugador": "ipredatorz",
+      "texto": "Diluvio de asesinatos en la calle inferior y sequía de victorias en el resto del mapa. Eso alto de piedra que da sombra es una torre. También se puede matar."
+    },
+    {
+      "jugador": "fr4nux",
+      "texto": "Brisa floja que no despeina ni al soporte rival. Viento a favor mientras sople otro. Si se queda solo, calma total y a resguardarse en el rincón donde siempre le cae el rayo."
+    }
+  ],
+  "angulos_usados": [
+    "dia_negro:ipredatorz",
+    "ultimo_dano:fr4nux",
+    "faro:fr4nux",
+    "carry:ipredatorz",
+    "mismo_sitio:fr4nux:EUW1_8093333909",
+    "hemeroteca:2026-12-25"
+  ],
+  "horoscopo": [
+    {
+      "signo": "Top",
+      "texto": "Un Volibear recogió 353 súbditos, más que cualquiera de su partida, y se murió diez veces. Perdió. Tú también eres de regar los tomates mientras arde la casa."
+    },
+    {
+      "signo": "Jungla",
+      "texto": "Una Diana pasó treinta y tres minutos en la jungla y les hizo cero de daño a dragones, torres y demás. Ni sin querer. Ese bicho grande que escupe fuego no es parte del decorado. Tócalo."
+    },
+    {
+      "signo": "Mid",
+      "texto": "Un Yasuo mató a veintitrés a la hora de comer. Otro, antes de cenar, murió tres veces en nueve minutos. Hoy te cruzarás con los dos. El bueno irá enfrente."
+    },
+    {
+      "signo": "Tirador",
+      "texto": "Contra los nuestros bajaron de tiradoras dos Lux, una Katarina y una Mel. No lo es ninguna. Ganaron tres de las cuatro. Tú llevas años practicando el oficio y te gana una que venía a ver el sitio."
+    },
+    {
+      "signo": "Soporte",
+      "texto": "Un Braum murió trece veces tapando a los suyos y perdió. Un Rakan murió diez y ganó. Al acabar, a los dos les dieron las gracias exactamente las mismas veces."
+    }
+  ],
+  "template_frase": "Quien con Flash no salta, en el gris se acaba.",
+  "columna": {
+    "titulo": "Le guardé la cena seis veces",
+    "autor": "Senna, esposa de Lucian",
+    "cuerpo": [
+      "Me llamo Senna. Pasé años encerrada en el farol de Thresh, con un montón de almas en pena, y el día que salí pensé que lo peor de mi vida ya había pasado. Estoy casada con Lucian. Lleva dos pistolas. Una era mía. En Nochevieja, a las doce y siete, iPredatoRz se lo llevó a la calle inferior. A los catorce minutos lo tenía en la puerta. Había matado a siete y había perdido. Le saqué un plato. No llegó a sentarse.",
+      "Así, todo el día. Llegaba, me contaba los muertos y se volvía a ir. A las cinco menos veinte traía dieciséis. Le pregunté si habían ganado y se puso a limpiar las pistolas. Eso se lo paso.",
+      "Lo que no le paso es lo de los soportes. Yo hago de soporte. Seis partidas y se fue con seis distintos: un viejo con un reloj, uno con una puerta, una iluminada con escudo, un robot, una con alas y un siluro con sombrero. A mí ni me preguntó.",
+      "Entre los seis se le murieron treinta y seis veces. Mi marido se hizo famoso llorando a una mujer. Yo creía que era amor. Ahora veo que es el método de trabajo.",
+      "Volvió del todo a las ocho y once. Con las campanadas seguía con lo suyo. Cincuenta, decía. Cincuenta. Y yo mirando las uvas.",
+      "Thresh, si lees esto: el farol era pequeño, pero allí los muertos no presumían. Guárdame el sitio."
+    ]
+  },
+  "especial": {
+    "antetitulo": "PREMIOS DE DICIEMBRE",
+    "titulo": "Diciembre se entrega: cinco premios y un absuelto",
+    "subtitulo": "Un mes de trabajo para ganar una partida, un Maestro que no quiere tocar nada y un acusado al que salvó la abstención.",
+    "tema": "oro"
+  },
+  "gaceta": {
+    "titular": "¡NUESTRA SENTENCIA ERA LA BUENA! ¡LA SUYA ERA UNA SETA!",
+    "cuerpo": "Dijimos ABSUELTO antes del juicio y absuelto está. El Rincón necesitó un fiscal, un abogado, un testigo y una urna para llegar tarde a nuestra portada.\n\n¡Y ahora se ríen de un HÉROE! Cincuenta muertos en un día y al pobre iPredatoRz lo llaman inútil. En Noxus le habríamos dado una provincia. ¿Que perdió las seis? ¡Las perdieron sus VEINTICUATRO compañeros! ¡Él solo pasaba por allí matando!\n\nSobre la corona con la muesca: es NUESTRA y exigimos que vuelva. Hoy hay que pagar a Barbanegra y no tenemos otra.",
+    "firma": "Valeria Puñoférreo"
+  },
+  "jurado": {
+    "pregunta": "iPredatoRz perdió con Lucian, cambió de cuenta y perdió cinco más. ¿Qué cambia ahora?",
+    "opciones": [
+      "De campeón, por probar",
+      "De cuenta: aún le quedan",
+      "De nada: ya ha cambiado el año por él"
+    ],
+    "juicio": false
+  },
+  "jurado_veredicto": null,
+  "manana": [
+    {
+      "texto": "¿Quién del grupo ganará la primera partida de 2027, y con qué campeón?"
+    },
+    {
+      "texto": "¿Estrenará grangalax el año pagando la partida con Teemo?"
+    },
+    {
+      "texto": "¿Saldrá La Gaceta mañana si nadie le devuelve la corona?"
+    }
+  ],
+  "promesas": [
+    {
+      "pregunta": "¿Pagará grangalax la partida con Teemo antes de que se acabe el año?",
+      "texto": "No. grangalax no apareció en Nochevieja y la deuda ha cambiado de año. Desde hoy genera intereses. Teemo los cobra en setas."
+    },
+    {
+      "pregunta": "¿Habrá alguien del grupo en partida cuando suenen las doce campanadas?",
+      "texto": "No. El último en irse fue iPredatoRz, a las ocho y once de la tarde y perdiendo. A las doce no quedaba ninguno de los nuestros en la Grieta. Nadie avisó a los súbditos, que siguieron en fila."
+    },
+    {
+      "pregunta": "¿Acertará La Gaceta un veredicto que publicó antes del juicio?",
+      "texto": "Sí. No votó nadie, así que la única sentencia firmada era la suya. Acertó como acierta un reloj parado, pero cobrando."
+    }
+  ],
+  "tablon": [],
+  "sugerencias_tablon": [],
+  "tarjetas": [
+    {
+      "id": "partidas-al-dia",
+      "tipo": "tabla",
+      "titulo": "¿Quién va al día?",
+      "datos": {
+        "columnas": [
+          "Jugador",
+          "Jugadas",
+          "Frente a 104",
+          "Mínimo de 50",
+          "5 en los últimos 5 días"
+        ],
+        "filas": [
+          [
+            "Saiko",
+            "162",
+            "+58",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Fr4nux",
+            "110",
+            "+6",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "grangalax",
+            "106",
+            "+2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "Dierophant",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Wôlf",
+            "104",
+            "0",
+            "Cumplido",
+            "No"
+          ],
+          [
+            "Giroroo",
+            "104",
+            "0",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "GSJoseador",
+            "102",
+            "−2",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "iPredatoRz",
+            "96",
+            "−8",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "TheTrevur",
+            "86",
+            "−18",
+            "Cumplido",
+            "Cumplido"
+          ],
+          [
+            "RDV Canyon",
+            "81",
+            "−23",
+            "Cumplido",
+            "Cumplido"
+          ]
+        ]
+      },
+      "subtitulo": "Balance final: partidas jugadas frente a dos por día (52 días: 104)",
+      "pie": "Tres se quedan fuera de la clasificación final por la última columna. Uno de ellos iba primero.",
+      "sugerencia": 4
+    }
+  ],
+  "ai": {
+    "version": 2,
+    "updated_at": 1798812888986,
+    "firma": "Claude",
+    "stale": false,
+    "formato": 2
+  },
+  "written_by": "Claude",
+  "lectores_ayer": {
+    "edicion": "2026-12-31",
+    "mas_reaccionadas": [],
+    "comentarios": []
+  },
+  "jurado_ayer": {
+    "edicion": "2026-12-31",
+    "pregunta": "El Juicio del Mes: grangalax, el mejor porcentaje donde no se cobra y último donde se cobraba. ¿Veredicto?",
+    "juicio": true,
+    "opciones": [
+      {
+        "texto": "Culpable: que juegue con Teemo ya",
+        "votos": 0,
+        "quien": []
+      },
+      {
+        "texto": "Inocente: 104–104, no ha hecho nada",
+        "votos": 0,
+        "quien": []
+      },
+      {
+        "texto": "Culpable, y que Teemo elija la silla",
+        "votos": 0,
+        "quien": []
+      }
+    ],
+    "total": 0,
+    "estado": "ok"
+  },
+  "quien_fue_ayer": {
+    "edicion": "2026-12-31",
+    "solucion": "grangalax",
+    "campeon": "Aurelion Sol",
+    "jugaron": 0,
+    "acertaron": [],
+    "fallaron": 0,
+    "estado": "ok"
+  },
+  "cotillas": []
 }
