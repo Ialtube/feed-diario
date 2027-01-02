@@ -1,7 +1,7 @@
 {
  "nombre": "SoloQ Challenge",
  "fase": "finalizado",
- "actualizado": 1798898126074,
+ "actualizado": 1798898711964,
  "conocidos": [
   "fisitybard#3700",
   "grred#6577",
@@ -69,12 +69,12 @@
    "nombre": "Wôlf",
    "apodo": "Barro",
    "riot_id": "Theossichi#9248",
-   "liga": "Esmeralda II · 25 LP",
-   "lp_hoy": -25,
-   "partidas": 131,
-   "victorias": 64,
+   "liga": "Esmeralda II · 45 LP",
+   "lp_hoy": -5,
+   "partidas": 132,
+   "victorias": 65,
    "derrotas": 67,
-   "racha": -2
+   "racha": 1
   },
   {
    "puesto": 6,
