@@ -474,6 +474,10 @@
         {
           "fecha": "2026-12-16",
           "texto": "el tercero por ausencia"
+        },
+        {
+          "fecha": "2027-01-02",
+          "texto": "el último del torneo cerrado"
         }
       ],
       "rasgos": [
@@ -562,6 +566,10 @@
         {
           "fecha": "2027-01-01",
           "texto": "el segundo soporte"
+        },
+        {
+          "fecha": "2027-01-02",
+          "texto": "el que llega cuando sacan el pollo"
         }
       ],
       "rasgos": [
@@ -704,6 +712,11 @@
           "tipo": "caída",
           "texto": "Cambia de rol después del reto y se queda a cero puntos en Platino IV: la siguiente derrota puede mandarle a Oro.",
           "fecha": "2026-12-27"
+        },
+        {
+          "tipo": "ascenso",
+          "texto": "Tercer pentakill y 5–1 con Nilah; vuelve a Platino IV con cero puntos, justo donde estaba antes de caerse a Oro.",
+          "fecha": "2027-01-02"
         }
       ]
     },
@@ -1134,6 +1147,11 @@
           "tipo": "caída",
           "texto": "Gana las calles y pierde las partidas: seis derrotas seguidas en dos cuentas secundarias el último día del año.",
           "fecha": "2027-01-01"
+        },
+        {
+          "tipo": "redención",
+          "texto": "Gana la primera partida del año con el Lucian que perdió seis en Nochevieja, y otra matando solo a uno.",
+          "fecha": "2027-01-02"
         }
       ]
     },
@@ -1665,6 +1683,11 @@
           "fecha": "2027-01-01",
           "campo": "estado",
           "texto": "Tiene requisada la única corona que movía los dos periódicos"
+        },
+        {
+          "fecha": "2027-01-02",
+          "campo": "estado",
+          "texto": "Perdió la corona marcada apostando contra Fr4nux; el boleto iba a nombre de un «primo» de Plata"
         }
       ]
     },
@@ -1782,6 +1805,11 @@
           "fecha": "2027-01-01",
           "campo": "estado",
           "texto": "Ha perdido su primer juicio por una sentencia que firmó en blanco"
+        },
+        {
+          "fecha": "2027-01-02",
+          "campo": "estado",
+          "texto": "Archivó el caso de la corona por falta de caso"
         }
       ]
     },
@@ -2032,6 +2060,11 @@
           "fecha": "2026-12-31",
           "campo": "estado",
           "texto": "Vende a dos coronas quién apuesta por La Gaceta"
+        },
+        {
+          "fecha": "2027-01-02",
+          "campo": "estado",
+          "texto": "Recuperó la corona y se la presta a Valeria para que le pague con ella"
         }
       ]
     },
@@ -2488,6 +2521,11 @@
           "fecha": "2027-01-01",
           "campo": "estado",
           "texto": "Sin la corona marcada no puede pagar a Barbanegra"
+        },
+        {
+          "fecha": "2027-01-02",
+          "campo": "estado",
+          "texto": "Paga La Gaceta con una corona prestada por quien la cobra"
         }
       ]
     },
@@ -2657,6 +2695,11 @@
           "fecha": "2027-01-01",
           "campo": "estado",
           "texto": "Espera al lado del teléfono y pide el plano de mesas de la quedada"
+        },
+        {
+          "fecha": "2027-01-02",
+          "campo": "estado",
+          "texto": "Ya no reclama la deuda: pregunta qué tiene él de malo"
         }
       ]
     },
@@ -3252,6 +3295,10 @@
         {
           "fecha": "2027-01-01",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-02",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -3498,6 +3545,14 @@
           "resumen": "Nochevieja: Fr4nux gana dos de tres con Ashe. En una, su soporte Xerath hace casi siete mil más de daño que él y lo cuenta en una entrevista.",
           "titulares": [
             "«Yo iba de soporte. Ella también, pero nadie se lo había dicho»"
+          ]
+        },
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Tercer pentakill de Fr4nux (Nilah 18/9/8), pero el que más daño hace de su equipo es un Yasuo. Gana 5 de 6 con Nilah; en la siguiente hace el 7 % del daño. Su jungla fijo desde el 29-12 es un desconocido, Randowm: 8–4 juntos. Vuelve a Platino IV con 0 LP, donde estaba el 27-12.",
+          "titulares": [
+            "Fr4nux hace un pentakill y no es el que más daño hace de su equipo",
+            "El jungla de Fr4nux se llama Randowm y no es de los nuestros"
           ]
         }
       ]
@@ -4221,6 +4276,13 @@
           "titulares": [
             "Una sola corona mantiene a dos periódicos, un corredor de apuestas y un becario"
           ]
+        },
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Cobretuerca apuesta la corona marcada, única prueba del caso, a que Fr4nux no haría un pentakill, y la pierde. Barbanegra se la presta a Valeria para que le pague y La Gaceta sale a su hora. Hexwick archiva el caso. El boleto iba a nombre de un jugador de Plata: «un primo».",
+          "titulares": [
+            "El comisario se juega la única prueba del caso a que Fr4nux no haría un pentakill"
+          ]
         }
       ],
       "estados": [
@@ -4346,6 +4408,10 @@
         },
         {
           "fecha": "2027-01-01",
+          "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-02",
           "estado": "escalando"
         }
       ]
@@ -4478,6 +4544,10 @@
         {
           "fecha": "2027-01-01",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-02",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -4596,6 +4666,13 @@
           "resumen": "Nochevieja: iPredatoRz pierde las seis con Lucian matando a cincuenta. Pasa de 21–15 a 21–21 con él en la hemeroteca y cambia de cuenta tras la primera derrota en vez de cambiar de campeón.",
           "titulares": [
             "iPredatoRz mata a cincuenta en Nochevieja y no gana ni una"
+          ]
+        },
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Año Nuevo, 6–3: pierde dos con Lucian matando a veintiséis y gana otra con 1/9/7 y Senna de soporte. Con Xayah hace 94.018 de daño y trece muertes, segunda marca del archivo.",
+          "titulares": [
+            "«Mi marido mató a uno y fue nuestro mejor día»"
           ]
         }
       ]
@@ -6856,6 +6933,10 @@
         {
           "fecha": "2027-01-01",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-02",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6902,6 +6983,13 @@
           "titulares": [
             "Un Teemo despide el año ganando y otro, mirando el teléfono"
           ]
+        },
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Tres Teemos ajenos juegan en el equipo de los nuestros el día 1; uno, 16/10/3, le gana la partida a Fr4nux. grangalax no se conecta y el acreedor pregunta qué tiene él de malo.",
+          "titulares": [
+            "Tres personas eligen a Teemo el mismo día y ninguna es grangalax"
+          ]
         }
       ]
     },
@@ -6926,6 +7014,10 @@
         {
           "fecha": "2026-12-29",
           "estado": "escalando"
+        },
+        {
+          "fecha": "2027-01-02",
+          "estado": "escalando"
         }
       ],
       "capitulos": [
@@ -6948,6 +7040,13 @@
           "resumen": "Aguanta también el lunes: Jarvan IV y Rek'Sai pasan de 30.000 a objetivos y ganan; Kayn no llega a 12.000 y pierde. Va 51 de 62 por encima y 0 de 31 por debajo.",
           "titulares": [
             "La Academia confirma que Giroroo gana si no ve a nadie"
+          ]
+        },
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Fe de erratas: el 29-12 la ley falló por los dos lados (34.876 y derrota; 4.870 y victoria). El 1-1 Kayn corta cinco derrotas seguidas con 30.099 a objetivos. Va 52 de 64 por encima de 30.000 y 1 de 33 por debajo de 12.000.",
+          "titulares": [
+            "Donde decía «ley de Giroroo», debe decir «racha de Giroroo»"
           ]
         }
       ]
@@ -6989,6 +7088,33 @@
           "titulares": [
             "RDV Canyon prueba a jugar sin amigos y no vuelve a perder",
             "El cuarto inquilino de Diamante IV se equivoca de portal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-torneo-que-no-se-acaba",
+      "titulo": "El torneo que no se acaba",
+      "abierto": "2027-01-02",
+      "protagonistas": [
+        "dierophant",
+        "wolf"
+      ],
+      "reparto": [],
+      "resumen": "Con el SoloQ Challenge cerrado desde el 23-12, Wôlf juega catorce en una noche con la cuenta del reto (5–8 y una anulada, hasta las 03:20) y baja 42 puntos. Dierophant pierde 19 en una partida de un minuto.",
+      "estados": [
+        {
+          "fecha": "2027-01-02",
+          "estado": "abierto"
+        }
+      ],
+      "capitulos": [
+        {
+          "fecha": "2027-01-02",
+          "resumen": "Con el SoloQ Challenge cerrado desde el 23-12, Wôlf juega catorce en una noche con la cuenta del reto (5–8 y una anulada, hasta las 03:20) y baja 42 puntos. Dierophant pierde 19 en una partida de un minuto.",
+          "titulares": [
+            "Wôlf juega catorce partidas de un torneo que acabó el año pasado",
+            "Dierophant descubre que perder deprisa cuesta lo mismo"
           ]
         }
       ]
@@ -8067,6 +8193,12 @@
       "jugador": "fr4nux",
       "motivo": "Contratado de soporte, hizo casi siete mil más de daño que la tiradora y cobró cuatro mil menos",
       "fecha": "2027-01-01"
+    },
+    {
+      "campeon": "Yasuo",
+      "jugador": "fr4nux",
+      "motivo": "Hizo más daño que él en la partida del pentakill y no sale en la foto",
+      "fecha": "2027-01-02"
     }
   ]
 }
